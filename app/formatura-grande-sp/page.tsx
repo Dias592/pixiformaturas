@@ -25,7 +25,7 @@ const FAQ_ITEMS = [
   {
     question: 'Há custo extra de deslocamento para a Grande SP?',
     answer:
-      'Para a maioria das cidades da Grande São Paulo o deslocamento já está incluso no pacote. Em casos de cidades mais distantes da região metropolitana, informamos previamente se haverá algum valor adicional no orçamento.',
+      'O deslocamento para as cidades da Grande São Paulo é definido conforme o orçamento e informado previamente à comissão.',
   },
   {
     question: 'Vocês atendem escolas públicas na Grande SP?',

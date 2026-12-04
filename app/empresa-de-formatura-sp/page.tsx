@@ -11,7 +11,7 @@ import { faqSchema } from '@/lib/schema'
 import { pageMetadata } from '@/lib/metadata'
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Empresa de Formatura em SP | Pixi Formaturas',
+  title: 'Empresa de Formatura SP: Serviços e Como Contratar',
   description:
     'Empresa de formatura em São Paulo, ABC e Grande SP desde 2015. Fotografia escolar e universitária especializada, álbum digital e parcelamento em 12x.',
   path: '/empresa-de-formatura-sp/',

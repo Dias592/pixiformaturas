@@ -25,7 +25,7 @@ const FAQ_ITEMS = [
   {
     question: 'Qual o custo de deslocamento para o ABC?',
     answer:
-      'Para as cidades do ABC Paulista, o deslocamento está incluso no pacote. Como a região é limítrofe à capital, nossa equipe chega com facilidade a qualquer escola ou buffet do ABC.',
+      'Para as cidades do ABC Paulista, o deslocamento é definido conforme o orçamento. Como a região é limítrofe à capital, nossa equipe chega com facilidade a qualquer escola ou buffet do ABC.',
   },
   {
     question: 'Vocês fotografam formaturas universitárias no ABC?',
