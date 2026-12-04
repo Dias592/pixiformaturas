@@ -247,13 +247,14 @@ export const SEO_POSTS_1: BlogPost[] = [
     "metaDescription": "Fotógrafa de formatura SP com olhar sensível para ensaios externos, cerimônia e baile. Álbum digital com todas as fotos da turma. Agende pelo WhatsApp.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-11-10",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafa de formatura SP é a escolha de quem busca sensibilidade e técnica para registrar ensaios, cerimônia e baile com discrição e qualidade.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - fotógrafa registrando ensaio externo de formandos",
     "relatedService": "ensaio-personalizado",
     "content": [
       {
         "type": "p",
-        "text": "Fotógrafa de formatura SP é uma busca cada vez mais comum entre turmas que valorizam um olhar sensível para registrar momentos espontâneos, sem perder a qualidade técnica exigida em uma cobertura profissional. A combinação de sensibilidade e domínio técnico é o que diferencia um álbum de formatura que parece apenas uma sequência de fotos de um álbum que realmente conta uma história."
+        "text": "Quem procura uma fotógrafa de formatura em São Paulo costuma valorizar um olhar sensível para registrar momentos espontâneos, sem perder a qualidade técnica exigida em uma cobertura profissional. A combinação de sensibilidade e domínio técnico é o que diferencia um álbum de formatura que parece apenas uma sequência de fotos de um álbum que realmente conta uma história."
       },
       {
         "type": "p",

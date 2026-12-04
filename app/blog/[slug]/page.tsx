@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import BlogContent from '@/components/BlogContent'
@@ -54,7 +55,11 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           <p className="eyebrow mb-2">{post.category}</p>
           <h1 className="font-sans text-4xl font-bold md:text-5xl">{post.title}</h1>
           <p className="mt-4 text-sm text-textMuted">
-            Publicado em{' '}
+            Por{' '}
+            <Link href="/sobre/" className="text-gold hover:underline">
+              Ivan Dias
+            </Link>{' '}
+            · Publicado em{' '}
             {new Date(post.date).toLocaleDateString('pt-BR', {
               day: '2-digit',
               month: 'long',

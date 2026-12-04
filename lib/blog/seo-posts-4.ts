@@ -8,13 +8,14 @@ export const SEO_POSTS_4: BlogPost[] = [
     "metaDescription": "Região do Beato e Parque do Carmo são ótimas locações para ensaio de formatura em SP. Veja como a Pixi Formaturas atende essa região.",
     "category": "Fotógrafo por Região",
     "date": "2025-12-08",
+    "dateModified": "2026-12-04",
     "excerpt": "Ensaio de formatura no Beato e região: conheça as melhores locações da Zona Leste, a logística de acesso e como a Pixi Formaturas atende a região.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio de formatura no Parque do Carmo Zona Leste",
     "relatedService": "ensaio-personalizado",
     "content": [
       {
         "type": "p",
-        "text": "Fotógrafo formatura Beato é uma busca cada vez mais comum entre turmas da Zona Leste de São Paulo que querem aproveitar locações próximas de casa para o ensaio de formatura, sem precisar se deslocar até regiões mais centrais da cidade."
+        "text": "Turmas do Beato, na Zona Leste de São Paulo, podem aproveitar locações próximas de casa para o ensaio de formatura, sem precisar ir até regiões mais centrais."
       },
       {
         "type": "p",
@@ -448,13 +449,14 @@ export const SEO_POSTS_4: BlogPost[] = [
     "metaDescription": "São Paulo tem centenas de fotógrafos de formatura. Veja como diferenciar os profissionais dos amadores e por que a Pixi Formaturas é a escolha certa.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-12-12",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotografia de formatura em São Paulo: critérios para avaliar empresas, o que perguntar antes de fechar e por que a Pixi é referência desde 2015.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - equipe de fotografia profissional em evento de formatura",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Formatura São Paulo fotografia é um mercado com muitas opções, o que pode tornar a escolha do fornecedor ideal uma tarefa desafiadora para a comissão de formandos. Entender quais critérios realmente importam ajuda a separar profissionais experientes de fornecedores improvisados."
+        "text": "O mercado de fotografia de formatura em São Paulo tem muitas opções, o que pode dificultar a escolha da comissão de formandos. Entender quais critérios realmente importam ajuda a separar profissionais experientes de fornecedores improvisados."
       },
       {
         "type": "p",
@@ -772,13 +774,14 @@ export const SEO_POSTS_4: BlogPost[] = [
     "metaDescription": "A colação de grau é o ápice da vida acadêmica. Entenda o que acontece na cerimônia, o protocolo e como garantir fotos e vídeos inesquecíveis.",
     "category": "Guia da Comissão",
     "date": "2025-12-15",
+    "dateModified": "2026-12-04",
     "excerpt": "Colação de grau: o que é, qual o significado, o protocolo da cerimônia e como garantir fotos inesquecíveis desse momento único.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cerimônia de colação de grau com formandos em traje acadêmico",
     "relatedService": "colacao-de-grau",
     "content": [
       {
         "type": "p",
-        "text": "O que é colação de grau é uma das primeiras perguntas que surgem quando se começa a planejar o fim de um curso. A colação de grau é a cerimônia oficial que marca a conclusão de um curso de ensino superior, com protocolo próprio e grande significado simbólico para os formandos e suas famílias."
+        "text": "Entender o que é a colação de grau é o primeiro passo de quem começa a planejar o fim de um curso. A colação de grau é a cerimônia oficial que marca a conclusão de um curso de ensino superior, com protocolo próprio e grande significado simbólico para os formandos e suas famílias."
       },
       {
         "type": "p",

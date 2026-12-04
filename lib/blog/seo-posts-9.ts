@@ -221,13 +221,14 @@ export const SEO_POSTS_9: BlogPost[] = [
     "metaDescription": "Procurando fotógrafo de formatura na Zona Sul de SP? A Pixi Formaturas atende Santo Amaro, Interlagos, Campo Limpo e toda a região.",
     "category": "Fotógrafo por Região",
     "date": "2026-01-29",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura na Zona Sul de SP: regiões atendidas, locações para ensaio e como solicitar orçamento.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cobertura de formatura na Zona Sul de São Paulo",
     "relatedService": "ensaio-personalizado",
     "content": [
       {
         "type": "p",
-        "text": "Fotografo formatura zona sul são paulo é uma busca de turmas de escolas, colégios e faculdades de bairros como Santo Amaro, Interlagos, Campo Limpo, Jabaquara e Cidade Ademar, que precisam de uma cobertura fotográfica completa para a formatura."
+        "text": "Escolas, colégios e faculdades de Santo Amaro, Interlagos, Campo Limpo, Jabaquara e Cidade Ademar formam turmas em uma região ampla da Zona Sul, que pede planejamento para a cobertura completa da formatura."
       },
       {
         "type": "p",
@@ -325,13 +326,14 @@ export const SEO_POSTS_9: BlogPost[] = [
     "metaDescription": "Turma na Zona Norte de SP? A Pixi Formaturas atende Santana, Tucuruvi, Jaçanã e toda a região com ensaio, cerimônia e álbum digital.",
     "category": "Fotógrafo por Região",
     "date": "2026-01-30",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura na Zona Norte de SP: regiões atendidas, locações para ensaio na Cantareira e como solicitar orçamento.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cobertura de formatura na Zona Norte de São Paulo",
     "relatedService": "ensaio-personalizado",
     "content": [
       {
         "type": "p",
-        "text": "Fotografo formatura zona norte são paulo é uma busca de turmas de escolas, colégios e faculdades de bairros como Santana, Tucuruvi, Jaçanã, Vila Maria e Casa Verde, que buscam uma cobertura fotográfica completa para a formatura."
+        "text": "Na Zona Norte, bairros como Santana, Tucuruvi, Jaçanã, Vila Maria e Casa Verde concentram turmas que buscam uma cobertura fotográfica completa para a formatura."
       },
       {
         "type": "p",
@@ -429,13 +431,14 @@ export const SEO_POSTS_9: BlogPost[] = [
     "metaDescription": "Zona Leste de SP tem fotógrafo de formatura profissional? Sim — a Pixi atende Tatuapé, Mooca, Penha, Itaquera e toda a região.",
     "category": "Fotógrafo por Região",
     "date": "2026-01-31",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura na Zona Leste de SP: regiões atendidas, locações para ensaio no Parque do Carmo e como solicitar orçamento.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cobertura de formatura na Zona Leste de São Paulo",
     "relatedService": "ensaio-personalizado",
     "content": [
       {
         "type": "p",
-        "text": "Fotografo formatura zona leste são paulo é uma busca de turmas de escolas, colégios e faculdades de bairros como Tatuapé, Mooca, Penha, Itaquera e Vila Formosa, que precisam de uma cobertura fotográfica profissional para a formatura."
+        "text": "Para turmas da Zona Leste, em bairros como Tatuapé, Mooca, Penha, Itaquera e Vila Formosa, a cobertura profissional da formatura começa pelo planejamento."
       },
       {
         "type": "p",
@@ -533,13 +536,14 @@ export const SEO_POSTS_9: BlogPost[] = [
     "metaDescription": "Formatura na Zona Oeste de SP? A Pixi Formaturas atende Pinheiros, Vila Madalena, Lapa, Alto de Pinheiros e toda a região com cobertura completa.",
     "category": "Fotógrafo por Região",
     "date": "2026-02-01",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura na Zona Oeste de SP: regiões atendidas, locações icônicas para ensaio e como solicitar orçamento.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cobertura de formatura na Zona Oeste de São Paulo",
     "relatedService": "ensaio-personalizado",
     "content": [
       {
         "type": "p",
-        "text": "Fotografo formatura zona oeste são paulo é uma busca de turmas de escolas, colégios e faculdades de bairros como Pinheiros, Vila Madalena, Lapa, Alto de Pinheiros e Butantã, que buscam uma cobertura fotográfica diferenciada para a formatura."
+        "text": "Pinheiros, Vila Madalena, Lapa, Alto de Pinheiros e Butantã estão entre os bairros da Zona Oeste com turmas que procuram uma cobertura fotográfica diferenciada para a formatura."
       },
       {
         "type": "p",
@@ -637,13 +641,14 @@ export const SEO_POSTS_9: BlogPost[] = [
     "metaDescription": "Procurando fotógrafo de formatura em Guarulhos? A Pixi Formaturas atende Guarulhos e toda a Grande SP com ensaio, cerimônia e álbum digital.",
     "category": "Fotógrafo por Região",
     "date": "2026-02-02",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura em Guarulhos: regiões atendidas, locações para ensaio e como solicitar orçamento na Grande SP.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cobertura de formatura em Guarulhos na Grande São Paulo",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Fotografo formatura guarulhos sp é uma busca de turmas de escolas, colégios e faculdades de Guarulhos que buscam uma cobertura fotográfica com a mesma qualidade oferecida na capital, sem precisar se deslocar até São Paulo."
+        "text": "Em Guarulhos, turmas de escolas, colégios e faculdades podem fazer a cobertura fotográfica da formatura sem precisar se deslocar até São Paulo."
       },
       {
         "type": "p",
@@ -741,13 +746,14 @@ export const SEO_POSTS_9: BlogPost[] = [
     "metaDescription": "Turma se formando no ABC Paulista? A Pixi Formaturas atende Santo André, São Bernardo do Campo e São Caetano com qualidade profissional.",
     "category": "Fotógrafo por Região",
     "date": "2026-02-03",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura no ABC Paulista: cidades atendidas, locações para ensaio e como solicitar orçamento.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cobertura de formatura no ABC Paulista",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Fotografo formatura abc paulista é uma busca de turmas de Santo André, São Bernardo do Campo, São Caetano do Sul, Diadema e Mauá, que buscam uma cobertura fotográfica de qualidade para a formatura, sem precisar se deslocar até a capital."
+        "text": "No ABC Paulista, turmas de Santo André, São Bernardo do Campo, São Caetano do Sul, Diadema e Mauá podem contar com cobertura fotográfica de formatura sem precisar ir até a capital."
       },
       {
         "type": "p",
@@ -845,13 +851,14 @@ export const SEO_POSTS_9: BlogPost[] = [
     "metaDescription": "Turma se formando em Osasco? A Pixi Formaturas atende Osasco e região com ensaio de turma, cerimônia e álbum digital em 30 dias.",
     "category": "Fotógrafo por Região",
     "date": "2026-02-04",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura em Osasco: regiões atendidas, locações para ensaio e como solicitar orçamento.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cobertura de formatura em Osasco",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Fotografo formatura osasco sp é uma busca de turmas de escolas, colégios e faculdades de Osasco que buscam uma cobertura fotográfica de qualidade para a formatura, com toda a estrutura oferecida na capital."
+        "text": "As escolas, colégios e faculdades de Osasco podem contar com uma estrutura completa de cobertura fotográfica para a formatura."
       },
       {
         "type": "p",
@@ -949,13 +956,14 @@ export const SEO_POSTS_9: BlogPost[] = [
     "metaDescription": "Sua turma está na Grande SP? A Pixi Formaturas atende toda a Região Metropolitana de São Paulo com ensaio, colação e álbum digital.",
     "category": "Fotógrafo por Região",
     "date": "2026-02-05",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura na Grande SP: mapa de cobertura em toda a Região Metropolitana e como solicitar orçamento.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - mapa de cobertura de formatura na Região Metropolitana de São Paulo",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Fotografo formatura grande são paulo é a busca de turmas de diversas cidades que compõem a Região Metropolitana — de [Guarulhos](/blog/fotografo-formatura-guarulhos/) ao [ABC Paulista](/blog/fotografo-formatura-abc-sp/), passando por [Osasco](/blog/fotografo-formatura-osasco/) e outras cidades vizinhas à capital."
+        "text": "A Região Metropolitana reúne turmas de diversas cidades — de [Guarulhos](/blog/fotografo-formatura-guarulhos/) ao [ABC Paulista](/blog/fotografo-formatura-abc-sp/), passando por [Osasco](/blog/fotografo-formatura-osasco/) e outras cidades vizinhas à capital."
       },
       {
         "type": "p",
