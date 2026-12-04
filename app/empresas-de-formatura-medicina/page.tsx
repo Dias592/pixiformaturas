@@ -13,7 +13,7 @@ import { pageMetadata } from '@/lib/metadata'
 export const metadata: Metadata = pageMetadata({
   title: 'Empresas de Formatura Medicina SP | Pixi',
   description:
-    'A Pixi Formaturas é especialista em fotografia de formatura de Medicina em São Paulo. Cobertura de colação, juramento de Hipócrates e beca branca desde 2015.',
+    'A Pixi é especialista em fotografia de formatura de Medicina em SP, com audiovisual complementar. Colação, juramento de Hipócrates e beca branca desde 2015.',
   path: '/empresas-de-formatura-medicina/',
 })
 
@@ -24,9 +24,9 @@ const FAQ_ITEMS = [
       'O valor varia conforme o tipo de cerimônia (colação oficial, festiva ou ambas), número de formandos e localização da faculdade. A Pixi Formaturas envia orçamento personalizado e sem compromisso pelo WhatsApp — basta informar a faculdade, data e tipo de evento.',
   },
   {
-    question: 'A Pixi cobre formatura na FMABC?',
+    question: 'A Pixi atende formaturas de Medicina nas faculdades do ABC Paulista?',
     answer:
-      'Sim. A Pixi Formaturas atende a Faculdade de Medicina do ABC (FMABC), em Santo André, sem taxa de deslocamento. Já cobrimos diversas colações de grau e cerimônias festivas na FMABC e em outras faculdades do ABC Paulista.',
+      'Sim. A Pixi Formaturas atende turmas de Medicina em São Paulo e no ABC Paulista, com cobertura de colação de grau e cerimônias festivas. O deslocamento é definido conforme o orçamento.',
   },
   {
     question: 'Colação oficial e festiva são cobertas separadamente?',
@@ -75,9 +75,9 @@ export default function EmpresasFormaturaMedicinaPage() {
             A formatura de Medicina é uma das mais tradicionais e emocionantes do
             meio universitário. Com beca branca, juramento solene e uma cerimônia
             que pode durar horas, cada detalhe precisa ser registrado por
-            profissionais que entendem a dinâmica desse evento. Na Pixi, já
-            acompanhamos dezenas de <strong>colações de grau</strong> de Medicina em
-            faculdades como FMABC, USP, Unifesp e Santa Casa — e sabemos que não
+            profissionais que entendem a dinâmica desse evento. A Pixi atende
+            turmas de Medicina de diversas faculdades de São Paulo e do ABC
+            Paulista, com cobertura de <strong>colações de grau</strong> — e sabemos que não
             existe espaço para amadorismo nesse momento único.
           </p>
 
@@ -208,40 +208,15 @@ export default function EmpresasFormaturaMedicinaPage() {
           <div className="space-y-4 text-textMuted">
             <p>
               Atendemos turmas de Medicina das principais faculdades de São Paulo e
-              do ABC Paulista. Nossa experiência inclui cobertura de formaturas em
-              instituições como:
+              do ABC Paulista, públicas e particulares.
             </p>
-            <ul className="ml-4 list-inside list-disc space-y-2">
-              <li>
-                <strong>FMABC</strong> — Faculdade de Medicina do ABC, em Santo
-                André, uma das mais tradicionais da região metropolitana.
-              </li>
-              <li>
-                <strong>USP</strong> — Faculdade de Medicina da Universidade de São
-                Paulo, referência nacional em ensino médico.
-              </li>
-              <li>
-                <strong>Unifesp</strong> — Universidade Federal de São Paulo
-                (Escola Paulista de Medicina), com campus em São Paulo e região.
-              </li>
-              <li>
-                <strong>Santa Casa de São Paulo</strong> — Faculdade de Ciências
-                Médicas da Santa Casa, no centro da capital.
-              </li>
-              <li>
-                <strong>UniABC</strong> — com campus no ABC Paulista, atendida sem
-                taxa de deslocamento.
-              </li>
-            </ul>
             <p>
               Também atendemos turmas de Medicina de outras instituições da Grande
-              São Paulo, como UNINOVE, Anhembi Morumbi e Universidade São Judas.
-              Para faculdades no{' '}
+              São Paulo. Para faculdades no{' '}
               <Link href="/formatura-abc/" className="text-gold hover:underline">
                 ABC Paulista
               </Link>
-              , não cobramos taxa de deslocamento — levamos toda a estrutura
-              fotográfica sem custo adicional.
+              , o deslocamento é definido conforme o orçamento.
             </p>
           </div>
         </div>
@@ -291,7 +266,7 @@ export default function EmpresasFormaturaMedicinaPage() {
               <span className="font-display text-gold">04</span>
               <strong>Cobertura e entrega:</strong> no dia, nossa equipe chega com
               antecedência para preparar equipamento. Após o evento, as fotos são
-              entregues em até 30 dias na galeria online com reconhecimento facial.
+              entregues na galeria online com reconhecimento facial.
             </li>
           </ul>
           <a
@@ -338,10 +313,10 @@ export default function EmpresasFormaturaMedicinaPage() {
             <div className="rounded-lg border border-borderC bg-bg p-6">
               <span className="chip mb-3 inline-block">Entrega</span>
               <h3 className="mb-2 font-sans text-lg font-bold text-white">
-                Álbum digital em 30 dias
+                Álbum digital com reconhecimento facial
               </h3>
               <p className="text-sm text-textMuted">
-                Galeria online em alta resolução entregue em até 30 dias, com
+                Galeria online em alta resolução, com
                 tratamento profissional, curadoria de imagens e reconhecimento
                 facial para facilitar a busca por formando.
               </p>
@@ -349,12 +324,12 @@ export default function EmpresasFormaturaMedicinaPage() {
             <div className="rounded-lg border border-borderC bg-bg p-6">
               <span className="chip mb-3 inline-block">Deslocamento</span>
               <h3 className="mb-2 font-sans text-lg font-bold text-white">
-                Sem taxa de deslocamento no ABC
+                Cobertura em SP e no ABC
               </h3>
               <p className="text-sm text-textMuted">
-                Para faculdades no ABC Paulista — como FMABC e UniABC — não cobramos
-                taxa de deslocamento. Levamos toda a estrutura fotográfica sem custo
-                adicional para a comissão.
+                Atendemos turmas de Medicina na capital e no ABC Paulista, com a
+                logística planejada junto à comissão e deslocamento conforme
+                orçamento.
               </p>
             </div>
           </div>

@@ -64,8 +64,7 @@ export default function FormaturaGrandeSPPage() {
             Osasco, Mogi das Cruzes, Barueri, Cotia e Taboão da Serra desde{' '}
             <strong>2015</strong>. Levamos a mesma qualidade e estrutura profissional
             da capital para todas as cidades da região metropolitana, com
-            equipamento full-frame, galeria online com reconhecimento facial e
-            entrega em até 30 dias.
+            equipamento full-frame, galeria online com reconhecimento facial.
           </p>
 
           <div className="mt-8 overflow-hidden rounded-lg">
@@ -171,8 +170,8 @@ export default function FormaturaGrandeSPPage() {
             </li>
             <li className="flex items-start gap-3">
               <span className="font-display text-gold">03</span>
-              Deslocamento incluso para a maioria das cidades da Grande SP, sem
-              surpresas no orçamento.
+              Atendimento na maioria das cidades da Grande SP, com deslocamento
+              conforme orçamento.
             </li>
             <li className="flex items-start gap-3">
               <span className="font-display text-gold">04</span>
@@ -180,8 +179,7 @@ export default function FormaturaGrandeSPPage() {
               da região metropolitana. Entrega do{' '}
               <Link href="/servicos/album-digital/" className="text-gold hover:underline">
                 álbum digital
-              </Link>{' '}
-              em até 30 dias.
+              </Link>.
             </li>
           </ul>
           <a

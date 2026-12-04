@@ -13,7 +13,7 @@ import { pageMetadata } from '@/lib/metadata'
 export const metadata: Metadata = pageMetadata({
   title: 'Empresa de Formatura em SP | Pixi Formaturas',
   description:
-    'A Pixi Formaturas é empresa de formatura em São Paulo, ABC e Grande SP desde 2015. Fotografia escolar e universitária especializada, álbum digital em 30 dias e parcelamento em 12x.',
+    'Empresa de formatura em São Paulo, ABC e Grande SP desde 2015. Fotografia escolar e universitária especializada, álbum digital e parcelamento em 12x.',
   path: '/empresa-de-formatura-sp/',
 })
 
@@ -21,12 +21,12 @@ const FAQ_ITEMS = [
   {
     question: 'O que uma empresa de formatura faz?',
     answer:
-      'Uma empresa de formatura organiza e executa serviços relacionados à cerimônia de formatura, como fotografia, filmagem, convites, decoração e festa. A Pixi Formaturas é uma empresa de formatura especializada exclusivamente em fotografia, oferecendo cobertura completa de fotos de turma, colação de grau, baile de gala, ensaio personalizado e álbum digital.',
+      'Uma empresa de formatura organiza e executa serviços relacionados à cerimônia de formatura, como fotografia, filmagem, convites, decoração e festa. A Pixi Formaturas é uma empresa de formatura especializada em fotografia, com produção audiovisual complementar, e oferece cobertura completa de fotos de turma, colação de grau, baile de gala, ensaio personalizado e álbum digital.',
   },
   {
     question: 'Quanto custa contratar empresa de formatura em SP?',
     answer:
-      'O valor varia conforme o tipo de cobertura, quantidade de alunos e eventos contratados. Na Pixi Formaturas, o orçamento é personalizado e sem compromisso. Oferecemos parcelamento em até 12x sem taxas ocultas. Entre em contato pelo WhatsApp para receber uma proposta detalhada para sua turma.',
+      'O valor varia conforme o tipo de cobertura, quantidade de alunos e eventos contratados. Na Pixi Formaturas, o orçamento é personalizado e sem compromisso. Oferecemos parcelamento em até 12x. Entre em contato pelo WhatsApp para receber uma proposta detalhada para sua turma.',
   },
   {
     question: 'Qual a diferença entre empresa de formatura e fotógrafo independente?',
@@ -46,7 +46,7 @@ const FAQ_ITEMS = [
   {
     question: 'O álbum digital está incluso no pacote?',
     answer:
-      'Sim. Todos os pacotes da Pixi Formaturas incluem o álbum digital com galeria online. As fotos passam por curadoria profissional, tratamento de cor e são organizadas por reconhecimento facial. A entrega é feita em até 30 dias após o evento.',
+      'Sim. Todos os pacotes da Pixi Formaturas incluem o álbum digital com galeria online. As fotos passam por curadoria profissional, tratamento de cor e são organizadas por reconhecimento facial. O prazo de entrega é combinado com a comissão no orçamento personalizado.',
   },
 ]
 
@@ -83,8 +83,7 @@ export default function EmpresaDeFormaturaSPPage() {
           <p className="mt-4 text-textMuted">
             Já atendemos <strong>mais de 500 turmas</strong> em escolas públicas e
             particulares na capital paulista, ABC Paulista e Grande SP. Oferecemos álbum
-            digital com entrega em até <strong>30 dias</strong>, galeria online com
-            reconhecimento facial e parcelamento em até 12x sem taxas ocultas. Se você
+            digital em galeria online com reconhecimento facial e parcelamento em até 12x. Se você
             está procurando uma empresa de formatura em SP que priorize qualidade
             fotográfica e transparência, está no lugar certo.
           </p>
@@ -153,13 +152,13 @@ export default function EmpresaDeFormaturaSPPage() {
             {[
               {
                 num: '01',
-                title: 'Foco exclusivo em fotografia',
-                text: 'Não dispersamos energia com festa, convites ou decoração. Toda a nossa operação é dedicada a entregar as melhores fotos de formatura.',
+                title: 'Foco em fotografia de formatura — e audiovisual como complemento',
+                text: 'Não dispersamos energia com festa, convites ou decoração. Nossa operação é dedicada a entregar as melhores fotos de formatura, com a filmagem como complemento da cobertura.',
               },
               {
                 num: '02',
-                title: 'Álbum digital em 30 dias',
-                text: 'Após o evento, as fotos passam por curadoria, tratamento de cor e são disponibilizadas na galeria online em até 30 dias.',
+                title: 'Álbum digital com reconhecimento facial',
+                text: 'Após o evento, as fotos passam por curadoria, tratamento de cor e são disponibilizadas na galeria online, com prazo combinado com a comissão.',
               },
               {
                 num: '03',
@@ -173,13 +172,13 @@ export default function EmpresaDeFormaturaSPPage() {
               },
               {
                 num: '05',
-                title: 'Sem taxas ocultas',
-                text: 'O orçamento que apresentamos é o valor final. Sem surpresas, sem cobranças extras no dia do evento.',
+                title: 'Orçamento detalhado',
+                text: 'Apresentamos um orçamento personalizado e detalhado, com os serviços contratados descritos antes da contratação.',
               },
               {
                 num: '06',
                 title: 'Cobertura SP + ABC + Grande SP',
-                text: 'Atendemos toda a capital paulista, as 7 cidades do ABC e a Grande São Paulo sem custo adicional de deslocamento.',
+                text: 'Atendemos toda a capital paulista, as 7 cidades do ABC e a Grande São Paulo, com deslocamento conforme orçamento.',
               },
             ].map((item) => (
               <div
@@ -263,7 +262,7 @@ export default function EmpresaDeFormaturaSPPage() {
             Tipos de <span className="gold-italic">cobertura fotográfica</span>
           </h2>
           <p className="mb-6 text-textMuted">
-            Como empresa de formatura especializada em fotografia, oferecemos cobertura
+            Como empresa de formatura especializada em fotografia, com produção audiovisual complementar, oferecemos cobertura
             para todos os momentos da cerimônia. Cada serviço pode ser contratado
             individualmente ou como parte de um pacote completo para a turma.
           </p>
@@ -334,8 +333,8 @@ export default function EmpresaDeFormaturaSPPage() {
               },
               {
                 step: '04',
-                title: 'Entrega em 30 dias',
-                text: 'Após o evento, as fotos passam por curadoria, tratamento de cor e são organizadas com reconhecimento facial. O álbum digital é disponibilizado na galeria online em até 30 dias.',
+                title: 'Entrega em galeria online',
+                text: 'Após o evento, as fotos passam por curadoria, tratamento de cor e são organizadas com reconhecimento facial. O álbum digital é disponibilizado na galeria online no prazo combinado com a comissão.',
               },
             ].map((item) => (
               <div key={item.step} className="flex items-start gap-4">
@@ -393,7 +392,7 @@ export default function EmpresaDeFormaturaSPPage() {
                 </tr>
                 <tr>
                   <td className="py-3 pr-4 font-medium">Prazo de entrega</td>
-                  <td className="py-3 pr-4">Definido e garantido (30 dias)</td>
+                  <td className="py-3 pr-4">Combinado no orçamento</td>
                   <td className="py-3">Pode variar conforme demanda interna</td>
                 </tr>
                 <tr>

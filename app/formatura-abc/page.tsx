@@ -30,7 +30,7 @@ const FAQ_ITEMS = [
   {
     question: 'Vocês fotografam formaturas universitárias no ABC?',
     answer:
-      'Sim. Atendemos colações de grau em universidades do ABC como UFABC, USCS, UniABC, Metodista e FMABC, além de faculdades particulares nas sete cidades da região.',
+      'Sim. Atendemos colações de grau em universidades e faculdades particulares das sete cidades do ABC Paulista.',
   },
   {
     question: 'Como funciona a galeria online para escolas do ABC?',
@@ -66,8 +66,7 @@ export default function FormaturaABCPage() {
             <strong>Mauá</strong>, <strong>Ribeirão Pires</strong> e{' '}
             <strong>Rio Grande da Serra</strong> — desde <strong>2015</strong>.
             Oferecemos cobertura completa com equipamento profissional full-frame,
-            galeria online com reconhecimento facial por aluno e entrega em até 30
-            dias.
+            galeria online com reconhecimento facial por aluno.
           </p>
 
           <div className="mt-8 overflow-hidden rounded-lg">
@@ -137,8 +136,8 @@ export default function FormaturaABCPage() {
               .
             </p>
             <p>
-              No ensino superior, atendemos colações de grau em universidades como
-              UFABC, USCS, UniABC, Metodista e Faculdade de Medicina do ABC (FMABC).
+              No ensino superior, atendemos colações de grau em universidades e
+              faculdades do ABC Paulista.
               Conhecemos o protocolo de cada instituição e adaptamos nossa atuação
               ao formato de cada cerimônia — das mais formais às celebrações
               descontraídas com{' '}
@@ -167,8 +166,8 @@ export default function FormaturaABCPage() {
           <ul className="space-y-3 text-textMuted">
             <li className="flex items-start gap-3">
               <span className="font-display text-gold">01</span>
-              Deslocamento incluso para todas as sete cidades do ABC Paulista, sem
-              custo adicional no orçamento.
+              Atendimento nas sete cidades do ABC Paulista, com deslocamento
+              conforme orçamento.
             </li>
             <li className="flex items-start gap-3">
               <span className="font-display text-gold">02</span>
@@ -186,7 +185,7 @@ export default function FormaturaABCPage() {
               <Link href="/servicos/album-digital/" className="text-gold hover:underline">
                 álbum digital
               </Link>{' '}
-              em até 30 dias com galeria online e reconhecimento facial por aluno.
+              com galeria online e reconhecimento facial por aluno.
             </li>
           </ul>
           <a

@@ -13,7 +13,7 @@ import { pageMetadata } from '@/lib/metadata'
 export const metadata: Metadata = pageMetadata({
   title: 'Empresas de Formatura Ensino Médio SP | Pixi',
   description:
-    'A Pixi Formaturas é especialista em fotografia de formatura do ensino médio em São Paulo, ABC e Grande SP. Cobertura completa para terceirão, 9º ano e colação de grau.',
+    'A Pixi é especialista em fotografia de formatura do ensino médio em SP, ABC e Grande SP, com audiovisual complementar. Terceirão, 9º ano e colação.',
   path: '/empresas-de-formatura-ensino-medio/',
 })
 
@@ -31,7 +31,7 @@ const FAQ_ITEMS = [
   {
     question: 'O que está incluso no pacote para Terceirão?',
     answer:
-      'Nosso pacote completo para o terceirão inclui cobertura da colação de grau, fotos de turma, Photo Day individual, cobertura do jantar ou baile de gala, galeria online com reconhecimento facial e álbum digital entregue em até 30 dias. Cada item pode ser contratado separadamente conforme a necessidade da turma.',
+      'Nosso pacote completo para o terceirão inclui cobertura da colação de grau, fotos de turma, Photo Day individual, cobertura do jantar ou baile de gala, galeria online com reconhecimento facial e álbum digital. Cada item pode ser contratado separadamente conforme a necessidade da turma.',
   },
   {
     question: 'A Pixi atende formatura de escola pública?',
@@ -46,7 +46,7 @@ const FAQ_ITEMS = [
   {
     question: 'Como funciona o álbum digital para turmas grandes?',
     answer:
-      'Para turmas grandes do terceirão, utilizamos tecnologia de reconhecimento facial para organizar as fotos por aluno automaticamente. Cada estudante acessa sua galeria individual online e pode baixar suas imagens em alta resolução. A entrega é feita em até 30 dias após o evento.',
+      'Para turmas grandes do terceirão, utilizamos tecnologia de reconhecimento facial para organizar as fotos por aluno automaticamente. Cada estudante acessa sua galeria individual online e pode baixar suas imagens em alta resolução. O prazo de entrega é combinado com a comissão no orçamento personalizado.',
   },
 ]
 
@@ -88,7 +88,7 @@ export default function EmpresasFormaturasEnsinoMedioPage() {
           <p className="mt-4 text-textMuted">
             Oferecemos pacotes personalizados para cada tipo de cerimônia do
             ensino médio, com galeria online, reconhecimento facial por aluno e
-            entrega do álbum digital em até 30 dias. Atendemos escolas públicas
+            entrega do álbum digital em galeria online. Atendemos escolas públicas
             e particulares em todas as zonas de São Paulo, com parcelamento em
             até 12x para a comissão de formatura.
           </p>
@@ -284,8 +284,8 @@ export default function EmpresasFormaturasEnsinoMedioPage() {
               (Santana, Tucuruvi, Tremembé), Zona Sul (Moema, Santo Amaro,
               Interlagos), Zona Leste (Tatuapé, Penha, Itaquera), Zona Oeste
               (Pinheiros, Butantã, Lapa) e Centro (Liberdade, Bela Vista, Sé).
-              Levamos toda a estrutura fotográfica até o local do evento, sem
-              custo adicional de deslocamento dentro da cidade.
+              Levamos toda a estrutura fotográfica até o local do evento, com
+              deslocamento conforme orçamento.
             </p>
             <p>
               Cada escola tem sua cultura e sua forma de celebrar o ensino
@@ -347,7 +347,7 @@ export default function EmpresasFormaturasEnsinoMedioPage() {
               <span className="font-display text-gold">04</span>
               <div>
                 <strong>Cobertura e entrega:</strong> no dia do evento, nossa
-                equipe realiza a cobertura completa. Em até 30 dias, as fotos
+                equipe realiza a cobertura completa. Depois do evento, as fotos
                 são entregues na galeria online com reconhecimento facial.
               </div>
             </li>
@@ -385,11 +385,10 @@ export default function EmpresasFormaturasEnsinoMedioPage() {
             </div>
             <div className="rounded-lg border border-borderC bg-bgCard p-6">
               <h3 className="mb-2 font-sans text-lg font-bold text-white">
-                Álbum em 30 Dias
+                Álbum Digital
               </h3>
               <p className="text-sm text-textMuted">
-                Entregamos o álbum digital completo do terceirão em até 30
-                dias após o evento. Todas as fotos passam por curadoria
+                Entregamos o álbum digital completo do terceirão em galeria online. Todas as fotos passam por curadoria
                 profissional e tratamento de cor.
               </p>
             </div>

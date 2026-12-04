@@ -1,4 +1,4 @@
-import { BUSINESS, TESTIMONIALS } from './constants'
+import { BUSINESS } from './constants'
 
 export const personIvan = {
   '@type': 'Person',
@@ -15,7 +15,7 @@ export const personIvan = {
   sameAs: [
     'https://www.instagram.com/pixiformaturas',
     'https://www.instagram.com/ivandiasfotografo',
-    'https://ivandiasfotografo.com.br',
+    'https://ivandiasfotografo.com.br/',
   ],
   knowsAbout: [
     'Fotografia de Formatura',
@@ -25,6 +25,10 @@ export const personIvan = {
     'Cobertura de Eventos',
     'Baile de Gala',
     'Reconhecimento Facial em Fotografia',
+    'Filmagem de formatura',
+    'Produção audiovisual',
+    'Filmagem de colação de grau',
+    'Vídeos de melhores momentos',
   ],
   hasCredential: [
     {
@@ -44,9 +48,9 @@ export const globalSchema = {
       '@type': ['LocalBusiness', 'ProfessionalService', 'Photographer'],
       '@id': `${BUSINESS.url}/#business`,
       name: BUSINESS.name,
-      slogan: 'Empresa de Formatura especializada em Fotografia Escolar e Universitária',
+      slogan: 'Empresa de Formatura especializada em Fotografia Escolar e Universitária, com produção audiovisual complementar',
       description:
-        'Empresa de formatura especializada em fotografia escolar e universitária em São Paulo, ABC Paulista e Grande SP desde 2015. Cobertura de formaturas do 9º ano, Ensino Médio (Terceirão), colação de grau universitária e cursos de Medicina, Direito e Engenharia. Álbum digital com reconhecimento facial em 30 dias, parcelamento em 12x.',
+        'Empresa de formatura especializada em fotografia escolar e universitária, com produção audiovisual complementar, em São Paulo, ABC Paulista e Grande SP desde 2015. Cobertura de formaturas do 9º ano, Ensino Médio (Terceirão), colação de grau universitária e cursos de Medicina, Direito e Engenharia. Álbum digital com reconhecimento facial, parcelamento em 12x.',
       url: BUSINESS.url,
       logo: {
         '@type': 'ImageObject',
@@ -88,12 +92,7 @@ export const globalSchema = {
       ],
       sameAs: [
         'https://www.instagram.com/pixiformaturas',
-        'https://www.facebook.com/pixiformaturas',
-        'https://www.linkedin.com/company/pixi-formaturas',
-        'https://www.youtube.com/@pixiformaturas',
-        'https://www.tiktok.com/@pixiformaturas',
-        'https://www.pinterest.com/pixiformaturas',
-        'https://ivandiasfotografo.com.br',
+        'https://ivandiasfotografo.com.br/',
       ],
       openingHoursSpecification: [
         {
@@ -113,20 +112,14 @@ export const globalSchema = {
         'Ensaio fotográfico externo',
         'Álbum digital de formatura',
         'Reconhecimento facial em fotos',
+        'Filmagem de formatura',
+        'Produção audiovisual',
+        'Filmagem de colação de grau',
+        'Vídeos de melhores momentos',
       ],
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '5.0',
-        reviewCount: String(TESTIMONIALS.length),
-        bestRating: '5',
-        worstRating: '1',
-      },
-      review: TESTIMONIALS.map((t) => ({
-        '@type': 'Review',
-        reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' },
-        author: { '@type': 'Person', name: t.name.split('·')[0].trim() },
-        reviewBody: t.text,
-      })),
+      // TODO: reativar aggregateRating + review quando tivermos 6+ avaliações
+      // reais com autor identificável (fechamento P1 #8 auditoria 23/nov/2026).
+      // Direcionar coleta de reviews para o GMB (já tem 2 reviews reais).
     },
     {
       '@type': 'Organization',
@@ -137,12 +130,7 @@ export const globalSchema = {
       foundingDate: String(BUSINESS.foundingYear),
       sameAs: [
         'https://www.instagram.com/pixiformaturas',
-        'https://www.facebook.com/pixiformaturas',
-        'https://www.linkedin.com/company/pixi-formaturas',
-        'https://www.youtube.com/@pixiformaturas',
-        'https://www.tiktok.com/@pixiformaturas',
-        'https://www.pinterest.com/pixiformaturas',
-        'https://ivandiasfotografo.com.br',
+        'https://ivandiasfotografo.com.br/',
       ],
       contactPoint: {
         '@type': 'ContactPoint',
@@ -168,7 +156,7 @@ export const globalSchema = {
   ],
 }
 
-export function serviceSchema(slug: string, name: string, description: string) {
+export function serviceSchema(slug: string, name: string, description: string, serviceType?: string) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -181,7 +169,7 @@ export function serviceSchema(slug: string, name: string, description: string) {
       name: BUSINESS.name,
     },
     areaServed: { '@type': 'City', name: 'São Paulo' },
-    serviceType: 'Fotografia de Formatura Escolar',
+    serviceType: serviceType ?? 'Fotografia de Formatura Escolar',
   }
 }
 
@@ -212,7 +200,6 @@ export function howToSchema() {
     description:
       'Processo de contratação da Pixi Formaturas em 4 etapas simples, desde o primeiro contato até a entrega do álbum digital.',
     image: `${BUSINESS.url}/images/og-pixi-formaturas.jpg`,
-    totalTime: 'PT30D',
     estimatedCost: { '@type': 'MonetaryAmount', currency: 'BRL' },
     supply: [
       { '@type': 'HowToSupply', name: 'Dados da turma e escola' },
@@ -245,8 +232,8 @@ export function howToSchema() {
       {
         '@type': 'HowToStep',
         position: 4,
-        name: 'Álbum digital entregue em até 30 dias',
-        text: 'Entregamos o álbum digital em galeria online de alta resolução com reconhecimento facial, permitindo que cada formando acesse suas fotos individualmente e faça download sem cobrança adicional.',
+        name: 'Álbum digital entregue em galeria online',
+        text: 'Entregamos o álbum digital em galeria online de alta resolução com reconhecimento facial, permitindo que cada formando acesse suas fotos individualmente e faça download.',
         url: `${BUSINESS.url}/#processo`,
       },
     ],

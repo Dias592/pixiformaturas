@@ -8,6 +8,11 @@ import {
   HOME_HERO_IMAGES,
 } from './galleryImages'
 
+// Histórico de depoimentos:
+// 2026-11-24: removidos os 12 depoimentos "Comissão de Formatura — X · Zona Y"
+// por não serem autorizados (auditoria 23/nov/2026).
+// Reativar quando tivermos reviews reais com nome identificável (presidente
+// da comissão, escola e ano). Template já suporta via campo testimonial opcional.
 export const SERVICE_PAGES: Record<string, ServicePageData> = {
   'fotos-de-turma': {
     slug: 'fotos-de-turma',
@@ -48,7 +53,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       },
       {
         title: 'Entrega da galeria digital',
-        text: 'Em até 30 dias, a turma recebe o link da galeria com reconhecimento facial.',
+        text: 'A turma recebe o link da galeria com reconhecimento facial.',
       },
     ],
     faqs: [
@@ -73,10 +78,6 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
           'Sim. Além das fotos em grupo, realizamos fotos individuais e por grupos de amigos durante o mesmo ensaio.',
       },
     ],
-    testimonial: {
-      name: 'Comissão de Formatura — 9º Ano · Zona Sul',
-      text: 'O ensaio de fotos de turma foi incrível! A equipe da Pixi conseguiu organizar todo mundo com muita paciência e as fotos ficaram lindas.',
-    },
     galleryAlts: [
       'Fotos de turma de formatura do 9º ano em São Paulo - Pixi Formaturas',
       'Ensaio de turma do 3º ano do Ensino Médio - Pixi Formaturas',
@@ -129,7 +130,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       },
       {
         title: 'Entrega da galeria digital',
-        text: 'Álbum digital entregue em até 30 dias, com reconhecimento facial.',
+        text: 'Álbum digital disponibilizado em galeria online, com reconhecimento facial.',
       },
     ],
     faqs: [
@@ -154,10 +155,6 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
           'Sim. Cobrimos a preparação com beca e capelo, fotos em grupo antes da cerimônia e os momentos de comemoração logo após a entrega dos diplomas.',
       },
     ],
-    testimonial: {
-      name: 'Comissão de Formatura — Colação de Grau · Centro',
-      text: 'Cobertura impecável da colação de grau. Fotos de altíssima qualidade e entrega rápida via galeria online com reconhecimento facial.',
-    },
     galleryAlts: [
       'Cerimônia de colação de grau universitária em São Paulo - Pixi Formaturas',
       'Entrega de diploma na colação de grau - Pixi Formaturas',
@@ -206,7 +203,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       },
       {
         title: 'Entrega da galeria digital',
-        text: 'Álbum digital entregue em até 30 dias, com reconhecimento facial.',
+        text: 'Álbum digital disponibilizado em galeria online, com reconhecimento facial.',
       },
     ],
     faqs: [
@@ -231,10 +228,6 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
           'Sim. Utilizamos equipamento profissional full-frame adaptado para ambientes escuros e com muito movimento, garantindo fotos nítidas e bem iluminadas.',
       },
     ],
-    testimonial: {
-      name: 'Comissão de Formatura — 3º Médio · Zona Oeste',
-      text: 'Equipe super discreta durante a cerimônia e muito animada no baile. Conseguiram capturar exatamente o clima da nossa turma.',
-    },
     galleryAlts: [
       'Colação festiva de formatura em São Paulo - Pixi Formaturas',
       'Jantar de gala de formatura - Pixi Formaturas',
@@ -283,7 +276,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       },
       {
         title: 'Entrega da galeria digital',
-        text: 'Álbum digital entregue em até 30 dias, com reconhecimento facial.',
+        text: 'Álbum digital disponibilizado em galeria online, com reconhecimento facial.',
       },
     ],
     faqs: [
@@ -308,10 +301,6 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
           'A duração da cobertura é definida no pacote contratado e pode incluir a festa até seu encerramento, conforme a necessidade da turma.',
       },
     ],
-    testimonial: {
-      name: 'Comissão de Formatura — Baile de Gala · Grande SP',
-      text: 'Vieram até Guarulhos com toda a estrutura. Registraram cada momento do baile com muita sensibilidade. Álbum maravilhoso!',
-    },
     galleryAlts: [
       'Baile de formatura em São Paulo - Pixi Formaturas',
       'Jantar de gala de formatura - Pixi Formaturas',
@@ -364,7 +353,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       },
       {
         title: 'Entrega da galeria digital',
-        text: 'Álbum digital entregue em até 30 dias, com reconhecimento facial.',
+        text: 'Álbum digital disponibilizado em galeria online, com reconhecimento facial.',
       },
     ],
     faqs: [
@@ -389,10 +378,6 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
           'Pode complementar ou substituir, conforme a escolha da turma. Muitas turmas optam por ter os dois registros: o tradicional e o personalizado.',
       },
     ],
-    testimonial: {
-      name: 'Comissão de Formatura — Ensaio Externo · Zona Leste',
-      text: 'O ensaio externo foi incrível, a equipe escolheu um ótimo local e todo mundo amou as fotos. Super recomendo!',
-    },
     galleryAlts: [
       'Ensaio personalizado de turma de formatura em São Paulo - Pixi Formaturas',
       'Ensaio temático de formatura - Pixi Formaturas',
@@ -413,10 +398,10 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     body: [
       'Diferente do ensaio personalizado — que parte de um conceito criativo e temático definido junto à comissão —, o ensaio externo tem como foco principal a locação em si: o cenário histórico, a luz do dia e a espontaneidade de fotografar fora de um ambiente controlado. É a opção certa para turmas que querem fotos descontraídas, com arquitetura monumental e jardins ao fundo, sem necessariamente construir um tema específico para a sessão.',
       'Nossa locação favorita para ensaios externos em São Paulo é o Museu do Ipiranga (Museu Paulista da USP), no bairro do Ipiranga, Zona Sul da cidade. Reaberto em 2022 após uma ampla restauração, o museu reúne arquitetura eclética do fim do século XIX, jardins simétricos, escadaria monumental e esculturas — cenários que dificilmente são encontrados juntos em um único lugar de São Paulo.',
-      'Um dos grandes diferenciais do Museu do Ipiranga é ser um espaço público e gratuito, sem restrição para uso comercial em ensaios fotográficos — diferente de outros parques da cidade que passaram a exigir taxas altas de autorização para sessões de formatura, o que inviabiliza o uso comercial em muitos casos. Isso torna o Museu do Ipiranga uma escolha tranquila tanto para o planejamento quanto para o orçamento da turma.',
+      'Um dos diferenciais do Museu do Ipiranga é ser uma locação pública, com orientação sobre a visita durante o planejamento: a equipe ajuda a comissão a definir o dia, o horário e o ponto de encontro da sessão. Isso facilita a organização e a logística do ensaio da turma.',
       'O entorno do museu também é facilmente acessível a partir de todas as zonas de São Paulo e das cidades do ABC Paulista, o que facilita a logística no dia do ensaio — tanto para turmas da capital quanto para turmas de escolas e universidades da região metropolitana.',
       'Cada horário do dia realça de forma diferente a fachada monumental do museu: a luz da manhã incide diretamente sobre a escadaria e os jardins frontais, enquanto o fim da tarde — o chamado golden hour — banha a fachada eclética com um tom dourado que valoriza bastante os retratos individuais e as fotos em grupo.',
-      'A logística do ensaio também é planejada com antecedência: por ser um espaço público e gratuito, não é necessária autorização prévia para grupos de turma, mas orientamos a comissão sobre o melhor dia da semana e horário para evitar maior movimento de visitantes, além de definir ponto de encontro e tempo estimado de sessão.',
+      'A logística do ensaio também é planejada com antecedência: por se tratar de uma locação pública, orientamos a comissão durante o planejamento sobre o melhor dia da semana e horário para evitar maior movimento de visitantes, além de definir ponto de encontro e tempo estimado de sessão.',
       'O resultado é uma galeria com fotos em grupo, retratos individuais e registros espontâneos da turma, sempre com a fachada monumental, os jardins ou a escadaria histórica como pano de fundo — um contraponto natural às fotos de estúdio e um complemento comum à cobertura de colação de grau e baile de gala.',
       'Do ponto de vista técnico, fotografar no Museu do Ipiranga exige um olhar diferente do trabalho em estúdio: a equipe precisa ler a luz disponível no momento — sol direto na fachada, sombra dos jardins, luz refletida na escadaria — e se adaptar rapidamente durante a sessão, já que a iluminação muda ao longo do horário e do deslocamento entre os pontos do museu. É um trabalho mais próximo da fotografia documental do que da fotografia de estúdio tradicional, com composição pensada a partir do que o cenário monumental oferece naquele momento específico.',
       'Recomendamos que a turma pense com antecedência no figurino do ensaio: cores que contrastam com a fachada clara e os jardins (tons mais escuros ou vibrantes, por exemplo) costumam se destacar melhor nas fotos. Sapatos confortáveis também fazem diferença, já que boa parte do ensaio envolve caminhar entre a fachada, os jardins e a escadaria do museu.',
@@ -427,7 +412,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     ],
     extraSection: {
       title: 'Ensaio externo ou ensaio personalizado?',
-      text: 'As duas opções são complementares, não concorrentes. O ensaio externo tem como ponto de partida a locação — o Museu do Ipiranga, com sua fachada monumental e luz natural — e funciona bem para turmas que querem fotos autênticas sem um tema elaborado. Já o ensaio personalizado parte de um conceito criativo definido com a comissão, podendo inclusive acontecer no mesmo museu como parte de uma proposta temática. Se a turma já sabe que quer fotografar no Museu do Ipiranga sem uma narrativa específica, o ensaio externo atende bem. Se a ideia é construir um conceito visual mais elaborado — inspirado em um filme, uma época ou uma estética específica —, vale conhecer também o nosso serviço de ensaio personalizado. Em caso de dúvida sobre qual serviço combina mais com a proposta da turma, nossa equipe ajuda a decidir durante a reunião inicial de planejamento, sem custo adicional.',
+      text: 'As duas opções são complementares, não concorrentes. O ensaio externo tem como ponto de partida a locação — o Museu do Ipiranga, com sua fachada monumental e luz natural — e funciona bem para turmas que querem fotos autênticas sem um tema elaborado. Já o ensaio personalizado parte de um conceito criativo definido com a comissão, podendo inclusive acontecer no mesmo museu como parte de uma proposta temática. Se a turma já sabe que quer fotografar no Museu do Ipiranga sem uma narrativa específica, o ensaio externo atende bem. Se a ideia é construir um conceito visual mais elaborado — inspirado em um filme, uma época ou uma estética específica —, vale conhecer também o nosso serviço de ensaio personalizado. Em caso de dúvida sobre qual serviço combina mais com a proposta da turma, nossa equipe ajuda a decidir durante a reunião inicial de planejamento.',
     },
     included: [
       'Reunião de planejamento para definição de horário e roteiro no Museu do Ipiranga',
@@ -452,7 +437,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       },
       {
         title: 'Entrega da galeria digital',
-        text: 'Álbum digital entregue em até 30 dias, com reconhecimento facial.',
+        text: 'Álbum digital disponibilizado em galeria online, com reconhecimento facial.',
       },
     ],
     faqs: [
@@ -464,12 +449,12 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       {
         question: 'Por que o Museu do Ipiranga é a locação recomendada para ensaio externo?',
         answer:
-          'O Museu do Ipiranga (Museu Paulista da USP) é público e gratuito, sem restrição para uso comercial em ensaios de formatura, com fachada monumental, jardins amplos e escadaria histórica — além de fácil acesso a partir de todas as zonas de São Paulo e do ABC Paulista.',
+          'O Museu do Ipiranga (Museu Paulista da USP) é uma locação pública, com orientação sobre a visita durante o planejamento, e reúne fachada monumental, jardins amplos e escadaria histórica — além de fácil acesso a partir de todas as zonas de São Paulo e do ABC Paulista.',
       },
       {
         question: 'É preciso autorização para fotografar no Museu do Ipiranga?',
         answer:
-          'Por ser um espaço público e gratuito, não é necessária autorização prévia para grupos de turma. Orientamos a comissão sobre o melhor dia e horário para a sessão durante o planejamento.',
+          'As regras de uso do espaço são definidas pela instituição e podem mudar; por isso a Pixi orienta a comissão sobre a visita durante o planejamento, incluindo o melhor dia e horário para a sessão.',
       },
       {
         question: 'Quanto tempo dura o ensaio externo no Museu do Ipiranga?',
@@ -487,10 +472,6 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
           'Sim. Turmas que já contrataram outras coberturas com a Pixi (colação de grau, baile de gala) podem incluir o ensaio externo depois, e turmas que só querem esse serviço também podem contratá-lo isoladamente.',
       },
     ],
-    testimonial: {
-      name: 'Comissão de Formatura — Ensaio Externo · Museu do Ipiranga',
-      text: 'Escolhemos o Museu do Ipiranga e a Pixi cuidou de tudo, desde o horário até os pontos de foto na fachada e nos jardins. As fotos ficaram naturais, sem parecer posadas demais. Recomendamos muito.',
-    },
     galleryAlts: [
       'Ensaio externo de formatura no Museu do Ipiranga - Pixi Formaturas',
       'Ensaio de turma na fachada do Museu Paulista da USP - Pixi Formaturas',
@@ -539,7 +520,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       },
       {
         title: 'Entrega da galeria digital',
-        text: 'Álbum digital entregue em até 30 dias, com reconhecimento facial.',
+        text: 'Álbum digital disponibilizado em galeria online, com reconhecimento facial.',
       },
     ],
     faqs: [
@@ -564,10 +545,6 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
           'Sim. A organização da logística e do cronograma é pensada justamente para acomodar turmas grandes de forma eficiente.',
       },
     ],
-    testimonial: {
-      name: 'Comissão de Formatura — Photo Day · São Paulo',
-      text: 'O Photo Day foi perfeito! Conseguimos fotos em três cenários diferentes no mesmo dia, sem perder tempo. A organização da Pixi foi impecável.',
-    },
     galleryAlts: [
       'Photo Day exclusivo de formatura em São Paulo - Pixi Formaturas',
       'Sessão de fotos em múltiplos cenários - Photo Day - Pixi Formaturas',
@@ -641,10 +618,6 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
           'Sim. É uma tradição em muitas escolas e universidades de São Paulo, geralmente realizado meses antes da cerimônia oficial.',
       },
     ],
-    testimonial: {
-      name: 'Comissão de Formatura — Pré-Eventos · Zona Norte',
-      text: 'Contratamos a Pixi para cobrir nosso chá de turma e ficou tão bom que decidimos fechar com eles para a formatura inteira!',
-    },
     galleryAlts: [
       'Chá de turma de formatura em São Paulo - Pixi Formaturas',
       'Reunião da comissão de formatura - Pixi Formaturas',
@@ -660,10 +633,10 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     h1: 'Álbum Digital de Formatura em São Paulo',
     intro: [
       'O álbum digital de formatura é a forma mais prática e rápida de receber e compartilhar todas as fotos da turma, em alta resolução e organizadas por evento.',
-      'A Pixi Formaturas entrega álbuns digitais de formatura em até 30 dias, com galeria online de alta resolução, link de download e reconhecimento facial para toda a turma em São Paulo.',
+      'A Pixi Formaturas entrega álbuns digitais de formatura com galeria online de alta resolução, link de download e reconhecimento facial para toda a turma em São Paulo.',
     ],
     body: [
-      'Depois de meses de espera e um dia inteiro de celebração, nada mais frustrante do que esperar meses para receber as fotos da formatura. Por isso, a entrega ágil é um dos pilares do trabalho da Pixi Formaturas.',
+      'Depois de um dia inteiro de celebração, a turma quer rever as fotos com tranquilidade. A agilidade na organização e disponibilização das fotos é parte importante do serviço, e a organização da entrega é um dos pilares do trabalho da Pixi Formaturas.',
       'Nosso álbum digital é uma galeria online organizada por evento — fotos de turma, ensaio externo, colação de grau, baile de gala — facilitando a navegação e a busca pelas imagens de cada momento.',
       'Um dos recursos mais valorizados pelos nossos clientes é o reconhecimento facial: a tecnologia identifica automaticamente cada aluno nas fotos, permitindo que cada formando acesse rapidamente todas as imagens em que aparece, sem precisar navegar foto por foto em uma galeria com centenas de imagens.',
       'Todas as fotos são entregues em alta resolução, prontas para impressão, com link de download individual e compartilhamento facilitado entre os alunos, familiares e amigos.',
@@ -675,7 +648,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       'Fotos em alta resolução, prontas para impressão',
       'Reconhecimento facial automático por aluno',
       'Link de download individual e compartilhamento facilitado',
-      'Entrega em até 30 dias após o último evento',
+      'Prazo de entrega combinado com a comissão',
       'Disponibilidade prolongada da galeria online',
     ],
     steps: [
@@ -693,7 +666,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       },
       {
         title: 'Entrega da galeria digital',
-        text: 'Em até 30 dias, a turma recebe o link de acesso e download.',
+        text: 'A turma recebe o link de acesso e download.',
       },
     ],
     faqs: [
@@ -705,7 +678,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       {
         question: 'Quanto tempo leva para receber o álbum digital?',
         answer:
-          'O álbum digital é entregue em até 30 dias após o último evento da formatura coberto pela Pixi Formaturas.',
+          'O prazo de entrega é combinado com a comissão durante o orçamento personalizado e informado antes da contratação.',
       },
       {
         question: 'O reconhecimento facial funciona para todos os alunos da turma?',
@@ -723,10 +696,6 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
           'A galeria permanece disponível por um período prolongado após a entrega, garantindo tempo para toda a turma acessar e baixar as fotos.',
       },
     ],
-    testimonial: {
-      name: 'Comissão de Formatura — Álbum Digital · Zona Sul',
-      text: 'A Pixi acompanhou cada etapa da nossa formatura com muito profissionalismo. As fotos ficaram lindas e o álbum digital chegou antes do prazo!',
-    },
     galleryAlts: [
       'Galeria digital de fotos de formatura - Pixi Formaturas',
       'Álbum digital de formatura em alta resolução - Pixi Formaturas',
@@ -800,10 +769,6 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
           'Sim. Além do álbum principal da turma, é possível produzir exemplares individuais ou para homenageados, conforme a demanda.',
       },
     ],
-    testimonial: {
-      name: 'Comissão de Formatura — Álbum Impresso · Zona Oeste',
-      text: 'O álbum impresso ficou maravilhoso, com um acabamento muito acima do esperado. Toda a turma adorou guardar essa lembrança física.',
-    },
     galleryAlts: [
       'Álbum impresso personalizado de formatura - Pixi Formaturas',
       'Capa personalizada de álbum de turma - Pixi Formaturas',
@@ -877,10 +842,6 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
           'O processo de identificação é otimizado para funcionar a partir das próprias fotos do evento, sem necessidade de cadastros complexos prévios.',
       },
     ],
-    testimonial: {
-      name: 'Comissão de Formatura — Identificação Personalizada · São Paulo',
-      text: 'Com tantas fotos de todos os eventos, o reconhecimento facial facilitou demais a vida da turma para encontrar as fotos de cada um.',
-    },
     galleryAlts: [
       'Reconhecimento facial em galeria de fotos de formatura - Pixi Formaturas',
       'Identificação personalizada de alunos em fotos - Pixi Formaturas',
@@ -954,10 +915,6 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
           'Para a maioria das turmas, sim. Mas é possível combinar a entrega digital com o álbum impresso personalizado, conforme a necessidade.',
       },
     ],
-    testimonial: {
-      name: 'Comissão de Formatura — Soluções Digitais · Centro',
-      text: 'A plataforma digital facilitou muito a organização da entrega das fotos para uma turma grande. Tudo muito prático e bem resolvido.',
-    },
     galleryAlts: [
       'Plataforma digital de fotos de formatura - Pixi Formaturas',
       'Galeria online integrada de formatura - Pixi Formaturas',
@@ -965,5 +922,357 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       'Acesso digital às fotos de formatura - Pixi Formaturas',
     ],
     galleryImages: BAILE_DE_GALA_IMAGES.slice(4, 8),
+  },
+
+  'ensaio-meio-medico': {
+    slug: 'ensaio-meio-medico',
+    name: 'Ensaio de Meio de Curso e Meio Médico',
+    h1: 'Ensaio de Meio de Curso e Meio Médico em SP',
+    serviceType: 'Fotografia de Formatura Universitária',
+    lastModified: '2026-11-24',
+    intro: [
+      'O ensaio de meio de curso é o registro fotográfico de um marco que muitas turmas de Medicina e de outros cursos da área da saúde fazem questão de celebrar antes da formatura: a passagem pela metade da graduação e a chegada às etapas mais práticas, como o ciclo clínico e o internato.',
+      'A Pixi Formaturas realiza ensaios de meio de curso para turmas universitárias em São Paulo. A equipe vai até a faculdade ou até a locação escolhida pela turma e planeja a sessão em conjunto com a comissão, do roteiro ao figurino.',
+    ],
+    body: [
+      'O ensaio de meio de curso não é a formatura. A formatura, com colação de grau, jaleco e beca, encerra a graduação e tem o seu próprio conjunto de serviços para turmas de Medicina, apresentado na página de [empresas de formatura para Medicina](/empresas-de-formatura-medicina/). O meio de curso, por sua vez, é uma pausa no meio do caminho: a turma se reúne, registra a história construída até ali e olha para as etapas que ainda virão.',
+      'Por ser um momento menos protocolar do que a colação de grau, o ensaio de meio de curso pode ter um clima descontraído. A turma participa da escolha do estilo das fotos, e a equipe conduz a sessão com direção de poses para que todos fiquem à vontade, tanto nas fotos de grupo quanto nos retratos individuais.',
+      'A locação é definida junto com a turma. O ensaio pode acontecer na própria faculdade, aproveitando fachadas, pátios, corredores e outros espaços que a instituição autorize, em uma locação externa escolhida pela turma ou em estúdio, com fundo neutro e iluminação controlada. Nossa estrutura móvel permite levar equipamento de fotografia e iluminação até o local combinado.',
+      'Quando a turma deseja registrar o ambiente de estágio, o ensaio também pode ser planejado em clínicas, hospitais ou outros espaços de prática, sempre conforme a autorização da instituição responsável. Nesses ambientes, o planejamento prioriza a privacidade: o roteiro é definido com a instituição para não expor pacientes, prontuários ou áreas restritas, e o que pode ou não ser fotografado é combinado antes do dia da sessão.',
+      'O figurino é decisão da turma. Algumas turmas preferem roupas casuais, outras escolhem o jaleco e acessórios do curso, e há quem combine estilos diferentes para as fotos em grupo e para os retratos individuais. Orientamos a comissão sobre cores, horário e luz para que o resultado combine com o local escolhido.',
+      'Além das fotos de turma e dos retratos individuais, é possível fotografar grupos menores, como amigos próximos e grupos de estudo, imagens perfeitas para compartilhar nas redes sociais e guardar como lembrança. Todas as fotos passam por seleção e tratamento profissional antes de entrar na galeria digital da turma.',
+      'O ensaio de meio de curso também pode ser combinado com a cobertura da formatura, para manter uma identidade visual coerente entre as duas etapas do curso. Para conhecer referências de ensaios universitários e da área da saúde, veja os artigos [Ensaio de Formatura de Medicina em SP](/blog/ensaio-formatura-medicina-sp/), [Ensaios Médicos de Formatura](/blog/ensaios-medicos-formatura/), [Fotos de Formatura de Medicina](/blog/fotos-formatura-medicina/) e [Ensaio de Formatura de Enfermagem](/blog/ensaio-formatura-enfermagem/).',
+      'No dia do ensaio, a equipe organiza a sessão para que ninguém espere sem necessidade. Como a agenda da turma pode ser apertada, o planejamento procura concentrar a sessão em horários combinados com antecedência, definir a ordem dos grupos e prever pausas para troca de roupa e descanso, de modo que o ensaio seja tranquilo e produtivo para todos os formandos.',
+      'Em locações externas, a luz natural muda ao longo do dia, e a escolha do horário faz diferença no resultado. A equipe orienta a comissão sobre os melhores horários para o local escolhido e sobre alternativas em caso de mau tempo. Em ambientes internos ou em estúdio, levamos iluminação própria para manter a qualidade das fotos independentemente das condições do local.',
+      'O ensaio de meio de curso também pode ser adaptado a outros cursos da área da saúde. O conceito, o figurino e os ambientes mudam de acordo com a turma, e a equipe ajuda a comissão a definir uma proposta que represente a identidade do curso, sem depender de modelos prontos e sem exigir que a turma siga um padrão único.',
+      'Se a sua turma quer registrar o meio do curso, a Pixi Formaturas ajuda a definir locação, figurino e roteiro, e também a decidir se o ensaio faz mais sentido na faculdade, ao ar livre ou em estúdio. Para turmas que já estão no internato, veja também a página de [fotografia de internato e clínica](/servicos/internato-clinica/).',
+    ],
+    extraSection: {
+      title: 'Meio de curso ou formatura: qual é a diferença?',
+      text: 'A formatura marca o encerramento da graduação e normalmente envolve colação de grau, cerimônias e festa, com cobertura fotográfica organizada em torno desses eventos. O ensaio de meio de curso acontece antes disso, no meio do percurso, e tem outro objetivo: registrar a turma em um momento de transição, sem o formato de cerimônia. Por isso, o roteiro é mais livre e a locação é mais flexível. As duas opções se complementam, e a turma pode conversar com a equipe da Pixi sobre combinar as duas etapas, mantendo o mesmo estilo de fotografia ao longo do curso.',
+    },
+    included: [
+      'Reunião de planejamento com a comissão para definir locação, figurino e roteiro',
+      'Ensaio na faculdade, em locação externa escolhida pela turma ou em estúdio',
+      'Fotos de turma, retratos individuais e de grupos menores',
+      'Direção de poses e orientação sobre figurino, horário e luz',
+      'Ensaio em ambientes de estágio apenas quando a instituição autoriza',
+      'Galeria digital com reconhecimento facial por aluno',
+    ],
+    steps: [
+      {
+        title: 'Alinhamento com a comissão',
+        text: 'Definimos a data, a locação e o estilo do ensaio junto com a turma.',
+      },
+      {
+        title: 'Planejamento do roteiro',
+        text: 'Organizamos os pontos de fotografia, o horário de luz e os grupos que serão fotografados.',
+      },
+      {
+        title: 'Realização do ensaio',
+        text: 'A equipe leva a estrutura até o local e conduz a sessão com direção de poses.',
+      },
+      {
+        title: 'Entrega da galeria digital',
+        text: 'As fotos tratadas são disponibilizadas em galeria online, com reconhecimento facial por aluno.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'O que é o ensaio de meio de curso?',
+        answer:
+          'É o registro fotográfico de um marco no meio da graduação, como a chegada ao ciclo clínico ou ao internato. Pode ser feito por turmas de Medicina e de outros cursos da área da saúde que querem celebrar essa etapa antes da formatura.',
+      },
+      {
+        question: 'Qual a diferença entre o ensaio de meio de curso e a formatura?',
+        answer:
+          'A formatura encerra a graduação, com colação de grau e outros eventos. O ensaio de meio de curso acontece no meio do percurso, sem o formato de cerimônia, e tem roteiro e locação mais flexíveis.',
+      },
+      {
+        question: 'Onde o ensaio pode ser realizado?',
+        answer:
+          'Na própria faculdade, em locações externas escolhidas pela turma ou em estúdio. A equipe leva a estrutura de fotografia e iluminação até o local combinado.',
+      },
+      {
+        question: 'É possível fotografar em clínicas e hospitais de estágio?',
+        answer:
+          'Somente quando a instituição responsável autoriza. Nesse caso, o roteiro é combinado com antecedência para preservar a privacidade de pacientes, prontuários e áreas restritas.',
+      },
+      {
+        question: 'A turma pode usar jaleco no ensaio?',
+        answer:
+          'Sim, o figurino é escolha da turma. Algumas preferem jaleco e acessórios do curso, outras roupas casuais, e é possível combinar estilos diferentes nas fotos em grupo e nos retratos individuais.',
+      },
+      {
+        question: 'Como solicitar um orçamento?',
+        answer:
+          'O orçamento é personalizado, de acordo com o tamanho da turma, a locação e o que será fotografado. Basta entrar em contato pelo WhatsApp e informar o curso, a faculdade e o número aproximado de formandos.',
+      },
+    ],
+    galleryAlts: [],
+  },
+
+  'culto-missa-formatura': {
+    slug: 'culto-missa-formatura',
+    name: 'Culto e Missa de Formatura',
+    h1: 'Fotografia de Culto e Missa de Formatura',
+    serviceType: 'Fotografia de Formatura',
+    lastModified: '2026-11-24',
+    intro: [
+      'A missa e o culto de formatura são celebrações religiosas que muitas turmas incluem na programação para agradecer pela conclusão de uma etapa. É um momento de emoção, de presença das famílias e de silêncio, que pede da fotografia discrição e respeito ao rito.',
+      'A Pixi Formaturas realiza a cobertura fotográfica de missas e cultos de formatura em São Paulo, com equipe preparada para ambientes de pouca luz e para as regras de cada celebração. Quando a turma deseja, a cobertura pode ser complementada com filmagem.',
+    ],
+    body: [
+      'Cada celebração tem as suas próprias regras sobre onde o fotógrafo pode ficar, quando pode fotografar e o que deve ser evitado, e essas regras variam de comunidade para comunidade. Por isso, o primeiro passo do nosso trabalho é combinar o roteiro com a comissão e com o responsável pela celebração, para que a equipe saiba exatamente como atuar.',
+      'Durante a celebração, a equipe trabalha de forma discreta: posicionamento combinado previamente, deslocamento mínimo e sem interferir na liturgia. Para ambientes com pouca luz e restrição de flash, usamos equipamento profissional adequado, que permite fotografar sem iluminação artificial.',
+      'Os momentos registrados dependem da programação da celebração e do que for combinado com a comissão. Podem incluir a entrada da turma, os momentos de oração e de homenagem, a participação das famílias e a saída dos formandos. Também podem ser feitas fotos de grupo antes ou depois da celebração, quando o local e a comunidade permitem.',
+      'A missa ou o culto pode ser uma das etapas de um conjunto de eventos da formatura. Para a cerimônia oficial da instituição, veja a página de [fotografia de colação de grau](/servicos/colacao-de-grau/), e para a celebração e a festa da turma, a página de [colação festiva](/servicos/colacao-festiva/). A cobertura da celebração religiosa pode ser combinada com qualquer uma delas.',
+      'A fotografia é o foco da cobertura. Se a turma quiser, a equipe de audiovisual pode acompanhar o mesmo roteiro e registrar a celebração em vídeo, como complemento às fotos. Para saber mais, veja a página de [filmagem de formatura](/servicos/filmagem-formatura/).',
+      'Toda a cobertura é planejada com antecedência junto à comissão: horário, local, regras da comunidade, pessoas que devem ser fotografadas e quem será o contato da equipe no dia. Quanto mais cedo esses detalhes são definidos, mais tranquila fica a atuação da equipe durante a celebração.',
+      'A turma também pode se preparar para a celebração. Conversamos com a comissão sobre o figurino mais adequado ao ambiente, o horário de chegada dos formandos e os grupos que devem ser fotografados, para que a organização do dia seja simples e a equipe possa concentrar a atenção nos momentos que importam.',
+      'As famílias e os convidados fazem parte da celebração, e a cobertura pode incluir o registro dos formandos com seus familiares, sempre respeitando o ambiente e as regras da comunidade. Quando a comunidade permite, fotos de grupo com as famílias antes ou depois da celebração podem render imagens de grande valor afetivo.',
+      'A equipe também cuida da própria postura durante a celebração: traje discreto, silêncio nos deslocamentos e atenção aos momentos de oração e de homenagem. A ideia é que a presença da fotografia seja percebida o mínimo possível, e que a celebração aconteça com a tranquilidade que o momento merece.',
+      'Cada celebração é única, e o roteiro de fotografia se adapta a ela. Em algumas, a turma entra em cortejo; em outras, já está acomodada quando a celebração começa. Em algumas, há momentos de bênção ou de entrega de lembranças; em outras, o foco é a leitura e a oração. Por isso, conversamos antes com a comissão para entender como será a programação e definir quais momentos são prioritários para a turma.',
+      'Depois da celebração, as fotos passam por seleção e tratamento profissional e são entregues em galeria digital com reconhecimento facial, para que cada formando e cada família encontrem rapidamente as imagens em que aparecem. Se a sua turma está organizando uma missa ou um culto de formatura, a Pixi Formaturas ajuda a planejar a cobertura de acordo com a celebração.',
+    ],
+    extraSection: {
+      title: 'Missa ou culto, colação oficial e festa: como se complementam?',
+      text: 'A celebração religiosa, a colação de grau e a festa são momentos diferentes da formatura, e cada um pede um olhar fotográfico diferente. Na celebração religiosa, o foco é a discrição e a emoção contida. Na colação oficial, o foco é o protocolo da instituição, com entrada da turma, discursos e entrega simbólica dos diplomas. Na festa, o foco é a espontaneidade, com jantar, brindes e pista de dança. Quando a mesma equipe acompanha mais de um desses momentos, o álbum final tem um padrão visual mais coerente, e a turma pode conversar com a Pixi sobre quais deles quer incluir na cobertura.',
+    },
+    included: [
+      'Reunião de alinhamento com a comissão e com o responsável pela celebração',
+      'Cobertura fotográfica discreta, sem interferir na celebração',
+      'Equipamento adequado para ambientes com pouca luz e restrição de flash',
+      'Fotos de grupo antes ou depois da celebração, quando o local permite',
+      'Possibilidade de filmagem como complemento à fotografia',
+      'Galeria digital com reconhecimento facial por aluno',
+    ],
+    steps: [
+      {
+        title: 'Alinhamento do roteiro',
+        text: 'Combinamos com a comissão e com o responsável pela celebração as regras e os momentos a registrar.',
+      },
+      {
+        title: 'Planejamento do posicionamento',
+        text: 'Definimos onde a equipe ficará para fotografar sem interferir na celebração.',
+      },
+      {
+        title: 'Cobertura da celebração',
+        text: 'A equipe registra, com discrição, os momentos combinados.',
+      },
+      {
+        title: 'Entrega da galeria digital',
+        text: 'As fotos tratadas são disponibilizadas em galeria online, com reconhecimento facial por aluno.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'A cobertura de missa e culto de formatura interfere na celebração?',
+        answer:
+          'Não deve. A equipe trabalha de forma discreta, com posicionamento combinado antes e equipamento adequado para pouca luz, sem uso de flash quando a comunidade assim solicita.',
+      },
+      {
+        question: 'Como é combinada a cobertura com a comunidade responsável pela celebração?',
+        answer:
+          'A cobertura é planejada de acordo com a celebração e com as regras da comunidade. Conte para a equipe como será a cerimônia da sua turma, para que o roteiro seja combinado com respeito às suas características.',
+      },
+      {
+        question: 'É permitido usar flash durante a celebração?',
+        answer:
+          'Depende das regras de cada comunidade. Por isso, trabalhamos com equipamento preparado para ambientes com pouca luz e restrição de flash, e combinamos o que é permitido antes do evento.',
+      },
+      {
+        question: 'Dá para incluir filmagem da celebração?',
+        answer:
+          'Sim. A filmagem pode ser incluída como complemento da cobertura fotográfica, conforme combinado com a comissão e com a comunidade responsável pela celebração.',
+      },
+      {
+        question: 'A missa ou o culto pode ser combinado com outros eventos da formatura?',
+        answer:
+          'Sim. A cobertura pode ser combinada com a colação de grau, a colação festiva, o jantar e o baile, conforme o pacote escolhido pela turma.',
+      },
+      {
+        question: 'Como solicitar um orçamento?',
+        answer:
+          'O orçamento é personalizado, de acordo com o tamanho da turma, a programação e os serviços escolhidos. Basta entrar em contato pelo WhatsApp e contar como será a celebração da sua turma.',
+      },
+    ],
+    galleryAlts: [],
+  },
+
+  'internato-clinica': {
+    slug: 'internato-clinica',
+    name: 'Fotografia de Internato e Clínica',
+    h1: 'Fotografia de Internato e Clínica para Formandos de Medicina',
+    serviceType: 'Fotografia de Formatura Universitária',
+    lastModified: '2026-11-24',
+    intro: [
+      'O ciclo clínico e o internato estão entre as fases mais marcantes da graduação em Medicina: é quando a rotina de estudo se aproxima da prática, e a turma passa a viver o curso em ambientes muito diferentes da sala de aula. Registrar essa fase é uma forma de guardar a memória desse período.',
+      'A Pixi Formaturas realiza o registro fotográfico de etapas importantes da graduação em Medicina, com ensaios temáticos planejados junto à turma e conforme a autorização das instituições envolvidas. A equipe leva a estrutura até o local combinado.',
+    ],
+    body: [
+      'O registro de internato e clínica é diferente de uma formatura. Aqui, o objetivo é retratar o formando em seu percurso: o jaleco, os instrumentos do curso, os ambientes de estudo e de prática e o companheirismo com os colegas. A formatura de Medicina, com colação de grau e beca branca, tem os seus próprios serviços, descritos na página de [empresas de formatura para Medicina](/empresas-de-formatura-medicina/).',
+      'Os ensaios temáticos são planejados junto à turma. A comissão e a equipe definem o conceito, os ambientes e o figurino, que podem incluir jaleco, acessórios do curso e roupas casuais. Também é possível fotografar grupos menores, como amigos próximos e grupos de rodízio ou de estágio, além dos retratos individuais.',
+      'Quando a turma deseja fotografar em ambientes de prática clínica, como hospitais, clínicas e unidades de saúde, o ensaio depende sempre da autorização da instituição responsável. A equipe combina com antecedência o dia, o horário e as áreas liberadas, e o planejamento prioriza a privacidade: o roteiro é definido para não expor pacientes, prontuários ou áreas restritas.',
+      'Nem sempre a fotografia em ambiente clínico é possível, e isso não impede o ensaio. A faculdade, com seus laboratórios, salas e espaços de convivência, quando autorizados, e as locações externas escolhidas pela turma também permitem registrar essa fase com identidade visual própria. A equipe ajuda a turma a escolher a opção mais adequada ao que a instituição autoriza.',
+      'A estrutura da Pixi é móvel: levamos equipamento de fotografia e iluminação até o local combinado, e a equipe se adapta ao espaço disponível, inclusive em ambientes internos com pouca luz. O trabalho é planejado para não atrapalhar a rotina da instituição.',
+      'O ensaio de internato e clínica pode ser combinado com o [ensaio de meio de curso e meio médico](/servicos/ensaio-meio-medico/), que registra a turma na metade da graduação, e com a cobertura da formatura. Assim, a turma mantém um padrão visual coerente ao longo do curso, da metade até a colação de grau.',
+      'Os conceitos do ensaio variam de turma para turma. Algumas preferem uma proposta mais clássica, com jaleco e acessórios do curso em ambientes da faculdade; outras buscam um estilo mais descontraído, em locações externas, com roupas casuais e fotos em movimento. A equipe ajuda a turma a transformar a ideia em um roteiro de fotografia viável para o local e o horário disponíveis.',
+      'A autorização para fotografar em ambientes de prática é da instituição e pode ser solicitada pela turma ou pela comissão. A equipe orienta sobre as informações que podem ser necessárias, como data, horário, número de pessoas e equipamentos, e adapta o roteiro ao que for liberado, para que o ensaio seja planejado dentro das regras do local.',
+      'Os retratos individuais têm um papel especial nesse tipo de ensaio, porque registram cada formando em uma fase de transição. Eles podem ser feitos com ou sem jaleco, em ambientes diferentes, e complementam as fotos de grupo, que mostram a união da turma. Todas as imagens passam por seleção e tratamento profissional antes da entrega.',
+      'O ensaio também pode servir como registro coletivo de uma etapa vivida em conjunto. Fotos em que a turma aparece reunida, em ambientes que lembram a rotina do curso, podem ter grande valor afetivo com o passar do tempo, e a equipe organiza os grupos para que todos os formandos participem, mesmo quando as agendas de estágio dificultam reunir todo mundo ao mesmo tempo.',
+      'Para planejar o registro do internato da sua turma, o primeiro passo é conversar com a equipe da Pixi Formaturas sobre o conceito, as locações possíveis e o que a instituição autoriza. A partir daí, montamos o roteiro e um orçamento personalizado.',
+    ],
+    extraSection: {
+      title: 'Ambiente clínico ou faculdade: onde fotografar?',
+      text: 'Não existe uma resposta única. Ambientes de prática clínica têm valor simbólico para a turma, mas dependem de autorização, têm regras de privacidade e podem ter restrições de horário e de acesso. A faculdade e as locações externas são mais flexíveis e permitem planejar o ensaio com mais liberdade de roteiro, figurino e horário. A equipe da Pixi ajuda a turma a avaliar as opções durante a reunião de planejamento e pode combinar mais de um ambiente, conforme o que a instituição autorizar.',
+    },
+    included: [
+      'Reunião de planejamento para definir conceito, ambientes e figurino',
+      'Ensaio temático na faculdade, em locação externa ou em ambiente de prática, quando autorizado',
+      'Retratos individuais, fotos de turma e de grupos menores',
+      'Planejamento que preserva a privacidade de pacientes, prontuários e áreas restritas',
+      'Equipamento de fotografia e iluminação levado até o local combinado',
+      'Galeria digital com reconhecimento facial por aluno',
+    ],
+    steps: [
+      {
+        title: 'Alinhamento do conceito',
+        text: 'Definimos junto com a turma o conceito, o figurino e os ambientes desejados para o ensaio.',
+      },
+      {
+        title: 'Autorização e roteiro',
+        text: 'Verificamos o que a instituição autoriza e organizamos o horário e as áreas liberadas.',
+      },
+      {
+        title: 'Realização do ensaio',
+        text: 'A equipe leva a estrutura até o local e conduz a sessão com direção de poses.',
+      },
+      {
+        title: 'Entrega da galeria digital',
+        text: 'As fotos tratadas são disponibilizadas em galeria online, com reconhecimento facial por aluno.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'O que é a fotografia de internato e clínica?',
+        answer:
+          'É o registro fotográfico de uma fase marcante da graduação em Medicina, com ensaios temáticos planejados junto à turma, na faculdade, em locações externas ou em ambientes de prática, quando a instituição autoriza.',
+      },
+      {
+        question: 'É permitido fotografar em hospitais e clínicas?',
+        answer:
+          'Depende da autorização da instituição responsável. Quando autorizado, o roteiro é combinado com antecedência para preservar a privacidade de pacientes, prontuários e áreas restritas.',
+      },
+      {
+        question: 'E se a instituição não autorizar a fotografia no ambiente clínico?',
+        answer:
+          'O ensaio continua possível na faculdade ou em locações externas escolhidas pela turma, com o mesmo cuidado de planejamento e de direção de poses.',
+      },
+      {
+        question: 'Qual a diferença entre este ensaio, o de meio de curso e a formatura?',
+        answer:
+          'O ensaio de internato e clínica registra uma fase prática do curso. O de meio de curso registra a turma na metade da graduação, e a formatura encerra o curso, com colação de grau e outros eventos.',
+      },
+      {
+        question: 'A turma pode usar jaleco e acessórios do curso?',
+        answer:
+          'Sim. O figurino é decisão da turma, e a equipe orienta sobre cores e luz para que o resultado combine com o ambiente escolhido.',
+      },
+      {
+        question: 'Como solicitar um orçamento?',
+        answer:
+          'O orçamento é personalizado, de acordo com o tamanho da turma, os ambientes escolhidos e o que será fotografado. Basta entrar em contato pelo WhatsApp e informar o curso e o número aproximado de formandos.',
+      },
+    ],
+    galleryAlts: [],
+  },
+
+  'filmagem-formatura': {
+    slug: 'filmagem-formatura',
+    name: 'Filmagem de Formatura',
+    h1: 'Filmagem de Formatura em SP: Colação, Jantar e Baile',
+    serviceType: 'Filmagem de Formatura',
+    lastModified: '2026-11-24',
+    intro: [
+      'A filmagem de formatura registra em vídeo aquilo que a fotografia não consegue guardar sozinha: o som dos discursos, o movimento da pista de dança, a emoção das famílias e a energia de cada momento da cerimônia e da festa.',
+      'A Pixi Formaturas atua com fotografia de formatura desde 2015 e oferece a filmagem como complemento da cobertura fotográfica. Foto e vídeo são planejados juntos, a partir do mesmo roteiro definido com a comissão, para uma cobertura integrada do evento.',
+    ],
+    body: [
+      'A fotografia continua sendo o centro do trabalho da Pixi, e a filmagem entra como um complemento: o vídeo acrescenta movimento, som e narrativa ao registro fotográfico, sem substituí-lo. A turma pode escolher quais eventos quer acompanhar em vídeo, e a equipe monta a cobertura de acordo com o roteiro de cada um.',
+      'Na colação de grau, a filmagem exige discrição e conhecimento do protocolo: posicionamento combinado antes, deslocamento mínimo e atenção aos momentos de silêncio. O vídeo pode registrar a entrada da turma, os discursos, as homenagens e a entrega simbólica dos diplomas, de acordo com o que a instituição permite. Para conhecer a cobertura fotográfica da cerimônia oficial, veja a página de [colação de grau](/servicos/colacao-de-grau/).',
+      'No jantar e no baile, o vídeo captura o que melhor representa a noite: a chegada dos convidados, os brindes, os discursos de despedida, as coreografias e a pista de dança. A cobertura fotográfica dessa etapa é descrita na página de [jantar e baile de gala](/servicos/jantar-baile-de-gala/), e a celebração da turma em formato de festa, na de [colação festiva](/servicos/colacao-festiva/).',
+      'Um dos produtos possíveis da filmagem é o vídeo de melhores momentos: uma edição que reúne os trechos mais marcantes do evento em uma narrativa única, com imagem e som, pensada para ser compartilhada com a turma e com as famílias. A edição é feita a partir do material captado e combinada com a comissão.',
+      'Do ponto de vista técnico, filmar uma formatura exige preparo para ambientes de pouca luz, som de difícil captação e muito movimento, como auditórios, igrejas e salões de festa. A equipe trabalha com equipamento profissional e se adapta ao espaço de cada evento.',
+      'Como a fotografia e a filmagem seguem o mesmo roteiro, a atuação das duas frentes é combinada com antecedência para que uma não atrapalhe a outra: posicionamento, deslocamento e momentos prioritários são alinhados entre foto e vídeo antes do evento.',
+      'O roteiro de vídeo é definido junto com a comissão, evento por evento. Na colação de grau, os momentos prioritários costumam ser a entrada da turma, os discursos e a entrega dos diplomas; no jantar e no baile, a chegada, os brindes e a pista de dança. Quanto mais claro é o roteiro, mais fácil é para a equipe de vídeo estar no lugar certo na hora certa.',
+      'O som é parte essencial do vídeo. Discursos, homenagens e brindes ganham outra dimensão quando a fala é registrada com clareza, e por isso a equipe planeja a captação de áudio de acordo com as condições do local, que podem variar bastante entre um auditório, uma igreja e um salão de festa.',
+      'Depois do evento, o material passa por edição. A turma pode combinar com a equipe o estilo do vídeo e os momentos que gostaria de ver em destaque, e a entrega digital facilita o compartilhamento com as famílias e os amigos que não puderam estar presentes.',
+      'A escolha do que filmar depende do que é mais importante para a turma. Há turmas que priorizam a colação de grau e os discursos, outras que preferem registrar principalmente o jantar e o baile, e outras que querem acompanhar a formatura inteira. A equipe ajuda a comissão a decidir o formato mais adequado à programação e ao orçamento, apresentando as opções de cobertura de forma clara.',
+      'O material é entregue em formato digital, e a forma de entrega é combinada com a comissão. A filmagem pode ser combinada com os demais serviços de fotografia em um pacote integrado, e o orçamento é personalizado conforme os eventos escolhidos e o formato do vídeo desejado.',
+    ],
+    extraSection: {
+      title: 'Foto e vídeo: por que pensar nos dois juntos?',
+      text: 'Foto e vídeo contam a mesma história de formas diferentes. A fotografia congela o instante e rende imagens para o álbum, as redes sociais e os porta-retratos; o vídeo guarda o movimento e o som. Quando os dois são planejados juntos, a turma evita escolhas conflitantes de roteiro, de horários e de posicionamento, e o resultado final tem coerência visual: a mesma história contada em duas linguagens. Por isso, a filmagem da Pixi é oferecida como complemento da cobertura fotográfica, e a equipe ajuda a turma a definir o que faz sentido incluir em cada evento.',
+    },
+    included: [
+      'Filmagem de colação de grau, colação festiva, jantar e baile, conforme o pacote',
+      'Planejamento integrado com a cobertura fotográfica',
+      'Registro de discursos, homenagens e momentos da festa',
+      'Vídeo de melhores momentos, quando incluído no pacote',
+      'Equipamento profissional adequado a ambientes de pouca luz',
+      'Entrega em formato digital, combinada com a comissão',
+    ],
+    steps: [
+      {
+        title: 'Alinhamento com a comissão',
+        text: 'Definimos quais eventos serão filmados e o formato de vídeo desejado pela turma.',
+      },
+      {
+        title: 'Planejamento integrado',
+        text: 'Alinhamos o roteiro de foto e vídeo para que as duas frentes atuem sem interferir uma na outra.',
+      },
+      {
+        title: 'Filmagem do evento',
+        text: 'A equipe registra a cerimônia, o jantar e o baile conforme o roteiro combinado.',
+      },
+      {
+        title: 'Edição e entrega digital',
+        text: 'O material é editado, conforme o combinado, e entregue em formato digital.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'A filmagem substitui a fotografia?',
+        answer:
+          'Não. A filmagem é um complemento da cobertura fotográfica: o vídeo acrescenta movimento e som, e as fotos continuam sendo o registro principal do evento.',
+      },
+      {
+        question: 'Quais eventos podem ser filmados?',
+        answer:
+          'Colação de grau, colação festiva, jantar de gala e baile, conforme o roteiro combinado com a comissão e o que a instituição ou o espaço permite.',
+      },
+      {
+        question: 'O que é o vídeo de melhores momentos?',
+        answer:
+          'É uma edição que reúne os trechos mais marcantes do evento, com imagem e som, em uma narrativa única, pensada para ser compartilhada com a turma e com as famílias.',
+      },
+      {
+        question: 'Foto e vídeo são planejados juntos?',
+        answer:
+          'Sim. A cobertura é integrada: foto e vídeo seguem o mesmo roteiro e são alinhados antes do evento, para que uma frente não atrapalhe a outra.',
+      },
+      {
+        question: 'Como é feita a entrega do vídeo?',
+        answer:
+          'O material é entregue em formato digital, e a forma de entrega é combinada com a comissão durante o planejamento.',
+      },
+      {
+        question: 'Como solicitar um orçamento?',
+        answer:
+          'O orçamento é personalizado, de acordo com os eventos escolhidos e o formato do vídeo. Basta entrar em contato pelo WhatsApp e contar como será a formatura da sua turma.',
+      },
+    ],
+    galleryAlts: [],
   },
 }

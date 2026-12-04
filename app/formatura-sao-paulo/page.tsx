@@ -25,7 +25,7 @@ const FAQ_ITEMS = [
   {
     question: 'Qual o prazo de entrega das fotos de formatura em SP?',
     answer:
-      'Entregamos o álbum digital com galeria online em até 30 dias após o evento. As fotos passam por curadoria profissional, tratamento de cor e reconhecimento facial por aluno.',
+      'Entregamos o álbum digital com galeria online, com prazo combinado com a comissão. As fotos passam por curadoria profissional, tratamento de cor e reconhecimento facial por aluno.',
   },
   {
     question: 'Vocês fotografam formaturas de escolas públicas em São Paulo?',
@@ -62,9 +62,7 @@ export default function FormaturaSaoPauloPage() {
             <strong>fotografia de formatura escolar e universitária</strong> em{' '}
             <strong>São Paulo</strong>, atuando em todas as zonas da capital — Norte,
             Sul, Leste, Oeste e Centro — desde <strong>2015</strong>. Com equipamento
-            profissional full-frame, galeria online com reconhecimento facial e
-            entrega em até 30 dias, somos a escolha de dezenas de escolas públicas e
-            particulares na maior cidade do Brasil.
+            profissional full-frame, galeria online com reconhecimento facial, atendemos escolas públicas e particulares na maior cidade do Brasil.
           </p>
 
           <div className="mt-8 overflow-hidden rounded-lg">
@@ -89,7 +87,7 @@ export default function FormaturaSaoPauloPage() {
             <Link href="/servicos/colacao-de-grau/" className="text-gold hover:underline">
               colação de grau
             </Link>{' '}
-            em universidades como USP, Mackenzie, PUC-SP, UNINOVE e FMU, passamos
+            em universidades de toda a cidade, passamos
             por{' '}
             <Link href="/servicos/ensaio-externo/" className="text-gold hover:underline">
               ensaios externos
@@ -134,8 +132,8 @@ export default function FormaturaSaoPauloPage() {
               República, Liberdade, Bela Vista e Sé.
             </p>
             <p>
-              Levamos toda a estrutura fotográfica até o local do evento, sem
-              custo adicional de deslocamento dentro da cidade de São Paulo.
+              Levamos toda a estrutura fotográfica até o local do evento, com
+              deslocamento conforme orçamento.
             </p>
           </div>
         </div>
@@ -169,7 +167,7 @@ export default function FormaturaSaoPauloPage() {
               <Link href="/servicos/album-digital/" className="text-gold hover:underline">
                 álbum digital
               </Link>{' '}
-              em até 30 dias, com tratamento profissional e curadoria de imagens.
+              com tratamento profissional e curadoria de imagens.
             </li>
           </ul>
           <a

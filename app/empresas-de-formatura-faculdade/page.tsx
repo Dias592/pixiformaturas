@@ -26,7 +26,7 @@ const FAQ_ITEMS = [
   {
     question: 'A Pixi cobre formaturas fora da capital?',
     answer:
-      'Sim. Além de toda a cidade de São Paulo, atendemos faculdades no ABC Paulista (Santo André, São Bernardo, São Caetano, Diadema, Mauá) sem taxa de deslocamento, e também em Guarulhos, Osasco e demais cidades da Grande SP.',
+      'Sim. Além de toda a cidade de São Paulo, atendemos faculdades no ABC Paulista (Santo André, São Bernardo, São Caetano, Diadema, Mauá), e também em Guarulhos, Osasco e demais cidades da Grande SP. O deslocamento é definido conforme o orçamento.',
   },
   {
     question: 'Qual a diferença entre colação oficial e festiva?',
@@ -86,8 +86,8 @@ export default function EmpresasFormaturaFaculdadePage() {
             dedicação, noites de estudo e amizades que duram a vida inteira. Por
             isso, tratamos cada <strong>colação de grau</strong> com o mesmo cuidado
             e profissionalismo, independentemente do curso ou do tamanho da turma.
-            Nossa equipe já acompanhou centenas de formaturas em faculdades como USP,
-            PUC-SP, Mackenzie, FGV, Insper e UFABC, e entendemos que cada curso tem
+            Nossa equipe atende formaturas de faculdades de São Paulo e do ABC
+            Paulista, e entendemos que cada curso tem
             suas tradições e seu protocolo — e nós nos adaptamos a todos.
           </p>
 
@@ -215,54 +215,11 @@ export default function EmpresasFormaturaFaculdadePage() {
           <div className="space-y-4 text-textMuted">
             <p>
               Atendemos turmas de graduação e pós-graduação nas principais
-              universidades e faculdades de São Paulo e região metropolitana. Nossa
-              experiência inclui cobertura de formaturas em instituições como:
+              universidades e faculdades de São Paulo e região metropolitana, públicas e particulares, em cursos como Medicina,
+              Direito, Engenharia e Administração.
             </p>
-            <ul className="ml-4 list-inside list-disc space-y-2">
-              <li>
-                <strong>USP</strong> — Universidade de São Paulo, com campus na
-                Cidade Universitária, Butantã e outros polos.
-              </li>
-              <li>
-                <strong>PUC-SP</strong> — Pontifícia Universidade Católica de São
-                Paulo, com campus em Perdizes e Monte Alegre.
-              </li>
-              <li>
-                <strong>Mackenzie</strong> — Universidade Presbiteriana Mackenzie,
-                na Consolação e Higienópolis.
-              </li>
-              <li>
-                <strong>FGV</strong> — Fundação Getulio Vargas, referência em
-                Administração, Direito e Economia.
-              </li>
-              <li>
-                <strong>Insper</strong> — Instituto de Ensino e Pesquisa, em Vila
-                Olímpia.
-              </li>
-              <li>
-                <strong>UFABC</strong> — Universidade Federal do ABC, com campus em
-                Santo André e São Bernardo do Campo.
-              </li>
-              <li>
-                <strong>USCS</strong> — Universidade Municipal de São Caetano do
-                Sul.
-              </li>
-              <li>
-                <strong>Metodista</strong> — Universidade Metodista de São Paulo, em
-                São Bernardo do Campo.
-              </li>
-              <li>
-                <strong>UniABC</strong> — com campus no ABC Paulista, atendida sem
-                taxa de deslocamento.
-              </li>
-              <li>
-                <strong>FMABC</strong> — Faculdade de Medicina do ABC, em Santo
-                André.
-              </li>
-            </ul>
             <p>
-              Também atendemos UNINOVE, Anhembi Morumbi, FMU, São Judas, UNIP,
-              ESPM, Belas Artes e demais instituições de{' '}
+              Atendemos instituições de{' '}
               <Link href="/formatura-sao-paulo/" className="text-gold hover:underline">
                 São Paulo
               </Link>{' '}
@@ -270,7 +227,7 @@ export default function EmpresasFormaturaFaculdadePage() {
               <Link href="/formatura-abc/" className="text-gold hover:underline">
                 ABC Paulista
               </Link>
-              . Para faculdades no ABC, não cobramos taxa de deslocamento.
+              .
             </p>
           </div>
         </div>
@@ -366,8 +323,7 @@ export default function EmpresasFormaturaFaculdadePage() {
               <span className="font-display text-gold">04</span>
               <strong>Cobertura e entrega:</strong> no dia, nossa equipe chega com
               antecedência para preparar equipamento e posicionamento. Após o evento,
-              as fotos são tratadas profissionalmente e entregues em até 30 dias na
-              galeria online com reconhecimento facial por formando.
+              as fotos são tratadas profissionalmente e entregues na galeria online com reconhecimento facial por formando.
             </li>
           </ul>
           <a
@@ -403,21 +359,21 @@ export default function EmpresasFormaturaFaculdadePage() {
             <div className="rounded-lg border border-borderC bg-bgCard p-6">
               <span className="chip mb-3 inline-block">Cobertura</span>
               <h3 className="mb-2 font-sans text-lg font-bold text-white">
-                Cobertura no ABC sem taxa
+                Cobertura no ABC Paulista
               </h3>
               <p className="text-sm text-textMuted">
-                Para faculdades no ABC Paulista — UFABC, FMABC, Metodista, UniABC,
-                USCS — não cobramos taxa de deslocamento. Levamos toda a estrutura
-                fotográfica sem custo adicional.
+                Atendemos faculdades das sete cidades do ABC Paulista, com a
+                logística de equipe e equipamento planejada junto à comissão e
+                deslocamento conforme orçamento.
               </p>
             </div>
             <div className="rounded-lg border border-borderC bg-bgCard p-6">
               <span className="chip mb-3 inline-block">Entrega</span>
               <h3 className="mb-2 font-sans text-lg font-bold text-white">
-                Álbum digital em 30 dias
+                Álbum digital com reconhecimento facial
               </h3>
               <p className="text-sm text-textMuted">
-                Galeria online em alta resolução entregue em até 30 dias, com
+                Galeria online em alta resolução, com
                 tratamento profissional, curadoria de imagens e reconhecimento
                 facial para facilitar a busca por formando.
               </p>

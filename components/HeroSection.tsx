@@ -40,9 +40,9 @@ export default function HeroSection() {
         </h1>
 
         <p className="rounded-lg border border-borderC bg-bgCard/50 p-4 text-textMuted">
-          Empresa de formatura especializada em fotografia escolar e universitária em São Paulo,
+          Empresa de formatura especializada em fotografia escolar e universitária, com produção audiovisual complementar, em São Paulo,
           ABC Paulista e Grande SP. Cobertura completa para 9º ano, Terceirão, colação de grau,
-          Medicina, Direito e demais cursos. Álbum digital em 30 dias, parcelamento em 12x.
+          Medicina, Direito e demais cursos. Álbum digital e parcelamento em 12x.
         </p>
 
         <div className="grid grid-cols-3 gap-y-3 gap-x-2 py-2 text-center">

@@ -5,7 +5,6 @@ import ServicesGrid from '@/components/ServicesGrid'
 import DiferenciaisSection from '@/components/DiferenciaisSection'
 import PortfolioGallery from '@/components/PortfolioGallery'
 import HowItWorksSection from '@/components/HowItWorksSection'
-import TestimonialsSection from '@/components/TestimonialsSection'
 import FAQSection from '@/components/FAQSection'
 import CoberturaMapa from '@/components/CoberturaMapa'
 import CTASection from '@/components/CTASection'
@@ -18,7 +17,7 @@ import { pageMetadata } from '@/lib/metadata'
 export const metadata: Metadata = pageMetadata({
   title: 'Empresa de Formatura em SP | Pixi Formaturas',
   description:
-    'A Pixi Formaturas é uma empresa de formatura em São Paulo, ABC e Grande SP desde 2015. Fotografia escolar e universitária, colação de grau, ensaio e álbum digital em 30 dias.',
+    'Empresa de formatura em São Paulo, ABC e Grande SP desde 2015. Fotografia escolar e universitária, colação de grau, ensaio e álbum digital.',
   path: '/',
 })
 
@@ -35,8 +34,7 @@ export default function Home() {
             <strong className="text-white">São Paulo, Grande São Paulo e ABC Paulista</strong>{' '}
             <strong className="text-white">desde 2015</strong>.
             Oferecemos cobertura completa de colação de grau, baile de gala, fotos de turma, ensaio externo
-            e <strong className="text-white">álbum digital</strong> com entrega em até{' '}
-            <strong className="text-white">30 dias</strong>. Atendemos escolas públicas e particulares, faculdades
+            e <strong className="text-white">álbum digital</strong>. Atendemos escolas públicas e particulares, faculdades
             e universidades em todas as zonas da capital e cidades da região metropolitana.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
@@ -55,12 +53,10 @@ export default function Home() {
 
       <section className="bg-bgCard py-16">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="grid grid-cols-2 gap-6 md:grid-cols-4">
+          <div className="grid grid-cols-2 gap-6 md:grid-cols-2">
             {[
               { value: '10+', label: 'Anos de experiência' },
               { value: '500+', label: 'Turmas fotografadas' },
-              { value: '30', label: 'Dias para álbum digital' },
-              { value: '5.0 ★', label: 'Avaliação dos clientes' },
             ].map((stat) => (
               <div key={stat.label} className="text-center">
                 <p className="font-display text-3xl font-bold text-gold md:text-4xl">{stat.value}</p>
@@ -75,7 +71,7 @@ export default function Home() {
       <DiferenciaisSection />
       <PortfolioGallery />
       <HowItWorksSection />
-      <TestimonialsSection />
+      {/* Seção de depoimentos removida em 24/nov/2026 — reativar quando houver reviews reais */}
       <GuiasComissaoSection includeEnsinoMedio />
 
       <FAQSection

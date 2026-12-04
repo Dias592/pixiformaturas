@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: '%s | Pixi Formaturas',
   },
   description:
-    'A Pixi Formaturas é uma empresa de formatura em São Paulo, ABC e Grande SP desde 2015. Fotografia escolar e universitária, colação de grau, ensaio e álbum digital em 30 dias.',
+    'Empresa de formatura em São Paulo, ABC e Grande SP desde 2015. Fotografia escolar e universitária, colação de grau, ensaio e álbum digital.',
   keywords: [
     'fotógrafo de formatura escolar São Paulo',
     'fotógrafo de formatura SP',
