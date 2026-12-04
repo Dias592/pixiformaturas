@@ -2,8 +2,9 @@ export const BUSINESS = {
   name: 'Pixi Formaturas',
   slogan: 'Fotógrafo de Formatura Escolar e Universitária · São Paulo',
   headline: 'Sua turma merece Fotos que Emocionam para sempre',
+  // TODO: avaliar remoção — BUSINESS.description não é consumida em nenhum lugar do código (verificado 24/nov/2026)
   description:
-    'Especialistas em fotografia de formatura escolar e universitária em São Paulo desde 2015. Cobertura completa para 9º ano, 3º ano do Ensino Médio, colação de grau universitária, fotos de turma, ensaio externo e álbum digital em 30 dias. Atendemos todas as zonas da cidade.',
+    'Especialistas em fotografia de formatura escolar e universitária, com produção audiovisual complementar, em São Paulo desde 2015. Cobertura completa para 9º ano, 3º ano do Ensino Médio, colação de grau universitária, fotos de turma, ensaio externo, filmagem e álbum digital. Atendemos todas as zonas da cidade.',
   url: 'https://www.pixiformaturas.com.br',
   whatsapp: '5511998964797',
   whatsappMsg:
@@ -91,6 +92,16 @@ export const SERVICES = [
     cover: '/images/servicos/ensaio-externo-capa.jpg',
   },
   {
+    slug: 'ensaio-meio-medico',
+    name: 'Ensaio de Meio de Curso e Meio Médico',
+    shortName: 'Meio Médico',
+    title: 'Ensaio de Meio de Curso e Meio Médico em SP',
+    h1: 'Ensaio de Meio de Curso e Meio Médico em São Paulo',
+    description:
+      'Ensaio fotográfico de meio de curso para turmas de Medicina e da área da saúde, na faculdade, em locação externa ou em estúdio.',
+    tags: ['Medicina', 'Meio de Curso', 'Ensaio'],
+  },
+  {
     slug: 'photo-day',
     name: 'Photo Day Exclusivo',
     shortName: 'Photo Day',
@@ -113,26 +124,34 @@ export const SERVICES = [
     cover: '/images/servicos/pre-eventos-capa.jpg',
   },
   {
-    slug: 'album-digital',
-    name: 'Álbum Digital de Formatura',
-    shortName: 'Álbum Digital',
-    title: 'Álbum Digital de Formatura SP',
-    h1: 'Álbum Digital de Formatura em São Paulo',
+    slug: 'culto-missa-formatura',
+    name: 'Culto e Missa de Formatura',
+    shortName: 'Culto e Missa',
+    title: 'Fotografia de Culto e Missa de Formatura em SP',
+    h1: 'Fotografia de Culto e Missa de Formatura',
     description:
-      'Galeria online em alta resolução, entregue em até 30 dias, com link de download e compartilhamento para toda a turma.',
-    tags: ['Galeria Online', '30 Dias', 'Alta Resolução'],
-    cover: '/images/servicos/album-digital-capa.jpg',
+      'Cobertura fotográfica discreta de missas e cultos de formatura, com equipamento para pouca luz e filmagem como complemento.',
+    tags: ['Celebração Religiosa', 'Discrição', 'Pouca Luz'],
   },
   {
-    slug: 'album-impresso',
-    name: 'Álbum Impresso Personalizado',
-    shortName: 'Álbum Impresso',
-    title: 'Álbum Impresso de Formatura Personalizado SP',
-    h1: 'Álbum Impresso Personalizado de Formatura',
+    slug: 'internato-clinica',
+    name: 'Fotografia de Internato e Clínica',
+    shortName: 'Internato e Clínica',
+    title: 'Fotografia de Internato e Clínica para Formandos de Medicina',
+    h1: 'Fotografia de Internato e Clínica para Formandos de Medicina',
     description:
-      'Álbum físico personalizado por turma, com design exclusivo, papel fotográfico de alta qualidade e acabamento premium.',
-    tags: ['Físico', 'Personalizado', 'Premium'],
-    cover: '/images/servicos/album-impresso-capa.jpg',
+      'Registro fotográfico do internato e do ciclo clínico para formandos de Medicina, com ensaios temáticos conforme a autorização da instituição.',
+    tags: ['Medicina', 'Internato', 'Ensaio Temático'],
+  },
+  {
+    slug: 'filmagem-formatura',
+    name: 'Filmagem de Formatura',
+    shortName: 'Filmagem',
+    title: 'Filmagem de Formatura em SP: Colação, Jantar e Baile',
+    h1: 'Filmagem de Formatura em SP: Colação, Jantar e Baile',
+    description:
+      'Filmagem de colação de grau, jantar e baile como complemento da fotografia, com vídeo de melhores momentos e entrega digital.',
+    tags: ['Vídeo', 'Complemento', 'Melhores Momentos'],
   },
   {
     slug: 'identificacao-personalizada',
@@ -156,22 +175,48 @@ export const SERVICES = [
     tags: ['Plataforma', 'Integração', 'Galeria Digital'],
     cover: '/images/servicos/solucoes-digitais-capa.jpg',
   },
+  {
+    slug: 'album-digital',
+    name: 'Álbum Digital de Formatura',
+    shortName: 'Álbum Digital',
+    title: 'Álbum Digital de Formatura SP',
+    h1: 'Álbum Digital de Formatura em São Paulo',
+    description:
+      'Galeria online em alta resolução, com link de download e compartilhamento para toda a turma.',
+    tags: ['Galeria Online', 'Download Direto', 'Alta Resolução'],
+    cover: '/images/servicos/album-digital-capa.jpg',
+  },
+  {
+    slug: 'album-impresso',
+    name: 'Álbum Impresso Personalizado',
+    shortName: 'Álbum Impresso',
+    title: 'Álbum Impresso de Formatura Personalizado SP',
+    h1: 'Álbum Impresso Personalizado de Formatura',
+    description:
+      'Álbum físico personalizado por turma, com design exclusivo, papel fotográfico de alta qualidade e acabamento premium.',
+    tags: ['Físico', 'Personalizado', 'Premium'],
+    cover: '/images/servicos/album-impresso-capa.jpg',
+  },
 ]
 
 export const FOOTER_SERVICES = [
   'Fotografia Profissional de Formaturas',
   'Cobertura Fotográfica de Formatura',
-  'Identificação Personalizada (reconhecimento facial)',
-  'Photo Day Exclusivo',
-  'Pré-Eventos Memoráveis',
+  'Fotos de Turma',
   'Colação de Grau — Oficial e Festiva',
   'Jantar de Gala e Baile de Gala',
-  'Fotos de Turma',
   'Ensaio Personalizado da Turma',
   'Ensaio Externo de Formatura',
-  'Álbum Impresso Personalizado por Turma',
-  'Álbum Digital de Formatura',
+  'Ensaio de Meio de Curso e Meio Médico',
+  'Photo Day Exclusivo',
+  'Pré-Eventos Memoráveis',
+  'Culto e Missa de Formatura',
+  'Fotografia de Internato e Clínica',
+  'Filmagem de Formatura',
+  'Identificação Personalizada (reconhecimento facial)',
   'Soluções Digitais para Fotografia de Formatura',
+  'Álbum Digital de Formatura',
+  'Álbum Impresso Personalizado por Turma',
 ]
 
 export const DIFERENCIAIS = [
@@ -183,9 +228,9 @@ export const DIFERENCIAIS = [
   },
   {
     number: '02',
-    icon: '⚡',
-    title: 'Entrega rápida: álbum digital em 30 dias',
-    text: 'Galeria online em alta resolução entregue em até 30 dias após o evento, com link de download e compartilhamento para toda a turma.',
+    icon: '🔗',
+    title: 'Álbum digital com galeria online',
+    text: 'Galeria online em alta resolução, com link de download e compartilhamento para toda a turma. O prazo de entrega é combinado com a comissão.',
   },
   {
     number: '03',
@@ -221,7 +266,7 @@ export const HOME_FAQ = [
   {
     question: 'Qual o prazo de entrega das fotos de formatura?',
     answer:
-      'O álbum digital é entregue em até 30 dias após o último evento da formatura, em galeria online de alta resolução com link de download para toda a turma.',
+      'O prazo de entrega é combinado com a comissão durante o orçamento personalizado. O álbum digital é entregue em galeria online de alta resolução, com link de download para toda a turma.',
   },
   {
     question: 'O que é o reconhecimento facial nas fotos de formatura?',
@@ -332,33 +377,6 @@ export const ZONAS_SP = [
   },
 ]
 
-export const TESTIMONIALS = [
-  {
-    name: 'Comissão de Formatura — 9º Ano · Zona Sul',
-    text: 'A Pixi acompanhou cada etapa da nossa formatura com muito profissionalismo. As fotos ficaram lindas e o álbum digital chegou antes do prazo!',
-  },
-  {
-    name: 'Comissão de Formatura — 3º Médio · Zona Oeste',
-    text: 'Equipe super discreta durante a cerimônia e muito animada no baile. Conseguiram capturar exatamente o clima da nossa turma.',
-  },
-  {
-    name: 'Comissão de Formatura — Colação de Grau · Centro',
-    text: 'Cobertura impecável da colação de grau. Fotos de altíssima qualidade e entrega rápida via galeria online com reconhecimento facial.',
-  },
-  {
-    name: 'Comissão de Formatura — 9º Ano · Zona Norte',
-    text: 'Recomendamos a Pixi para qualquer escola que queira um trabalho sério. Parcelamento facilitou muito para a turma toda.',
-  },
-  {
-    name: 'Comissão de Formatura — Ensaio Externo · Zona Leste',
-    text: 'O ensaio externo foi incrível, a equipe escolheu um ótimo local e todo mundo amou as fotos. Super recomendo!',
-  },
-  {
-    name: 'Comissão de Formatura — Baile de Gala · Grande SP',
-    text: 'Vieram até Guarulhos com toda a estrutura. Registraram cada momento do baile com muita sensibilidade. Álbum maravilhoso!',
-  },
-]
-
 export const HOW_IT_WORKS = [
   {
     step: '01',
@@ -377,7 +395,7 @@ export const HOW_IT_WORKS = [
   },
   {
     step: '04',
-    title: 'Álbum digital entregue em até 30 dias',
+    title: 'Álbum digital entregue em galeria online',
     text: 'Galeria online em alta resolução com link de download para toda a turma.',
   },
 ]

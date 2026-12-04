@@ -46,13 +46,20 @@ export interface ServicePageData {
   included: string[]
   steps: { title: string; text: string }[]
   faqs: { question: string; answer: string }[]
-  testimonial: { name: string; text: string }
+  /** Opcional: só renderiza o depoimento quando existir (páginas novas não têm depoimento). */
+  testimonial?: { name: string; text: string }
   galleryAlts: string[]
   galleryImages?: GalleryImage[]
+  /** Opcional: tipo do serviço no schema.org. Sem valor, usa "Fotografia de Formatura Escolar". */
+  serviceType?: string
+  /** Opcional (YYYY-MM-DD): data real de criação/atualização da página, usada no lastmod do sitemap. */
+  lastModified?: string
 }
 
 export default function ServicePageTemplate({ data }: { data: ServicePageData }) {
-  const schema = serviceSchema(data.slug, data.name, data.intro.join(' '))
+  const schema = serviceSchema(data.slug, data.name, data.intro.join(' '), data.serviceType)
+  // Sem fotos reais nem textos de galeria, a seção inteira some (em vez de mostrar placeholders).
+  const hasGallery = (data.galleryImages?.length ?? 0) > 0 || data.galleryAlts.length > 0
 
   return (
     <>
@@ -132,6 +139,7 @@ export default function ServicePageTemplate({ data }: { data: ServicePageData })
         </div>
       </section>
 
+      {hasGallery && (
       <section className="bg-bgCard py-16">
         <div className="mx-auto max-w-7xl px-6">
           <h2 className="mb-8 font-sans text-3xl font-bold">
@@ -158,18 +166,21 @@ export default function ServicePageTemplate({ data }: { data: ServicePageData })
           </div>
         </div>
       </section>
+      )}
 
-      <section className="bg-bg py-16">
-        <div className="mx-auto max-w-3xl px-6">
-          <div className="rounded-lg border border-borderC bg-bgCard p-8">
-            <p className="mb-4 text-gold" aria-hidden="true">
-              ★★★★★
-            </p>
-            <p className="mb-4 text-textMuted">&ldquo;{data.testimonial.text}&rdquo;</p>
-            <p className="font-bold text-white">{data.testimonial.name}</p>
+      {data.testimonial && (
+        <section className="bg-bg py-16">
+          <div className="mx-auto max-w-3xl px-6">
+            <div className="rounded-lg border border-borderC bg-bgCard p-8">
+              <p className="mb-4 text-gold" aria-hidden="true">
+                ★★★★★
+              </p>
+              <p className="mb-4 text-textMuted">&ldquo;{data.testimonial.text}&rdquo;</p>
+              <p className="font-bold text-white">{data.testimonial.name}</p>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       <FAQSection
         items={data.faqs}

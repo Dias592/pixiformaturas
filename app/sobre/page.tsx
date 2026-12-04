@@ -18,7 +18,7 @@ const VALORES = [
     title: 'Discrição',
     text: 'Atuação silenciosa em cerimônias oficiais e religiosas.',
   },
-  { title: 'Agilidade', text: 'Álbum digital entregue em até 30 dias.' },
+  { title: 'Agilidade', text: 'Resposta rápida em cada etapa, do orçamento ao acesso à galeria online.' },
   {
     title: 'Parceria',
     text: 'Atendemos a comissão do início ao fim do processo.',
@@ -56,7 +56,7 @@ export default function SobrePage() {
                 fotógrafo profissional <strong>desde 2011</strong>, com mais de{' '}
                 <strong>700 casamentos</strong> e <strong>500 turmas de formatura</strong> registradas.
                 Sua experiência como fotógrafo de eventos em São Paulo é a base de toda a operação
-                da Pixi: da direção artística ao padrão de <strong>entrega em 30 dias</strong>.
+                da Pixi: da direção artística à <strong>entrega organizada das fotos</strong>.
               </p>
               <p>
                 A Pixi Formaturas nasceu em 2015 com uma missão clara: ser a referência em

@@ -109,7 +109,7 @@ const FAQ_CATEGORIES = [
       {
         question: 'Qual o prazo de entrega das fotos de formatura?',
         answer:
-          'O álbum digital é entregue em até 30 dias após o último evento da formatura, em galeria online de alta resolução com link de download para toda a turma.',
+          'O prazo de entrega é combinado com a comissão durante o orçamento personalizado. O álbum digital é entregue em galeria online de alta resolução, com link de download para toda a turma.',
       },
       {
         question: 'Como funciona o álbum digital de formatura?',

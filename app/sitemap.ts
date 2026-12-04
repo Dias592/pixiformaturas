@@ -39,7 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const servicePages: MetadataRoute.Sitemap = Object.values(SERVICE_PAGES).map((service) => ({
     url: `${SITE_URL}/servicos/${service.slug}/`,
-    lastModified: SITE_LAUNCH,
+    lastModified: service.lastModified ? new Date(service.lastModified) : SITE_LAUNCH,
     changeFrequency: 'monthly' as const,
     priority: 0.9,
   }))
