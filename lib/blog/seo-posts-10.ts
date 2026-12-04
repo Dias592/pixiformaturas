@@ -3,11 +3,12 @@ import type { BlogPost } from './types'
 export const SEO_POSTS_10: BlogPost[] = [
   {
     "slug": "ensaio-formatura-museu-do-ipiranga-sp",
-    "title": "Ensaio de Formatura no Museu do Ipiranga em SP: Guia Completo | Pixi Formaturas",
+    "title": "Ensaio de Formatura no Museu do Ipiranga em SP: Guia Completo",
     "metaTitle": "Ensaio de Formatura no Museu do Ipiranga SP",
     "metaDescription": "Descubra por que o Museu do Ipiranga é a locação perfeita para ensaio de formatura em SP. Público, gratuito, cenário monumental. Guia completo da Pixi Formaturas.",
     "category": "Fotógrafo de Formatura",
     "date": "2026-02-12",
+    "dateModified": "2026-12-04",
     "excerpt": "Guia completo sobre o ensaio de formatura no Museu do Ipiranga (Museu Paulista da USP): história, cenários, horários ideais, logística e casos reais da Pixi Formaturas.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio de formatura na fachada do Museu do Ipiranga",
     "relatedService": "ensaio-externo",
@@ -208,13 +209,14 @@ export const SEO_POSTS_10: BlogPost[] = [
     "metaDescription": "Vila Mariana tem locações incríveis para ensaio de formatura. Veja como a Pixi Formaturas atende essa região com qualidade e pontualidade.",
     "category": "Fotógrafo por Região",
     "date": "2026-02-08",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura na Vila Mariana SP: locações para ensaio, faculdades atendidas e como solicitar orçamento.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cobertura de formatura na Vila Mariana",
     "relatedService": "ensaio-personalizado",
     "content": [
       {
         "type": "p",
-        "text": "Fotografo formatura vila mariana são paulo é uma busca de turmas de escolas, colégios e faculdades dessa região central, conhecida pela proximidade com o Museu do Ipiranga e por concentrar diversas instituições de ensino."
+        "text": "A Vila Mariana é uma região central, conhecida pela proximidade com o Museu do Ipiranga e por concentrar escolas, colégios e faculdades."
       },
       {
         "type": "p",
@@ -312,13 +314,14 @@ export const SEO_POSTS_10: BlogPost[] = [
     "metaDescription": "Turma se formando em Santo André? A Pixi Formaturas atende Santo André e o ABC com ensaio de turma, cerimônia e álbum digital em 30 dias.",
     "category": "Fotógrafo por Região",
     "date": "2026-02-09",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura em Santo André: regiões atendidas, faculdades, locações para ensaio e como solicitar orçamento.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cobertura de formatura em Santo André",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Fotografo formatura santo andre abc é uma busca de turmas de escolas, colégios e faculdades de Santo André que buscam uma cobertura fotográfica de qualidade para a formatura, sem precisar se deslocar até a capital paulista."
+        "text": "Turmas de escolas, colégios e faculdades de Santo André podem ter cobertura fotográfica de formatura sem precisar se deslocar até a capital paulista."
       },
       {
         "type": "p",

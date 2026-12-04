@@ -452,13 +452,14 @@ export const SEO_POSTS_3: BlogPost[] = [
     "metaDescription": "Entenda o que define o preço de um fotógrafo de formatura em SP e como garantir qualidade sem pagar mais do que precisa. Veja os preços da Pixi para 2026.",
     "category": "Orçamento",
     "date": "2025-12-02",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura SP preço: veja os fatores que influenciam o valor, o comparativo por tipo de cobertura e o que está incluso no orçamento.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - planilha de orçamento para formatura",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Fotógrafo formatura SP preço é uma busca natural de quem está organizando o orçamento da formatura e quer entender, antes de qualquer coisa, o que esperar em termos de investimento. Embora cada proposta seja personalizada, alguns fatores ajudam a entender por que o valor pode variar tanto entre fornecedores."
+        "text": "O preço de um fotógrafo de formatura em SP é uma das primeiras dúvidas de quem está organizando o orçamento e quer entender o que esperar em termos de investimento. Embora cada proposta seja personalizada, alguns fatores ajudam a entender por que o valor pode variar tanto entre fornecedores."
       },
       {
         "type": "p",
@@ -881,13 +882,14 @@ export const SEO_POSTS_3: BlogPost[] = [
     "metaDescription": "Fotos de turma de formatura: veja como organizar o ensaio, alinhar looks e garantir que todos fiquem felizes com o resultado em São Paulo.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-12-06",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotos de turma de formatura marcam o fim de um ciclo. Veja como organizar o ensaio, alinhar looks e como a Pixi Formaturas atende turmas de 30 a 200 formandos.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - foto de turma de formandos reunidos",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Fotos de turma é o registro que reúne todos os formandos em um único momento, marcando simbolicamente o fim de um ciclo compartilhado. Organizar esse ensaio de forma que todos fiquem satisfeitos exige um pouco de planejamento, mas o resultado costuma valer cada detalhe."
+        "text": "As fotos de turma reúnem todos os formandos em um único momento e marcam o fim de um ciclo compartilhado. Organizar esse ensaio de forma que todos fiquem satisfeitos exige um pouco de planejamento, mas o resultado costuma valer cada detalhe."
       },
       {
         "type": "p",

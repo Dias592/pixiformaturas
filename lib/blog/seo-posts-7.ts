@@ -116,13 +116,14 @@ export const SEO_POSTS_7: BlogPost[] = [
     "metaDescription": "Precisa de fotógrafo de formatura universitária em SP com entrega garantida em 30 dias? A Pixi Formaturas entrega álbum digital completo nesse prazo.",
     "category": "Entrega e Tecnologia",
     "date": "2026-01-08",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura universitária em SP com entrega rápida: como a Pixi garante álbum digital em 30 dias, sem comprometer a qualidade.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - formando recebendo notificação de álbum digital em 30 dias",
     "relatedService": "album-digital",
     "content": [
       {
         "type": "p",
-        "text": "Fotografo formatura universitaria entrega rapida é uma busca cada vez mais comum entre turmas que já tiveram experiências frustrantes com prazos longos e indefinidos em formaturas anteriores. Saber que o álbum vai chegar em um prazo definido faz diferença no planejamento da turma."
+        "text": "Turmas que já tiveram experiências frustrantes com prazos longos e indefinidos costumam priorizar a entrega na hora de escolher o fotógrafo. Saber que o álbum vai chegar em um prazo definido faz diferença no planejamento da turma."
       },
       {
         "type": "p",
@@ -429,13 +430,14 @@ export const SEO_POSTS_7: BlogPost[] = [
     "metaDescription": "Turma de faculdade na Zona Sul de SP? A Pixi Formaturas atende toda a região com ensaio, cerimônia, baile e álbum digital em 30 dias.",
     "category": "Fotógrafo por Região",
     "date": "2026-01-11",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura universitária na Zona Sul de SP: faculdades atendidas, locações para ensaio e como planejar a cobertura completa.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cobertura de formatura universitária na Zona Sul de São Paulo",
     "relatedService": "ensaio-personalizado",
     "content": [
       {
         "type": "p",
-        "text": "Fotografo formatura zona sul são paulo é uma busca de turmas de faculdades localizadas em bairros como Santo Amaro, Jabaquara, Campo Belo e Morumbi, que precisam de uma equipe que conheça a região e suas melhores opções de locação para ensaio."
+        "text": "Faculdades de bairros como Santo Amaro, Jabaquara, Campo Belo e Morumbi precisam de uma equipe que conheça a região e suas opções de locação para ensaio."
       },
       {
         "type": "p",

@@ -120,13 +120,14 @@ export const SEO_POSTS_2: BlogPost[] = [
     "metaDescription": "Fotógrafo de colação de grau em SP com experiência em protocolos formais. Veja o que a Pixi Formaturas oferece para esse momento único.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-11-19",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de colação de grau em SP: entenda o protocolo de acesso, o posicionamento durante a cerimônia e como funciona a entrega das fotos por formando.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - entrega de diploma em colação de grau",
     "relatedService": "colacao-de-grau",
     "content": [
       {
         "type": "p",
-        "text": "Fotógrafo colação grau SP é uma busca de comissões que já entenderam que a colação de grau exige um profissional preparado para cerimônias formais. Diferente de uma festa, a colação tem hora marcada, protocolo de acesso definido pela instituição e momentos que acontecem uma única vez — como a entrega do diploma e o juramento da turma."
+        "text": "A colação de grau exige um fotógrafo preparado para cerimônias formais. Diferente de uma festa, a colação tem hora marcada, protocolo de acesso definido pela instituição e momentos que acontecem uma única vez — como a entrega do diploma e o juramento da turma."
       },
       {
         "type": "p",
@@ -668,13 +669,14 @@ export const SEO_POSTS_2: BlogPost[] = [
     "metaDescription": "Fotógrafo de formatura da USP com experiência em grandes cerimônias. Veja como a Pixi Formaturas atende turmas da Universidade de São Paulo.",
     "category": "Segmentos",
     "date": "2025-11-24",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura da USP: conheça o protocolo das cerimônias, os desafios de grandes formaturas e como funciona o reconhecimento facial em turmas grandes.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - formatura de turma da USP em auditório",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Fotógrafa formatura USP é uma busca de turmas que se preparam para uma das maiores e mais tradicionais cerimônias de formatura do Brasil. Com diversos campi espalhados por São Paulo e cursos que reúnem centenas de formandos por cerimônia, a USP exige um fotógrafo preparado para lidar com a escala e o protocolo dessas formaturas."
+        "text": "As turmas da USP se preparam para uma das maiores e mais tradicionais cerimônias de formatura do Brasil. Com diversos campi espalhados por São Paulo e cursos que reúnem centenas de formandos por cerimônia, a USP exige um fotógrafo preparado para lidar com a escala e o protocolo dessas formaturas."
       },
       {
         "type": "p",
@@ -776,13 +778,14 @@ export const SEO_POSTS_2: BlogPost[] = [
     "metaDescription": "Fotógrafo de formatura da FAPCOM em SP com ensaios criativos para turmas de comunicação. Veja como a Pixi Formaturas atende sua faculdade.",
     "category": "Segmentos",
     "date": "2025-11-25",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura da FAPCOM em SP: locações criativas para turmas de comunicação e cobertura completa da cerimônia oficial.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio criativo de turma de comunicação",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Fotografo formatura FAPCOM é uma busca de turmas de jornalismo, publicidade, rádio e TV e relações públicas que se formam em uma das faculdades de comunicação mais conhecidas de São Paulo. Cursos de comunicação costumam ter turmas criativas, que valorizam ensaios diferentes do padrão tradicional de formatura."
+        "text": "Turmas de jornalismo, publicidade, rádio e TV e relações públicas da FAPCOM se formam em uma das faculdades de comunicação mais conhecidas de São Paulo. Cursos de comunicação costumam ter turmas criativas, que valorizam ensaios diferentes do padrão tradicional de formatura."
       },
       {
         "type": "p",
@@ -880,13 +883,14 @@ export const SEO_POSTS_2: BlogPost[] = [
     "metaDescription": "Fotógrafo de formatura em Suzano com ensaios externos, colação e álbum digital em 30 dias. A Pixi Formaturas atende toda a Grande São Paulo.",
     "category": "Fotógrafo por Região",
     "date": "2025-11-26",
+    "dateModified": "2026-12-04",
     "excerpt": "Ensaio de formatura em Suzano: locações para ensaio externo, cobertura de cerimônia e baile, e como agendar a Pixi Formaturas na Grande SP.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio externo de formatura em Suzano",
     "relatedService": "ensaio-personalizado",
     "content": [
       {
         "type": "p",
-        "text": "Ensaio formatura Suzano é uma busca de turmas da região que querem um fotógrafo de formatura com a mesma qualidade oferecida na capital, sem precisar se deslocar até São Paulo para encontrar um profissional especializado."
+        "text": "Turmas de Suzano podem contar com um fotógrafo de formatura sem precisar se deslocar até São Paulo para encontrar um profissional especializado."
       },
       {
         "type": "p",

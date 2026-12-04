@@ -638,13 +638,14 @@ export const SEO_POSTS_8: BlogPost[] = [
     "metaDescription": "Na cerimônia de colação, um fotógrafo discreto faz toda a diferença. Veja como a Pixi atua com técnica e respeito ao protocolo formal.",
     "category": "Fotógrafo de Formatura",
     "date": "2026-01-23",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo discreto para cerimônia de colação em SP: por que a discrição importa e como a Pixi trabalha sem interromper o protocolo formal.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - fotógrafo discreto registrando cerimônia de colação de grau",
     "relatedService": "colacao-de-grau",
     "content": [
       {
         "type": "p",
-        "text": "Fotografo discreto formatura sp é uma necessidade em cerimônias de colação de grau, onde o protocolo formal exige silêncio e respeito durante momentos como discursos e a outorga do grau. Um fotógrafo que se movimenta de forma intrusiva ou usa flash em excesso pode atrapalhar a experiência de todos os presentes."
+        "text": "A discrição do fotógrafo é uma necessidade em cerimônias de colação de grau, onde o protocolo formal exige silêncio e respeito durante momentos como os discursos e a outorga do grau. Um fotógrafo que se movimenta de forma intrusiva ou usa flash em excesso pode atrapalhar a experiência de todos os presentes."
       },
       {
         "type": "p",
