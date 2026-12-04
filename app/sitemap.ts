@@ -7,7 +7,7 @@ const SITE_URL = 'https://www.pixiformaturas.com.br'
 // Datas reais de atualização (lastmod). NÃO usar new Date(): mudaria a cada build e o Google passaria a ignorar o sitemap.
 const SITE_LAUNCH = new Date('2025-06-01')
 // Seção "Guias para a comissão" adicionada à home e às landings (commit de 2026-11-09)
-const LANDINGS_UPDATE = new Date('2026-11-09')
+const LANDINGS_UPDATE = new Date('2026-12-04')
 // Calculada a partir dos artigos: a data mais recente entre publicação e atualização de qualquer post
 const LAST_BLOG_UPDATE = new Date(
   BLOG_POSTS.reduce((max, p) => {

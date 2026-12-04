@@ -70,6 +70,11 @@ export default function Footer() {
             <h3 className="mb-3 mt-6 font-display text-lg font-bold">Institucional</h3>
             <ul className="space-y-2 text-sm text-white/90">
               <li>
+                <Link href="/faq/" className="hover:text-white hover:underline">
+                  Perguntas Frequentes
+                </Link>
+              </li>
+              <li>
                 <Link href="/politica-de-privacidade/" className="hover:text-white hover:underline">
                   Política de Privacidade
                 </Link>

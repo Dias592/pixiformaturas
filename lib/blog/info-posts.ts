@@ -1213,13 +1213,22 @@ export const INFO_POSTS: BlogPost[] = [
   {
     "slug": "roupas-e-looks-para-fotos-de-formatura",
     "title": "Roupas e Looks para Fotos de Formatura: Guia Prático",
-    "metaTitle": "Roupas e Looks para Fotos de Formatura: Guia Prático",
-    "metaDescription": "Dicas de roupas e looks para cada momento da formatura, do ensaio de turma ao baile de gala.Confira o guia completo da Pixi Formaturas.",
+    "metaTitle": "Roupa para Foto de Formatura: Looks por Evento",
+    "metaDescription": "Roupa para foto de formatura: o que vestir no ensaio de turma, na colação de grau e no baile, com dicas práticas para a turma combinar os looks.",
     "category": "Dicas",
     "date": "2025-09-20",
+    "dateModified": "2026-12-04",
     "excerpt": "Dicas de roupas e looks para cada momento da formatura, do ensaio de turma ao baile de gala.",
     "coverAlt": "Looks para fotos de formatura - Pixi Formaturas",
     "content": [
+      {
+        "type": "h2",
+        "text": "Que roupa usar para foto de formatura?"
+      },
+      {
+        "type": "p",
+        "text": "Depende do evento. Nas fotos de turma, roupas confortáveis em tons neutros. Na colação de grau, roupa formal que combine com a beca. Na colação festiva e no baile de gala, vestidos longos, ternos e looks de festa. No ensaio personalizado, o look acompanha o tipo de locação."
+      },
       {
         "type": "p",
         "text": "Cada evento da formatura pede um tipo de look diferente: roupas confortáveis e neutras para as fotos de turma, trajes formais ou becas para a colação de grau, e looks de festa para a colação festiva ou baile de gala. Pensar nisso com antecedência evita looks desencontrados nas fotos finais."
