@@ -240,7 +240,7 @@ export const SEO_POSTS_9: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Zona Sul de São Paulo é uma das maiores regiões da cidade, abrangendo bairros como Santo Amaro, Interlagos, Campo Limpo, Jabaquara, Cidade Ademar, Capela do Socorro e Cidade Dutra. A Pixi Formaturas atende turmas de escolas, colégios e [universidades](/blog/fotografo-formatura-universitaria-zona-sul-sp/) em toda essa extensão."
+        "text": "A Zona Sul de São Paulo é uma das maiores regiões da cidade, abrangendo bairros como Santo Amaro, Interlagos, Campo Limpo, Jabaquara, Cidade Ademar, Capela do Socorro e Cidade Dutra. A Pixi Formaturas atende turmas de escolas, colégios e universidades em toda essa extensão."
       },
       {
         "type": "p",
@@ -262,6 +262,18 @@ export const SEO_POSTS_9: BlogPost[] = [
           "Cobertura de ensaio, cerimônia e baile",
           "Álbum digital com reconhecimento facial para todas as etapas"
         ]
+      },
+      {
+        "type": "h2",
+        "text": "Turmas de faculdade na Zona Sul"
+      },
+      {
+        "type": "p",
+        "text": "A Zona Sul de São Paulo concentra diversas instituições de ensino superior. Para turmas de faculdade, a cobertura pode incluir [ensaio no campus](/blog/ensaio-formatura-campus/), [colação de grau](/blog/colacao-de-grau/) e [baile de formatura](/blog/baile-de-formatura/)."
+      },
+      {
+        "type": "p",
+        "text": "A cobertura da [cerimônia de colação de grau](/blog/colacao-de-grau-faculdade-sp/) parte de informações sobre o protocolo da instituição, o local da cerimônia (auditório, teatro ou espaço externo) e o número de formandos, para definir o posicionamento e a quantidade de profissionais necessários."
       },
       {
         "type": "h2",
@@ -635,111 +647,6 @@ export const SEO_POSTS_9: BlogPost[] = [
     ]
   },
   {
-    "slug": "fotografo-formatura-guarulhos",
-    "title": "Fotógrafo de Formatura em Guarulhos: Cobertura Completa para Sua Turma na Grande SP",
-    "metaTitle": "Fotógrafo de Formatura Guarulhos",
-    "metaDescription": "Procurando fotógrafo de formatura em Guarulhos? A Pixi Formaturas atende Guarulhos e toda a Grande SP com ensaio, cerimônia e álbum digital.",
-    "category": "Fotógrafo por Região",
-    "date": "2026-02-02",
-    "dateModified": "2026-12-04",
-    "excerpt": "Fotógrafo de formatura em Guarulhos: regiões atendidas, locações para ensaio e como solicitar orçamento na Grande SP.",
-    "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cobertura de formatura em Guarulhos na Grande São Paulo",
-    "relatedService": "fotos-de-turma",
-    "content": [
-      {
-        "type": "p",
-        "text": "Em Guarulhos, turmas de escolas, colégios e faculdades podem fazer a cobertura fotográfica da formatura sem precisar se deslocar até São Paulo."
-      },
-      {
-        "type": "p",
-        "text": "A Pixi Formaturas atende Guarulhos com fotos formatura guarulhos grande sp, incluindo ensaio, cerimônia e álbum digital."
-      },
-      {
-        "type": "h2",
-        "text": "Regiões de Guarulhos atendidas pela Pixi"
-      },
-      {
-        "type": "p",
-        "text": "Guarulhos é uma das maiores cidades da Grande São Paulo, com diversas instituições de ensino distribuídas por seus diferentes bairros e regiões. A Pixi Formaturas atende turmas de Guarulhos com a mesma estrutura de cobertura oferecida na capital, incluindo [ensaio externo](/blog/ensaio-externo-formatura/), cerimônia e baile."
-      },
-      {
-        "type": "p",
-        "text": "A equipe se desloca até Guarulhos para realizar a cobertura, conforme o planejamento de cada turma."
-      },
-      {
-        "type": "h2",
-        "text": "Faculdades e colégios de Guarulhos onde já atuamos"
-      },
-      {
-        "type": "p",
-        "text": "A Pixi Formaturas já realizou coberturas para turmas de diferentes instituições de Guarulhos, incluindo escolas particulares, colégios e faculdades. Cada cobertura é adaptada às particularidades da instituição e ao perfil da turma, com [álbum digital](/servicos/album-digital/) organizado por reconhecimento facial."
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Escolas particulares e públicas de Guarulhos",
-          "Faculdades e universidades da cidade",
-          "Cobertura de ensaio, cerimônia e baile",
-          "Álbum digital com reconhecimento facial para todas as etapas"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Locações para ensaio em Guarulhos e arredores"
-      },
-      {
-        "type": "p",
-        "text": "Guarulhos conta com áreas verdes e espaços urbanos que funcionam bem para [ensaio externo de formatura](/blog/ensaio-externo-formatura/). A escolha da locação considera a proximidade com a instituição e o conceito definido pela turma para o ensaio."
-      },
-      {
-        "type": "h2",
-        "text": "Logística e deslocamento para Guarulhos"
-      },
-      {
-        "type": "p",
-        "text": "O deslocamento da equipe para Guarulhos é considerado no planejamento de cada evento. Para turmas que desejam combinar ensaio em São Paulo com cerimônia em Guarulhos (ou vice-versa), a equipe organiza a logística para garantir o cumprimento de todos os compromissos com qualidade."
-      },
-      {
-        "type": "p",
-        "text": "**[Solicite orçamento para Guarulhos pelo WhatsApp](/contato/)** e organize a cobertura da formatura da sua turma."
-      },
-      {
-        "type": "h2",
-        "text": "Como solicitar orçamento para Guarulhos"
-      },
-      {
-        "type": "p",
-        "text": "Para solicitar orçamento, a turma deve entrar em contato pelo WhatsApp informando a instituição, a região de Guarulhos e as etapas que deseja cobrir. A equipe responde com uma proposta personalizada considerando a localização e o tamanho da turma."
-      },
-      {
-        "type": "h2",
-        "text": "Conclusão"
-      },
-      {
-        "type": "p",
-        "text": "A Pixi Formaturas atende turmas de escolas, colégios e faculdades de Guarulhos, com ensaio, cerimônia, baile e álbum digital entregue em até 30 dias. [Solicite seu orçamento pelo WhatsApp](/contato/) e organize a cobertura da formatura da sua turma."
-      }
-    ],
-    "faq": [
-      {
-        "question": "Tem deslocamento para Guarulhos?",
-        "answer": "Sim, o deslocamento da equipe para Guarulhos está incluso no planejamento do orçamento."
-      },
-      {
-        "question": "Atende faculdades do centro de Guarulhos?",
-        "answer": "Sim, a Pixi Formaturas atende turmas de instituições em diferentes regiões de Guarulhos, incluindo o centro da cidade."
-      },
-      {
-        "question": "Qual o prazo de entrega para eventos em Guarulhos?",
-        "answer": "O prazo padrão de entrega é de até 30 dias após o evento, independente da cidade atendida na Grande SP."
-      },
-      {
-        "question": "Pode fazer o ensaio em SP e a cerimônia em Guarulhos?",
-        "answer": "Sim, é possível combinar etapas em locais diferentes, com a equipe organizando a logística necessária."
-      }
-    ]
-  },
-  {
     "slug": "fotografo-formatura-abc-sp",
     "title": "Fotógrafo de Formatura no ABC Paulista: Santo André, São Bernardo e São Caetano",
     "metaTitle": "Fotógrafo de Formatura ABC Paulista",
@@ -844,214 +751,4 @@ export const SEO_POSTS_9: BlogPost[] = [
       }
     ]
   },
-  {
-    "slug": "fotografo-formatura-osasco",
-    "title": "Fotógrafo de Formatura em Osasco: Cobertura Completa para Sua Turma",
-    "metaTitle": "Fotógrafo de Formatura Osasco",
-    "metaDescription": "Turma se formando em Osasco? A Pixi Formaturas atende Osasco e região com ensaio de turma, cerimônia e álbum digital em 30 dias.",
-    "category": "Fotógrafo por Região",
-    "date": "2026-02-04",
-    "dateModified": "2026-12-04",
-    "excerpt": "Fotógrafo de formatura em Osasco: regiões atendidas, locações para ensaio e como solicitar orçamento.",
-    "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cobertura de formatura em Osasco",
-    "relatedService": "fotos-de-turma",
-    "content": [
-      {
-        "type": "p",
-        "text": "As escolas, colégios e faculdades de Osasco podem contar com uma estrutura completa de cobertura fotográfica para a formatura."
-      },
-      {
-        "type": "p",
-        "text": "A Pixi Formaturas atende Osasco com fotos formatura osasco grande sp, incluindo ensaio de turma, cerimônia e álbum digital em 30 dias."
-      },
-      {
-        "type": "h2",
-        "text": "Regiões de Osasco atendidas pela Pixi"
-      },
-      {
-        "type": "p",
-        "text": "Osasco é uma das cidades mais próximas da capital paulista, com diversas instituições de ensino que organizam formaturas todos os anos. A Pixi Formaturas atende turmas de Osasco com a mesma estrutura de cobertura oferecida em São Paulo, incluindo [ensaio externo](/blog/ensaio-externo-formatura/), cerimônia e baile."
-      },
-      {
-        "type": "p",
-        "text": "A equipe se desloca até Osasco para realizar a cobertura, conforme o planejamento de cada turma."
-      },
-      {
-        "type": "h2",
-        "text": "Faculdades de Osasco onde já atuamos"
-      },
-      {
-        "type": "p",
-        "text": "A Pixi Formaturas já realizou coberturas para turmas de diferentes instituições de Osasco, incluindo escolas particulares, colégios e faculdades. Cada cobertura é adaptada às particularidades da instituição e ao perfil da turma, com [álbum digital](/servicos/album-digital/) organizado por reconhecimento facial."
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Escolas particulares e públicas de Osasco",
-          "Faculdades e universidades da cidade",
-          "Cobertura de ensaio, cerimônia e baile",
-          "Álbum digital com reconhecimento facial para todas as etapas"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Locações para ensaio em Osasco e arredores"
-      },
-      {
-        "type": "p",
-        "text": "Osasco conta com áreas verdes e espaços urbanos que funcionam bem para [ensaio externo de formatura](/blog/ensaio-externo-formatura/). A escolha da locação considera a proximidade com a instituição e o conceito definido pela turma para o ensaio."
-      },
-      {
-        "type": "h2",
-        "text": "Como planejar cobertura em Osasco"
-      },
-      {
-        "type": "p",
-        "text": "O planejamento da cobertura em Osasco segue o mesmo processo aplicado em São Paulo: a turma informa as etapas desejadas (ensaio, cerimônia, baile), e a equipe monta uma proposta considerando a localização e o tamanho da turma, com [entrega do álbum digital em até 30 dias](/blog/album-digital-formatura-entrega-30-dias/)."
-      },
-      {
-        "type": "p",
-        "text": "**[Solicite orçamento para Osasco pelo WhatsApp](/contato/)** e organize a cobertura da formatura da sua turma."
-      },
-      {
-        "type": "h2",
-        "text": "Como solicitar orçamento"
-      },
-      {
-        "type": "p",
-        "text": "Para solicitar orçamento, a turma deve entrar em contato pelo WhatsApp informando a instituição, a região de Osasco e as etapas que deseja cobrir. A equipe responde com uma proposta personalizada considerando a localização e o tamanho da turma."
-      },
-      {
-        "type": "h2",
-        "text": "Conclusão"
-      },
-      {
-        "type": "p",
-        "text": "A Pixi Formaturas atende turmas de escolas, colégios e faculdades de Osasco, com ensaio, cerimônia, baile e álbum digital entregue em até 30 dias. [Solicite seu orçamento pelo WhatsApp](/contato/) e organize a cobertura da formatura da sua turma."
-      }
-    ],
-    "faq": [
-      {
-        "question": "Tem deslocamento para Osasco?",
-        "answer": "Sim, o deslocamento da equipe para Osasco está incluso no planejamento do orçamento."
-      },
-      {
-        "question": "Atende faculdades em Osasco?",
-        "answer": "Sim, a Pixi Formaturas atende turmas de diferentes instituições de ensino em Osasco."
-      },
-      {
-        "question": "Qual o prazo de entrega?",
-        "answer": "O prazo padrão de entrega é de até 30 dias após o evento, independente da cidade atendida na Grande SP."
-      },
-      {
-        "question": "Pode fazer ensaio em SP e cerimônia em Osasco?",
-        "answer": "Sim, é possível combinar etapas em locais diferentes, com a equipe organizando a logística necessária."
-      }
-    ]
-  },
-  {
-    "slug": "fotografo-formatura-grande-sp",
-    "title": "Fotógrafo de Formatura na Grande SP: Cobertura em Toda a Região Metropolitana",
-    "metaTitle": "Fotógrafo de Formatura Grande SP",
-    "metaDescription": "Sua turma está na Grande SP? A Pixi Formaturas atende toda a Região Metropolitana de São Paulo com ensaio, colação e álbum digital.",
-    "category": "Fotógrafo por Região",
-    "date": "2026-02-05",
-    "dateModified": "2026-12-04",
-    "excerpt": "Fotógrafo de formatura na Grande SP: mapa de cobertura em toda a Região Metropolitana e como solicitar orçamento.",
-    "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - mapa de cobertura de formatura na Região Metropolitana de São Paulo",
-    "relatedService": "fotos-de-turma",
-    "content": [
-      {
-        "type": "p",
-        "text": "A Região Metropolitana reúne turmas de diversas cidades — de [Guarulhos](/blog/fotografo-formatura-guarulhos/) ao [ABC Paulista](/blog/fotografo-formatura-abc-sp/), passando por [Osasco](/blog/fotografo-formatura-osasco/) e outras cidades vizinhas à capital."
-      },
-      {
-        "type": "p",
-        "text": "A Pixi Formaturas atende fotos formatura regiao metropolitana sp com a mesma estrutura de qualidade oferecida em São Paulo capital."
-      },
-      {
-        "type": "h2",
-        "text": "Cidades da Grande SP atendidas pela Pixi"
-      },
-      {
-        "type": "p",
-        "text": "A Região Metropolitana de São Paulo é composta por dezenas de cidades, e a Pixi Formaturas atende turmas em diversas delas, incluindo Guarulhos, Osasco, Santo André, São Bernardo do Campo, São Caetano do Sul, Diadema, Mauá e outras cidades da região."
-      },
-      {
-        "type": "p",
-        "text": "Independente da cidade, a cobertura segue o mesmo padrão de qualidade: ensaio, cerimônia, baile e [álbum digital com reconhecimento facial](/blog/album-digital-formatura-reconhecimento-facial/)."
-      },
-      {
-        "type": "h2",
-        "text": "Mapa de cobertura: Guarulhos, ABC, Osasco, Mauá e mais"
-      },
-      {
-        "type": "p",
-        "text": "Entre as cidades atendidas estão [Guarulhos](/blog/fotografo-formatura-guarulhos/), o [ABC Paulista](/blog/fotografo-formatura-abc-sp/) (Santo André, São Bernardo, São Caetano), [Osasco](/blog/fotografo-formatura-osasco/), Mauá, Diadema e outras cidades da Grande São Paulo. A equipe se desloca até essas regiões para realizar a cobertura completa do evento."
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Guarulhos e região",
-          "ABC Paulista: Santo André, São Bernardo, São Caetano",
-          "Osasco e cidades vizinhas",
-          "Mauá, Diadema e demais cidades da Grande SP"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Logística e deslocamento para toda a Grande SP"
-      },
-      {
-        "type": "p",
-        "text": "O deslocamento da equipe para cidades da Grande São Paulo é considerado no planejamento de cada evento. Para turmas que desejam combinar etapas entre a capital e cidades vizinhas — como [ensaio em um parque de São Paulo](/blog/ensaio-externo-formatura-parque-sp/) e cerimônia na cidade de origem — a equipe organiza a logística necessária."
-      },
-      {
-        "type": "p",
-        "text": "**[Solicite orçamento para Grande SP pelo WhatsApp](/contato/)** e organize a cobertura da formatura da sua turma, onde quer que ela esteja."
-      },
-      {
-        "type": "h2",
-        "text": "Como a Pixi mantém qualidade em qualquer cidade"
-      },
-      {
-        "type": "p",
-        "text": "A Pixi Formaturas aplica o mesmo padrão de qualidade — equipe especializada, [entrega em até 30 dias](/blog/album-digital-formatura-entrega-30-dias/) e [álbum digital com reconhecimento facial](/blog/album-digital-formatura-reconhecimento-facial/) — independente da cidade da Grande SP onde o evento acontece, sem comprometer prazos ou processos."
-      },
-      {
-        "type": "h2",
-        "text": "Como solicitar orçamento para Grande SP"
-      },
-      {
-        "type": "p",
-        "text": "Para solicitar orçamento, a turma deve entrar em contato pelo WhatsApp informando a cidade e a instituição, além das etapas que deseja cobrir. A equipe responde com uma proposta personalizada considerando a localização e o tamanho da turma."
-      },
-      {
-        "type": "h2",
-        "text": "Conclusão"
-      },
-      {
-        "type": "p",
-        "text": "A Pixi Formaturas atende turmas de toda a Região Metropolitana de São Paulo, mantendo o mesmo padrão de qualidade, prazo e tecnologia oferecido na capital. [Solicite seu orçamento pelo WhatsApp](/contato/) e organize a cobertura da formatura da sua turma, em qualquer cidade da Grande SP."
-      }
-    ],
-    "faq": [
-      {
-        "question": "Quais cidades da Grande SP vocês atendem?",
-        "answer": "A Pixi Formaturas atende diversas cidades da Região Metropolitana, incluindo Guarulhos, Osasco, Santo André, São Bernardo, São Caetano, Diadema e Mauá, entre outras."
-      },
-      {
-        "question": "Tem taxa de deslocamento?",
-        "answer": "O deslocamento da equipe para cidades da Grande SP é considerado no planejamento do orçamento apresentado na proposta."
-      },
-      {
-        "question": "Qual o prazo de entrega para cidades fora da capital?",
-        "answer": "O prazo padrão de entrega é de até 30 dias após o evento, independente da cidade atendida na Grande SP."
-      },
-      {
-        "question": "Pode fazer ensaio na capital e cerimônia na Grande SP?",
-        "answer": "Sim, é possível combinar etapas em cidades diferentes, com a equipe organizando a logística necessária."
-      }
-    ]
-  }
 ]

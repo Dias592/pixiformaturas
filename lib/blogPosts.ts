@@ -42,8 +42,22 @@ const ALL_POSTS: BlogPost[] = [
 // Posição fixa de cada artigo, por ordem de publicação (mais antigo primeiro; empate de data → slug).
 // Define qual foto do pool ilustra o artigo (ver getPostImage), de forma idêntica em todo build e
 // também no navegador. Artigos novos têm data mais recente e entram no fim, sem deslocar os existentes.
+// Artigos consolidados (301 no .htaccess). Continuam contando na posição das capas
+// para que a foto dos demais artigos não mude.
+const CONSOLIDADOS: { slug: string; date: string }[] = [
+  { slug: 'formatura-sao-paulo-fotografia', date: '2025-12-12' },
+  { slug: 'fotografo-de-formatura-santo-andre', date: '2025-11-05' },
+  { slug: 'fotografo-formatura-osasco', date: '2026-02-04' },
+  { slug: 'fotografo-formatura-guarulhos', date: '2026-02-02' },
+  { slug: 'fotografo-formatura-vila-mariana-sp', date: '2026-02-08' },
+  { slug: 'fotografo-formatura-universitaria-zona-sul-sp', date: '2026-01-11' },
+  { slug: 'fotografo-colacao-grau-sp', date: '2025-11-19' },
+  { slug: 'fotografo-de-formatura-sp', date: '2025-11-08' },
+  { slug: 'fotografo-formatura-grande-sp', date: '2026-02-05' },
+]
+
 const COVER_RANK = new Map(
-  [...ALL_POSTS]
+  [...ALL_POSTS, ...CONSOLIDADOS]
     .sort((a, b) => a.date.localeCompare(b.date) || a.slug.localeCompare(b.slug))
     .map((p, i) => [p.slug, i] as const),
 )
