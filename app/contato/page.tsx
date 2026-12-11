@@ -17,7 +17,7 @@ const contactSchema = {
   '@type': 'ContactPage',
   name: 'Contato - Pixi Formaturas',
   url: `${BUSINESS.url}/contato/`,
-  about: { '@id': `${BUSINESS.url}/#business` },
+  about: { '@id': `${BUSINESS.url}/#organization` },
 }
 
 export default function ContatoPage() {

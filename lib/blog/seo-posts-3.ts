@@ -114,124 +114,13 @@ export const SEO_POSTS_3: BlogPost[] = [
     ]
   },
   {
-    "slug": "album-formatura-gratis",
-    "title": "Álbum de Formatura Grátis: O Que Isso Significa e Como Funciona na Prática",
-    "metaTitle": "Álbum de Formatura Grátis",
-    "metaDescription": "Álbum de formatura grátis: entenda o que costuma estar incluso, o que pode estar escondido na proposta e como comparar com pacotes completos.",
-    "category": "Orçamento",
-    "date": "2025-11-29",
-    "excerpt": "Álbum de formatura grátis: descubra o que está realmente incluso nessa oferta, o que costuma ficar de fora e como comparar propostas de fotógrafos.",
-    "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - álbum digital de formatura aberto em tablet",
-    "relatedService": "album-digital",
-    "content": [
-      {
-        "type": "p",
-        "text": "Álbum de formatura grátis é um termo que aparece com frequência em propostas de fotógrafos e empresas de formatura, mas que pode gerar confusão se a comissão não souber exatamente o que está incluso. Em muitos casos, o \"álbum grátis\" é, na verdade, parte de um pacote maior, e entender essa estrutura ajuda a comparar propostas de forma justa."
-      },
-      {
-        "type": "p",
-        "text": "A Pixi Formaturas trabalha com transparência nesse ponto: o [álbum digital](/servicos/album-digital/) com reconhecimento facial está incluído na cobertura contratada, sem surpresas na hora da entrega."
-      },
-      {
-        "type": "h2",
-        "text": "O que está incluso num álbum de formatura grátis"
-      },
-      {
-        "type": "p",
-        "text": "Quando uma empresa anuncia album digital formatura gratuito, geralmente está se referindo à entrega digital das fotos da cobertura contratada — ou seja, o \"álbum\" em si (a galeria digital organizada) não tem custo adicional, mas a cobertura fotográfica que gera essas fotos é o que está sendo vendido. É importante separar esses dois conceitos ao avaliar uma proposta."
-      },
-      {
-        "type": "p",
-        "text": "Vale perguntar: o álbum grátis inclui todas as fotos da cobertura, já editadas? Ou apenas uma seleção limitada, com cobrança extra para acessar o restante do material?"
-      },
-      {
-        "type": "h2",
-        "text": "Diferença entre álbum digital e impresso"
-      },
-      {
-        "type": "p",
-        "text": "O [álbum digital](/servicos/album-digital/) é uma galeria online com as fotos editadas da cobertura, organizada por reconhecimento facial. Já o álbum impresso é um material físico, com curadoria das melhores fotos, impresso em formato de livro — esse, normalmente, é cobrado separadamente, já que envolve impressão e acabamento."
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Álbum digital: galeria online com fotos editadas, organizadas por pessoa",
-          "Álbum impresso: material físico com curadoria das melhores fotos",
-          "Fotos formatura gratuitas sp geralmente se referem à parte digital",
-          "Impressão costuma ser um serviço adicional, como o [álbum impresso personalizado](/servicos/album-impresso/)"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Como comparar propostas de fotógrafos de formatura"
-      },
-      {
-        "type": "p",
-        "text": "Ao comparar propostas que mencionam álbum grátis, vale verificar: quantidade de fotos editadas incluídas, prazo de entrega, formato de acesso (link individual, aplicativo, etc.) e se há cobrança adicional para baixar as fotos em alta resolução. Esses detalhes fazem grande diferença no valor real da proposta."
-      },
-      {
-        "type": "p",
-        "text": "Também é importante considerar o que está incluso na cobertura em si — número de fotógrafos, horas de evento, tipos de cobertura (ensaio, cerimônia, festa) — já que o álbum é apenas a forma de entrega do que foi produzido durante o evento."
-      },
-      {
-        "type": "p",
-        "text": "**[Conheça nossos pacotes pelo WhatsApp](/contato/)** e veja exatamente o que está incluído em cada proposta da Pixi Formaturas."
-      },
-      {
-        "type": "h2",
-        "text": "O que a Pixi oferece no pacote básico"
-      },
-      {
-        "type": "p",
-        "text": "No pacote básico da Pixi Formaturas, o [álbum digital](/servicos/album-digital/) com reconhecimento facial está incluído, sem custo adicional, contendo todas as fotos editadas da cobertura contratada. A entrega ocorre em até 30 dias após o evento, e o acesso é feito por meio de uma galeria online, com busca individual por formando."
-      },
-      {
-        "type": "p",
-        "text": "Serviços adicionais, como [álbum impresso personalizado](/servicos/album-impresso/) e [identificação personalizada](/servicos/identificacao-personalizada/), podem ser incluídos conforme a necessidade e o orçamento da turma."
-      },
-      {
-        "type": "h2",
-        "text": "Como garantir qualidade sem pagar caro"
-      },
-      {
-        "type": "p",
-        "text": "Para garantir qualidade sem pagar mais do que o necessário, o segredo é entender exatamente o que está incluso em cada proposta e negociar com base nisso — e não apenas pelo valor final. Muitas vezes, uma proposta aparentemente mais cara já inclui itens que, em outra proposta \"mais barata\", seriam cobrados separadamente, como edição completa ou álbum digital com reconhecimento facial."
-      },
-      {
-        "type": "h2",
-        "text": "Conclusão"
-      },
-      {
-        "type": "p",
-        "text": "Antes de se animar com a ideia de um álbum de formatura grátis, vale entender o que realmente está incluso na proposta — e comparar com base nesses detalhes. A Pixi Formaturas inclui o álbum digital com reconhecimento facial em seus pacotes, com transparência sobre o que está coberto. [Solicite seu orçamento pelo WhatsApp](/contato/) e compare com clareza."
-      }
-    ],
-    "faq": [
-      {
-        "question": "Álbum grátis inclui edição profissional?",
-        "answer": "No pacote da Pixi Formaturas, sim — todas as fotos do álbum digital passam por edição de cor e luz antes da entrega, sem custo adicional."
-      },
-      {
-        "question": "Quantas fotos vêm no álbum digital?",
-        "answer": "A quantidade varia conforme o tipo e a duração da cobertura contratada, mas o álbum digital inclui todas as fotos editadas da cobertura, organizadas por reconhecimento facial."
-      },
-      {
-        "question": "Posso imprimir depois?",
-        "answer": "Sim, é possível solicitar o [álbum impresso personalizado](/servicos/album-impresso/) a partir das fotos do álbum digital, mesmo após a entrega inicial."
-      },
-      {
-        "question": "A entrega digital é mesmo rápida?",
-        "answer": "Sim, o prazo padrão de entrega do álbum digital é de até 30 dias após o evento, com acesso disponível por meio de uma galeria online."
-      }
-    ]
-  },
-  {
     "slug": "pacote-formatura-fotografia",
     "title": "Pacotes de Fotografia para Formatura em SP: O Que Cada Um Inclui e Como Escolher",
     "metaTitle": "Pacotes de Fotografia para Formatura SP",
     "metaDescription": "Compare os pacotes de fotografia de formatura em SP e entenda o que vale a pena contratar: ensaio, cerimônia, festa e álbum digital.",
     "category": "Orçamento",
     "date": "2025-11-30",
+    "dateModified": "2026-12-04",
     "excerpt": "Pacotes de fotografia para formatura em SP: entenda os tipos disponíveis, o que cada etapa inclui e como escolher o melhor custo-benefício.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - comparação de pacotes de fotografia de formatura",
     "relatedService": "fotos-de-turma",
@@ -275,22 +164,6 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Como comparar custo-benefício entre empresas"
-      },
-      {
-        "type": "p",
-        "text": "Ao comparar pacotes pacotes fotos formatura são paulo de diferentes empresas, é importante olhar além do valor final: quantas horas de cobertura estão incluídas, quantos fotógrafos estarão presentes, se a edição está incluída, qual o prazo de entrega e o que acontece com o material além das fotos selecionadas (todas as fotos são entregues ou apenas uma seleção?)."
-      },
-      {
-        "type": "p",
-        "text": "Esses detalhes têm impacto direto no valor percebido do pacote, mesmo quando o preço inicial parece semelhante entre diferentes fornecedores."
-      },
-      {
-        "type": "p",
-        "text": "**[Peça proposta de pacote pelo WhatsApp](/contato/)** e receba uma comparação clara entre as opções disponíveis para a sua turma."
-      },
-      {
-        "type": "h2",
         "text": "Pacotes da Pixi Formaturas com preço e prazo"
       },
       {
@@ -307,7 +180,7 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Para contratar um pacote, a comissão de formandos envia uma mensagem pelo WhatsApp informando o tipo de formatura, a data prevista e os serviços de interesse. A Pixi Formaturas retorna com uma proposta detalhada, e a contratação é confirmada com um sinal, sendo o restante parcelado em até 12x conforme a condição definida no contrato."
+        "text": "Para contratar um pacote, a comissão de formandos envia uma mensagem pelo WhatsApp informando o tipo de formatura, a data prevista e os serviços de interesse. A Pixi Formaturas retorna com uma proposta detalhada, e a contratação é confirmada com um sinal, sendo o restante parcelado em até 12x conforme a condição definida na proposta."
       },
       {
         "type": "h2",
@@ -315,7 +188,7 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Escolher o pacote certo de fotografia para formatura envolve entender o que cada etapa — ensaio, cerimônia e festa — realmente inclui, e comparar propostas com base em critérios objetivos, não apenas no preço final. A Pixi Formaturas oferece pacotes personalizados com entrega em até 30 dias. [Solicite seu orçamento pelo WhatsApp](/contato/) e monte o pacote ideal para sua turma."
+        "text": "Escolher o pacote certo de fotografia para formatura envolve entender o que cada etapa — ensaio, cerimônia e festa — realmente inclui. A Pixi Formaturas oferece pacotes personalizados com entrega em até 30 dias. [Solicite seu orçamento pelo WhatsApp](/contato/) e monte o pacote ideal para sua turma."
       }
     ],
     "faq": [
@@ -333,7 +206,7 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "question": "Como funciona o parcelamento?",
-        "answer": "O pagamento pode ser parcelado em até 12x, com um valor de sinal para garantir a reserva da data e o restante distribuído nos meses seguintes, conforme acordado no contrato."
+        "answer": "O pagamento pode ser parcelado em até 12x, com um valor de sinal para garantir a reserva da data e o restante distribuído nos meses seguintes, conforme acordado na proposta."
       }
     ]
   },
@@ -341,10 +214,11 @@ export const SEO_POSTS_3: BlogPost[] = [
     "slug": "ensaio-formatura-preco",
     "title": "Quanto Custa um Ensaio de Formatura em SP? Preços, Pacotes e O Que Inclui",
     "metaTitle": "Ensaio de Formatura Preço SP",
-    "metaDescription": "Descubra os valores praticados para ensaio de formatura em SP, o que está incluso em cada faixa de preço e como negociar e parcelar.",
+    "metaDescription": "Descubra os valores praticados para ensaio de formatura em SP, o que está incluso em cada faixa de preço e como parcelar.",
     "category": "Orçamento",
     "date": "2025-12-01",
-    "excerpt": "Ensaio de formatura preço SP: entenda quais fatores influenciam o valor, o que costuma estar incluso e como negociar e parcelar a contratação.",
+    "dateModified": "2026-12-04",
+    "excerpt": "Ensaio de formatura preço SP: entenda quais fatores influenciam o valor, o que costuma estar incluso e como parcelar a contratação.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - simulação de orçamento de ensaio de formatura",
     "relatedService": "ensaio-personalizado",
     "content": [
@@ -407,15 +281,7 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "No valor do ensaio com a Pixi Formaturas, está incluso: a sessão de fotos com direção de cena, a edição de todas as fotos selecionadas e a entrega em [álbum digital](/servicos/album-digital/) com reconhecimento facial, em até 30 dias. Isso significa que não há cobranças adicionais surpresa após a contratação para itens que já fazem parte do processo padrão."
-      },
-      {
-        "type": "h2",
-        "text": "Como negociar e parcelar"
-      },
-      {
-        "type": "p",
-        "text": "Para negociar o valor do ensaio, vale conversar abertamente sobre o orçamento disponível da turma e os itens que são prioridade — locação, número de fotos editadas, ensaio individual, entre outros. A Pixi Formaturas busca ajustar a proposta dentro do possível, sempre mantendo a qualidade da entrega, e oferece parcelamento em até 12x para facilitar o pagamento."
+        "text": "No valor do ensaio com a Pixi Formaturas, está incluso: a sessão de fotos com direção de cena, a edição de todas as fotos selecionadas e a entrega em [álbum digital](/servicos/album-digital/) com reconhecimento facial, em até 30 dias. Isso significa que os itens do processo padrão não geram cobrança adicional após a contratação."
       },
       {
         "type": "h2",
@@ -424,6 +290,32 @@ export const SEO_POSTS_3: BlogPost[] = [
       {
         "type": "p",
         "text": "O preço do ensaio de formatura em SP varia conforme número de formandos, locações e formato escolhido, mas sempre inclui edição e entrega em álbum digital com a Pixi Formaturas. [Solicite seu orçamento pelo WhatsApp](/contato/) e receba uma proposta personalizada e transparente para o ensaio da sua turma."
+      },
+      {
+        "type": "h2",
+        "text": "Serviços da Pixi Formaturas para a sua turma"
+      },
+      {
+        "type": "p",
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, em São Paulo, ABC e Grande SP. Conheça os serviços:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "[Fotos de Turma](/servicos/fotos-de-turma/): ensaio fotográfico da turma em locações internas ou externas.",
+          "[Photo Day](/servicos/photo-day/): um dia dedicado à turma, com diferentes cenários, looks e poses.",
+          "[Ensaio Personalizado](/servicos/ensaio-personalizado/): conceito e locação definidos junto à comissão.",
+          "[Pré-Eventos](/servicos/pre-eventos/): cobertura de chá de turma, encontros da comissão e celebrações.",
+          "[Colação de Grau](/servicos/colacao-de-grau/): cobertura fotográfica da cerimônia oficial.",
+          "[Colação Festiva](/servicos/colacao-festiva/) e [Jantar e Baile de Gala](/servicos/jantar-baile-de-gala/): registro da festa de formatura.",
+          "[Filmagem de Formatura](/servicos/filmagem-formatura/): complemento da fotografia, com vídeo de melhores momentos.",
+          "[Identificação Personalizada](/servicos/identificacao-personalizada/): reconhecimento facial para cada aluno encontrar suas fotos.",
+          "[Álbum Impresso](/servicos/album-impresso/): álbum físico personalizado por turma."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento. [Solicite seu orçamento](/contato/)."
       }
     ],
     "faq": [
@@ -453,7 +345,7 @@ export const SEO_POSTS_3: BlogPost[] = [
     "category": "Orçamento",
     "date": "2025-12-02",
     "dateModified": "2026-12-04",
-    "excerpt": "Fotógrafo de formatura SP preço: veja os fatores que influenciam o valor, o comparativo por tipo de cobertura e o que está incluso no orçamento.",
+    "excerpt": "Fotógrafo de formatura SP preço: veja os fatores que influenciam o valor, os preços por tipo de cobertura e o que está incluso no orçamento.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - planilha de orçamento para formatura",
     "relatedService": "fotos-de-turma",
     "content": [
@@ -479,7 +371,7 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Comparativo de preços por tipo de cobertura"
+        "text": "Preços por tipo de cobertura"
       },
       {
         "type": "p",
@@ -500,7 +392,7 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "No orçamento da Pixi Formaturas, o valor apresentado já considera as horas de cobertura, o número de fotógrafos necessários, a edição de todas as fotos selecionadas e a entrega em [álbum digital](/servicos/album-digital/) com reconhecimento facial em até 30 dias. Isso evita surpresas com cobranças adicionais após a contratação para itens que fazem parte do processo padrão de entrega."
+        "text": "No orçamento da Pixi Formaturas, o valor apresentado já considera as horas de cobertura, o número de fotógrafos necessários, a edição de todas as fotos selecionadas e a entrega em [álbum digital](/servicos/album-digital/) com reconhecimento facial em até 30 dias. Os itens do processo padrão de entrega não geram cobrança adicional após a contratação."
       },
       {
         "type": "p",
@@ -508,23 +400,11 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Como avaliar custo-benefício entre fotógrafos"
-      },
-      {
-        "type": "p",
-        "text": "Para avaliar o custo-benefício entre diferentes propostas, vale comparar não apenas o valor final, mas o que cada fornecedor inclui nesse valor: número de fotógrafos, horas de cobertura, edição, formato de entrega e prazo. Um valor mais baixo pode, na prática, representar menos horas de cobertura ou menos fotos editadas — o que impacta diretamente o resultado final do álbum."
-      },
-      {
-        "type": "p",
-        "text": "Outro ponto importante é verificar a reputação do fornecedor, por meio de portfólios completos e depoimentos de turmas atendidas anteriormente."
-      },
-      {
-        "type": "h2",
         "text": "Preços da Pixi Formaturas para 2026"
       },
       {
         "type": "p",
-        "text": "Para formaturas de 2026, a Pixi Formaturas já está montando propostas personalizadas, considerando o cenário de cada turma. Quanto antes a comissão entrar em contato, maior a flexibilidade para negociar condições de pagamento, incluindo parcelamento em até 12x, e garantir a reserva da data desejada."
+        "text": "Para formaturas de 2026, a Pixi Formaturas já está montando propostas personalizadas, considerando o cenário de cada turma. Quanto antes a comissão entrar em contato, maior a flexibilidade nas condições de pagamento, incluindo parcelamento em até 12x, e na reserva da data desejada."
       },
       {
         "type": "h2",
@@ -532,7 +412,7 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O preço de um fotógrafo de formatura em SP depende de fatores como tipo de cobertura, número de horas e serviços adicionais — mas o mais importante é entender o que está incluso em cada proposta. A Pixi Formaturas trabalha com transparência total nesse processo. [Solicite seu orçamento pelo WhatsApp](/contato/) e compare com segurança."
+        "text": "O preço de um fotógrafo de formatura em SP depende de fatores como tipo de cobertura, número de horas e serviços adicionais — mas o mais importante é entender o que está incluso em cada proposta. A Pixi Formaturas trabalha com transparência total nesse processo. [Solicite seu orçamento pelo WhatsApp](/contato/)."
       }
     ],
     "faq": [
@@ -550,7 +430,7 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "question": "Como funciona o pagamento?",
-        "answer": "O pagamento pode ser parcelado em até 12x, com um valor de sinal para garantir a reserva da data e o restante distribuído conforme acordado no contrato."
+        "answer": "O pagamento pode ser parcelado em até 12x, com um valor de sinal para garantir a reserva da data e o restante distribuído conforme acordado na proposta."
       }
     ]
   },
@@ -558,16 +438,17 @@ export const SEO_POSTS_3: BlogPost[] = [
     "slug": "contratar-fotografo-formatura-sp",
     "title": "Como Contratar Fotógrafo de Formatura em SP: Passo a Passo para a Comissão",
     "metaTitle": "Como Contratar Fotógrafo de Formatura SP",
-    "metaDescription": "Guia passo a passo para comissões de formatura em SP contratarem o fotógrafo certo, sem surpresas no contrato e com garantia de entrega.",
+    "metaDescription": "Contratação de fotógrafo de formatura em SP: conheça os serviços da Pixi Formaturas e como pedir orçamento.",
     "category": "Orçamento",
     "date": "2025-12-03",
-    "excerpt": "Como contratar fotógrafo de formatura em SP: passo a passo para a comissão, do portfólio ao contrato, com checklist completo da Pixi Formaturas.",
-    "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - comissão de formandos analisando proposta de contrato",
+    "dateModified": "2026-12-04",
+    "excerpt": "Contratação de fotógrafo de formatura em SP: os serviços da Pixi Formaturas e como pedir orçamento.",
+    "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - comissão de formandos em reunião sobre fotografia",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Contratar fotógrafo formatura SP é uma das responsabilidades mais importantes da comissão de formandos, já que envolve um investimento significativo e um registro que não pode ser refeito. Seguir um processo estruturado ajuda a evitar problemas e garante que a turma receba exatamente o que foi acordado."
+        "text": "Contratar fotógrafo formatura SP envolve um investimento significativo e um registro que não pode ser refeito. Seguir um processo organizado garante que a turma receba exatamente o que foi combinado."
       },
       {
         "type": "p",
@@ -579,41 +460,16 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O processo de contratação de um fotógrafo de formatura costuma seguir algumas etapas: definição das necessidades da turma (quais eventos serão cobertos), pesquisa e comparação de propostas, avaliação de portfólio, leitura cuidadosa do contrato, confirmação com sinal e, por fim, alinhamento do roteiro de cobertura antes do evento."
+        "text": "O processo de contratação de um fotógrafo de formatura costuma seguir algumas etapas: definição das necessidades da turma (quais eventos serão cobertos), solicitação da proposta, apresentação do portfólio, confirmação com sinal e, por fim, alinhamento do roteiro de cobertura antes do evento."
       },
       {
         "type": "ul",
         "items": [
           "Definir quais eventos serão cobertos (ensaio, cerimônia, festa)",
-          "Pesquisar e comparar propostas de diferentes fornecedores",
-          "Avaliar portfólio completo, não apenas fotos isoladas",
-          "Ler o contrato com atenção antes de assinar",
+          "Solicitar a proposta personalizada",
+          "Conhecer o portfólio completo",
           "Confirmar com sinal e alinhar o roteiro antes do evento"
         ]
-      },
-      {
-        "type": "h2",
-        "text": "O que verificar no portfólio antes de fechar"
-      },
-      {
-        "type": "p",
-        "text": "Ao avaliar o portfólio de uma contratar empresa fotografia formatura são paulo, é importante pedir para ver álbuns completos de formaturas anteriores — não apenas fotos isoladas em redes sociais. Um álbum completo mostra a consistência do trabalho ao longo de todo o evento, desde os registros mais formais até os momentos espontâneos da festa."
-      },
-      {
-        "type": "p",
-        "text": "Também vale observar se o portfólio inclui exemplos de eventos com características parecidas com as da sua turma: tamanho, tipo de cerimônia e local."
-      },
-      {
-        "type": "h2",
-        "text": "Cláusulas essenciais no contrato"
-      },
-      {
-        "type": "p",
-        "text": "Um contrato de cobertura de formatura deve deixar claro: quais eventos serão cobertos, quantos fotógrafos estarão presentes, qual o prazo de entrega do material, o que está incluso no valor (edição, álbum digital, álbum impresso) e quais as condições de pagamento, incluindo política de cancelamento ou reagendamento."
-      },
-      {
-        "type": "p",
-        "text": "**[Entre em contato pelo WhatsApp e veja como funciona](/contato/)** — a Pixi Formaturas apresenta o contrato com todos esses pontos detalhados antes da confirmação."
       },
       {
         "type": "h2",
@@ -625,15 +481,7 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Ter clareza sobre esse valor desde o início ajuda a comissão na comunicação com a turma e evita cobranças de última hora."
-      },
-      {
-        "type": "h2",
-        "text": "Checklist de contratação da Pixi Formaturas"
-      },
-      {
-        "type": "p",
-        "text": "Antes de confirmar a contratação, vale revisar: data e local do evento confirmados, serviços incluídos no pacote (ensaio, cerimônia, festa, álbum digital), prazo de entrega acordado, forma de pagamento e parcelamento definidos, e contato direto com a equipe para esclarecer dúvidas de última hora antes do evento."
+        "text": "Ter clareza sobre esse valor desde o início ajuda a comissão na comunicação com a turma."
       },
       {
         "type": "h2",
@@ -641,7 +489,33 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Contratar o fotógrafo de formatura certo envolve seguir um processo estruturado: pesquisa, avaliação de portfólio, leitura do contrato e alinhamento prévio do roteiro. A Pixi Formaturas apoia comissões de São Paulo nesse processo desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e siga o passo a passo com segurança."
+        "text": "Contratar o fotógrafo de formatura certo envolve seguir um processo estruturado: pesquisa, avaliação de portfólio e alinhamento prévio do roteiro. A Pixi Formaturas apoia comissões de São Paulo nesse processo desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e siga o passo a passo com segurança."
+      },
+      {
+        "type": "h2",
+        "text": "Serviços da Pixi Formaturas para a sua turma"
+      },
+      {
+        "type": "p",
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, em São Paulo, ABC e Grande SP. Conheça os serviços:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "[Fotos de Turma](/servicos/fotos-de-turma/): ensaio fotográfico da turma em locações internas ou externas.",
+          "[Photo Day](/servicos/photo-day/): um dia dedicado à turma, com diferentes cenários, looks e poses.",
+          "[Ensaio Personalizado](/servicos/ensaio-personalizado/): conceito e locação definidos junto à comissão.",
+          "[Pré-Eventos](/servicos/pre-eventos/): cobertura de chá de turma, encontros da comissão e celebrações.",
+          "[Colação de Grau](/servicos/colacao-de-grau/): cobertura fotográfica da cerimônia oficial.",
+          "[Colação Festiva](/servicos/colacao-festiva/) e [Jantar e Baile de Gala](/servicos/jantar-baile-de-gala/): registro da festa de formatura.",
+          "[Filmagem de Formatura](/servicos/filmagem-formatura/): complemento da fotografia, com vídeo de melhores momentos.",
+          "[Identificação Personalizada](/servicos/identificacao-personalizada/): reconhecimento facial para cada aluno encontrar suas fotos.",
+          "[Álbum Impresso](/servicos/album-impresso/): álbum físico personalizado por turma."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento. [Solicite seu orçamento](/contato/)."
       }
     ],
     "faq": [
@@ -650,16 +524,8 @@ export const SEO_POSTS_3: BlogPost[] = [
         "answer": "Recomenda-se contratar com a maior antecedência possível, especialmente em períodos de alta demanda, como o fim do ano, para garantir disponibilidade de agenda."
       },
       {
-        "question": "Preciso de contrato por escrito?",
-        "answer": "Sim, ter um contrato por escrito, detalhando os serviços, prazos e condições de pagamento, é fundamental para evitar mal-entendidos entre a comissão e o fornecedor."
-      },
-      {
         "question": "Como funciona o sinal e o restante do pagamento?",
-        "answer": "Normalmente, um valor de sinal é pago para confirmar a reserva da data, e o restante é parcelado em até 12x, conforme as condições acordadas no contrato."
-      },
-      {
-        "question": "O que acontece se o fotógrafo cancelar?",
-        "answer": "Um bom contrato deve prever cláusulas para situações de cancelamento, incluindo a possibilidade de realocação de equipe ou reembolso, conforme acordado entre as partes."
+        "answer": "Normalmente, um valor de sinal é pago para confirmar a reserva da data, e o restante é parcelado em até 12x, conforme as condições acordadas na proposta."
       }
     ]
   },
@@ -670,6 +536,7 @@ export const SEO_POSTS_3: BlogPost[] = [
     "metaDescription": "Veja quando vale a pena optar por estúdio de fotografia de formatura em SP em vez de locações externas, e o que esperar do resultado.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-12-04",
+    "dateModified": "2026-12-04",
     "excerpt": "Estúdio de fotografia de formatura em SP: vantagens, iluminação controlada e quando essa opção supera o ensaio externo tradicional.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - estúdio fotográfico com iluminação profissional para formatura",
     "relatedService": "ensaio-personalizado",
@@ -688,7 +555,7 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A principal vantagem do studio foto formatura sp é o controle total sobre o ambiente: iluminação, fundo e temperatura podem ser ajustados para cada cena, sem interferência externa. Isso elimina o risco de chuva ou variação de luz natural comprometer o ensaio, além de proporcionar mais privacidade durante a sessão."
+        "text": "A principal vantagem do studio foto formatura sp é o controle total sobre o ambiente: iluminação, fundo e temperatura podem ser ajustados para cada cena, sem interferência externa. Isso torna o ensaio independente de chuva ou variação de luz natural, além de proporcionar mais privacidade durante a sessão."
       },
       {
         "type": "p",
@@ -778,6 +645,7 @@ export const SEO_POSTS_3: BlogPost[] = [
     "metaDescription": "Ensaio de formatura com família em SP: saiba como planejar, quem pode participar e como funciona a entrega digital das fotos em família.",
     "category": "Dicas",
     "date": "2025-12-05",
+    "dateModified": "2026-12-04",
     "excerpt": "Ensaio de formatura com família em SP: como planejar fotos com pais, irmãos e namorado(a), e por que esses registros são tão especiais.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - formando posando com a família em ensaio externo",
     "relatedService": "ensaio-personalizado",
@@ -788,7 +656,7 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas tem experiência em fotos formatura com familia sp, planejando ensaios que reservam um momento especial para esses registros."
+        "text": "A Pixi Formaturas atua com fotos formatura com familia sp, planejando ensaios que reservam um momento especial para esses registros."
       },
       {
         "type": "h2",
@@ -893,7 +761,7 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas tem experiência com fotos de turma formatura sp de diferentes tamanhos, desde grupos pequenos até turmas com centenas de formandos."
+        "text": "A Pixi Formaturas atua com fotos de turma formatura sp de diferentes tamanhos, desde grupos pequenos até turmas com centenas de formandos."
       },
       {
         "type": "h2",
@@ -962,7 +830,7 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Organizar fotos de turma que todo mundo vai amar exige planejamento de locação, alinhamento de looks e organização do tempo de cada formando. A Pixi Formaturas tem experiência com turmas de diferentes tamanhos em São Paulo desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e organize as fotos de turma da sua formatura."
+        "text": "Organizar fotos de turma que todo mundo vai amar exige planejamento de locação, alinhamento de looks e organização do tempo de cada formando. A Pixi Formaturas atua com turmas de diferentes tamanhos em São Paulo desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e organize as fotos de turma da sua formatura."
       }
     ],
     "faq": [
@@ -991,6 +859,7 @@ export const SEO_POSTS_3: BlogPost[] = [
     "metaDescription": "Ensaio de formatura de pedagogia com lousa, livros e elementos simbólicos. Veja como criar um ensaio autêntico para sua turma em SP.",
     "category": "Segmentos",
     "date": "2025-12-07",
+    "dateModified": "2026-12-04",
     "excerpt": "Ensaio de formatura de pedagogia: elementos simbólicos, locações criativas como salas de aula e bibliotecas, e poses que valorizam o educador.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio de formatura de pedagogia em sala de aula",
     "relatedService": "ensaio-personalizado",
@@ -1001,7 +870,7 @@ export const SEO_POSTS_3: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas tem experiência em fotos formatura pedagogia sp, criando ensaios que valorizam essa trajetória de forma criativa e autêntica."
+        "text": "A Pixi Formaturas atua com fotos formatura pedagogia sp, criando ensaios que valorizam essa trajetória de forma criativa e autêntica."
       },
       {
         "type": "h2",
@@ -1083,8 +952,8 @@ export const SEO_POSTS_3: BlogPost[] = [
         "answer": "Quando autorizado pela instituição, é possível realizar o ensaio em uma escola real, aproveitando salas de aula e outros espaços com significado para a turma."
       },
       {
-        "question": "Tem experiência com turmas de pedagogia?",
-        "answer": "Sim, a equipe já realizou ensaios para turmas de pedagogia em São Paulo, utilizando elementos simbólicos da profissão como lousa, livros e materiais didáticos."
+        "question": "Atende turmas de pedagogia?",
+        "answer": "Sim, a equipe realiza ensaios para turmas de pedagogia em São Paulo, utilizando elementos simbólicos da profissão como lousa, livros e materiais didáticos."
       },
       {
         "question": "Pode incluir crianças nas fotos?",

@@ -6,7 +6,7 @@ import CTASection from '@/components/CTASection'
 import FAQSection from '@/components/FAQSection'
 import SchemaOrg from '@/components/SchemaOrg'
 import { whatsappLink } from '@/lib/constants'
-import { faqSchema } from '@/lib/schema'
+import { faqSchema, pageServiceSchema } from '@/lib/schema'
 import { pageMetadata } from '@/lib/metadata'
 
 export const metadata: Metadata = pageMetadata({
@@ -206,6 +206,9 @@ export default function FormaturaGrandeSPPage() {
       <CTASection />
 
       <SchemaOrg schema={faqSchema(FAQ_ITEMS)} />
+      <SchemaOrg
+        schema={pageServiceSchema('/formatura-grande-sp/', 'Fotografia de Formatura na Grande São Paulo', metadata.description as string, 'Grande São Paulo')}
+      />
     </>
   )
 }

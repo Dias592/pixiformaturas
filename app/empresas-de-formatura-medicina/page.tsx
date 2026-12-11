@@ -7,7 +7,7 @@ import FAQSection from '@/components/FAQSection'
 import GuiasComissaoSection from '@/components/GuiasComissaoSection'
 import SchemaOrg from '@/components/SchemaOrg'
 import { whatsappLink } from '@/lib/constants'
-import { faqSchema } from '@/lib/schema'
+import { faqSchema, pageServiceSchema } from '@/lib/schema'
 import { pageMetadata } from '@/lib/metadata'
 
 export const metadata: Metadata = pageMetadata({
@@ -343,6 +343,9 @@ export default function EmpresasFormaturaMedicinaPage() {
       <CTASection />
 
       <SchemaOrg schema={faqSchema(FAQ_ITEMS)} />
+      <SchemaOrg
+        schema={pageServiceSchema('/empresas-de-formatura-medicina/', 'Fotografia de Formatura de Medicina', metadata.description as string, 'São Paulo')}
+      />
     </>
   )
 }

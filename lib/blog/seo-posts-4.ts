@@ -97,8 +97,8 @@ export const SEO_POSTS_4: BlogPost[] = [
     ],
     "faq": [
       {
-        "question": "Tem experiência com ensaio na região do Beato?",
-        "answer": "Sim, a equipe da Pixi Formaturas já realizou ensaios na região do Beato e no Parque do Carmo, conhecendo bem as melhores locações da Zona Leste."
+        "question": "Atende ensaio na região do Beato?",
+        "answer": "Sim, a equipe da Pixi Formaturas realiza ensaios na região do Beato e no Parque do Carmo, conhecendo bem as melhores locações da Zona Leste."
       },
       {
         "question": "Qual o melhor horário para luz natural?",
@@ -229,6 +229,7 @@ export const SEO_POSTS_4: BlogPost[] = [
     "metaDescription": "Ensaios médicos de formatura têm identidade própria — jaleco, estetoscópio e cenários hospitalares. Veja como a Pixi captura tudo isso.",
     "category": "Segmentos",
     "date": "2025-12-10",
+    "dateModified": "2026-12-04",
     "excerpt": "Ensaios médicos de formatura em SP: elementos como jaleco e estetoscópio, locações em hospital escola e como planejar para turmas de medicina.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio de formatura de medicina com jaleco e estetoscópio",
     "relatedService": "ensaio-personalizado",
@@ -239,7 +240,7 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas já realizou ensaio residencia medica formatura sp para diversas turmas, sempre respeitando a tradição e a emoção envolvidas nesse momento."
+        "text": "A Pixi Formaturas realiza ensaio residencia medica formatura sp para turmas, sempre respeitando a tradição e a emoção envolvidas nesse momento."
       },
       {
         "type": "h2",
@@ -308,7 +309,7 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O ensaio de formatura em medicina carrega uma carga simbólica única, e capturar isso com cuidado é fundamental para criar registros verdadeiramente significativos. A Pixi Formaturas tem experiência com turmas de medicina em São Paulo desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje o ensaio da sua turma."
+        "text": "O ensaio de formatura em medicina carrega uma carga simbólica única, e capturar isso com cuidado é fundamental para criar registros verdadeiramente significativos. A Pixi Formaturas atua com turmas de medicina em São Paulo desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje o ensaio da sua turma."
       }
     ],
     "faq": [
@@ -317,8 +318,8 @@ export const SEO_POSTS_4: BlogPost[] = [
         "answer": "Quando autorizado pela instituição, é possível realizar o ensaio em hospital escola ou laboratório, agregando ainda mais significado ao registro."
       },
       {
-        "question": "Tem experiência com residentes?",
-        "answer": "Sim, a equipe já realizou ensaios para turmas em diferentes estágios da formação médica, incluindo residentes, adaptando o conceito do ensaio conforme a fase de cada grupo."
+        "question": "Atende residentes?",
+        "answer": "Sim, a equipe realiza ensaios para turmas em diferentes estágios da formação médica, incluindo residentes, adaptando o conceito do ensaio conforme a fase de cada grupo."
       },
       {
         "question": "Qual o prazo de entrega?",
@@ -337,6 +338,7 @@ export const SEO_POSTS_4: BlogPost[] = [
     "metaDescription": "O álbum digital de colação de grau organiza todas as fotos da cerimônia por formando. Veja como funciona, o prazo e o que está incluso.",
     "category": "Entrega e Tecnologia",
     "date": "2025-12-11",
+    "dateModified": "2026-12-04",
     "excerpt": "Álbum digital de colação de grau: como as fotos são organizadas por formando, o reconhecimento facial e o prazo de entrega.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - álbum digital de colação de grau em smartphone",
     "relatedService": "album-digital",
@@ -420,7 +422,7 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O álbum digital de colação de grau é a forma mais prática de organizar e entregar as fotos da cerimônia, com reconhecimento facial garantindo que cada formando acesse facilmente suas próprias fotos. A Pixi Formaturas entrega esse material em até 30 dias. [Solicite seu orçamento pelo WhatsApp](/contato/) e saiba mais sobre o processo."
+        "text": "O álbum digital de colação de grau é a forma mais prática de organizar e entregar as fotos da cerimônia, com reconhecimento facial garantindo que cada formando acesse facilmente suas próprias fotos. A Pixi Formaturas entrega esse material em até 30 dias. O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. [Solicite seu orçamento pelo WhatsApp](/contato/) e saiba mais sobre o processo."
       }
     ],
     "faq": [
@@ -444,12 +446,13 @@ export const SEO_POSTS_4: BlogPost[] = [
   },
   {
     "slug": "empresa-de-formatura-sp",
-    "title": "Empresa de Formatura em SP: Como Escolher com Segurança para Sua Turma",
+    "title": "Empresa de Formatura em SP: Fotografia da Pixi para a Sua Turma",
     "metaTitle": "Empresa de Formatura SP",
-    "metaDescription": "Contratar a empresa de formatura certa em SP faz toda a diferença. Veja o que avaliar, quais perguntas fazer e por que a Pixi é referência desde 2015.",
+    "metaDescription": "Empresa de formatura em SP especializada em fotografia: conheça a Pixi Formaturas, desde 2015, com equipe própria e álbum digital em até 30 dias.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-12-13",
-    "excerpt": "Empresa de formatura em SP: o que avaliar antes de contratar, cláusulas essenciais no contrato e direitos da comissão de formandos.",
+    "dateModified": "2026-12-04",
+    "excerpt": "Empresa de formatura em SP: os serviços de fotografia da Pixi Formaturas para a sua turma.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - reunião de comissão de formatura analisando propostas",
     "relatedService": "fotos-de-turma",
     "content": [
@@ -467,7 +470,7 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Uma boa empresa fotografia formatura sp se diferencia por ter processos claros para cada etapa do evento: planejamento prévio, equipe dimensionada conforme o tamanho da turma, contrato detalhado e prazo de entrega definido para o material final. Esses elementos reduzem significativamente o risco de problemas no dia do evento."
+        "text": "Uma boa empresa fotografia formatura sp se diferencia por ter processos claros para cada etapa do evento: planejamento prévio, equipe dimensionada conforme o tamanho da turma e prazo de entrega definido para o material final. Esses elementos contribuem para o bom andamento do dia do evento."
       },
       {
         "type": "p",
@@ -492,35 +495,11 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Como verificar idoneidade e reputação"
-      },
-      {
-        "type": "p",
-        "text": "Para verificar a idoneidade de uma empresa formatura são paulo, vale pesquisar o tempo de atuação no mercado, buscar depoimentos de turmas atendidas anteriormente e solicitar exemplos de álbuns completos de eventos já realizados. Empresas com histórico consolidado costumam ter mais facilidade em apresentar esses materiais."
-      },
-      {
-        "type": "p",
-        "text": "**[Fale com a Pixi Formaturas pelo WhatsApp](/contato/)** e conheça o histórico da empresa desde 2015."
-      },
-      {
-        "type": "h2",
-        "text": "Contrato: cláusulas essenciais para a comissão"
-      },
-      {
-        "type": "p",
-        "text": "O contrato com a empresa de formatura deve incluir, no mínimo: descrição detalhada dos serviços contratados, número de profissionais envolvidos, prazo de entrega do material, condições de pagamento e parcelamento, e política de cancelamento ou reagendamento. Esses pontos protegem tanto a comissão quanto a empresa contratada."
-      },
-      {
-        "type": "p",
-        "text": "A comissão também deve guardar registro de toda a comunicação relevante, especialmente acordos feitos fora do contrato formal."
-      },
-      {
-        "type": "h2",
         "text": "Por que a Pixi Formaturas se destaca em SP"
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas se destaca por unir experiência desde 2015, contratos transparentes, equipe dimensionada para cada tipo de evento e entrega padronizada em álbum digital com reconhecimento facial em até 30 dias. Esses elementos juntos reduzem a incerteza para a comissão de formandos durante todo o processo."
+        "text": "A Pixi Formaturas se destaca por unir experiência desde 2015, equipe dimensionada para cada tipo de evento e entrega padronizada em álbum digital com reconhecimento facial em até 30 dias."
       },
       {
         "type": "h2",
@@ -528,7 +507,33 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Escolher a empresa de formatura certa em SP envolve entender o que está incluso nos serviços, verificar a reputação e garantir um contrato claro. A Pixi Formaturas reúne esses elementos com experiência desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e tenha mais segurança na escolha."
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/)."
+      },
+      {
+        "type": "h2",
+        "text": "Serviços da Pixi Formaturas para a sua turma"
+      },
+      {
+        "type": "p",
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, em São Paulo, ABC e Grande SP. Conheça os serviços:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "[Fotos de Turma](/servicos/fotos-de-turma/): ensaio fotográfico da turma em locações internas ou externas.",
+          "[Photo Day](/servicos/photo-day/): um dia dedicado à turma, com diferentes cenários, looks e poses.",
+          "[Ensaio Personalizado](/servicos/ensaio-personalizado/): conceito e locação definidos junto à comissão.",
+          "[Pré-Eventos](/servicos/pre-eventos/): cobertura de chá de turma, encontros da comissão e celebrações.",
+          "[Colação de Grau](/servicos/colacao-de-grau/): cobertura fotográfica da cerimônia oficial.",
+          "[Colação Festiva](/servicos/colacao-festiva/) e [Jantar e Baile de Gala](/servicos/jantar-baile-de-gala/): registro da festa de formatura.",
+          "[Filmagem de Formatura](/servicos/filmagem-formatura/): complemento da fotografia, com vídeo de melhores momentos.",
+          "[Identificação Personalizada](/servicos/identificacao-personalizada/): reconhecimento facial para cada aluno encontrar suas fotos.",
+          "[Álbum Impresso](/servicos/album-impresso/): álbum físico personalizado por turma."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento. [Solicite seu orçamento](/contato/)."
       }
     ],
     "faq": [
@@ -537,16 +542,8 @@ export const SEO_POSTS_4: BlogPost[] = [
         "answer": "Não necessariamente. Algumas empresas de formatura são organizadoras completas de evento, enquanto outras, como a Pixi Formaturas, são especializadas em fotografia."
       },
       {
-        "question": "Preciso de CNPJ para contratar?",
-        "answer": "A contratação é feita pela comissão de formandos, e a empresa contratada deve apresentar seus próprios dados de identificação no contrato."
-      },
-      {
         "question": "Posso contratar separado fotógrafo e organizadora?",
         "answer": "Sim, é possível contratar separadamente a empresa responsável pela fotografia e a empresa responsável pela organização da festa, conforme a preferência da comissão."
-      },
-      {
-        "question": "Quais os direitos da comissão de formatura?",
-        "answer": "A comissão tem direito a um contrato claro, com descrição dos serviços, prazos de entrega e condições de pagamento bem definidas, além de comunicação transparente durante todo o processo."
       }
     ]
   },
@@ -557,6 +554,7 @@ export const SEO_POSTS_4: BlogPost[] = [
     "metaDescription": "Escolher a empresa de fotografia de formatura certa vai além do preço. Veja os critérios que realmente importam e como a Pixi Formaturas se diferencia.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-12-14",
+    "dateModified": "2026-12-04",
     "excerpt": "Empresa de fotografia de formatura: critérios para escolher bem, tecnologia de reconhecimento facial e como a Pixi atende do ensaio ao álbum.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - fotógrafo profissional editando fotos de formatura",
     "relatedService": "album-digital",
@@ -575,7 +573,7 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Os principais critérios para avaliar uma empresa fotos formatura são paulo incluem: tempo de atuação no mercado, qualidade e consistência do portfólio, processo de edição das fotos, tecnologia utilizada na entrega (como reconhecimento facial) e clareza nas condições contratuais."
+        "text": "Os principais critérios para avaliar uma empresa fotos formatura são paulo incluem: tempo de atuação no mercado, qualidade e consistência do portfólio, processo de edição das fotos e tecnologia utilizada na entrega (como reconhecimento facial)."
       },
       {
         "type": "p",
@@ -597,18 +595,6 @@ export const SEO_POSTS_4: BlogPost[] = [
           "Consistência de estilo entre diferentes eventos",
           "Presença online com informações claras sobre os serviços"
         ]
-      },
-      {
-        "type": "h2",
-        "text": "O que o contrato deve garantir"
-      },
-      {
-        "type": "p",
-        "text": "O contrato com a empresa de fotografia de formatura deve garantir: quais eventos serão cobertos, quantos fotógrafos estarão presentes, o processo de edição e o prazo de entrega do material final, além das condições de pagamento e parcelamento. Esses pontos evitam mal-entendidos entre a comissão e a empresa contratada."
-      },
-      {
-        "type": "p",
-        "text": "**[Solicite proposta pelo WhatsApp](/contato/)** e veja como a Pixi Formaturas detalha cada um desses pontos antes da contratação."
       },
       {
         "type": "h2",
@@ -636,7 +622,7 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "As melhores empresas de fotografia de formatura se diferenciam por portfólio consistente, contrato claro e tecnologia de entrega eficiente, como o reconhecimento facial. A Pixi Formaturas reúne esses diferenciais em São Paulo desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e conheça o processo completo."
+        "text": "As melhores empresas de fotografia de formatura se diferenciam por portfólio consistente e tecnologia de entrega eficiente, como o reconhecimento facial. A Pixi Formaturas reúne esses diferenciais em São Paulo desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e conheça o processo completo."
       }
     ],
     "faq": [
@@ -676,7 +662,7 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas tem ampla experiência em registrar colação de grau universitária em São Paulo, entendendo o protocolo e os momentos mais importantes da cerimônia."
+        "text": "A Pixi Formaturas registra colação de grau universitária em São Paulo, entendendo o protocolo e os momentos mais importantes da cerimônia."
       },
       {
         "type": "h2",
@@ -725,7 +711,7 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Para contratar um fotógrafo para a colação de grau, a comissão deve verificar se a instituição permite a presença de fotógrafos externos durante a cerimônia oficial, e alinhar com antecedência os momentos-chave que devem ser priorizados na cobertura: entrada, outorga do grau e celebração final."
+        "text": "Na contratação do fotógrafo para a colação de grau, são alinhados com antecedência a permissão da instituição para fotógrafos externos durante a cerimônia oficial e os momentos-chave priorizados na cobertura: entrada, outorga do grau e celebração final."
       },
       {
         "type": "p",
@@ -745,7 +731,7 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A colação de grau é um momento simbólico que merece um registro fotográfico cuidadoso, do protocolo oficial à celebração final. A Pixi Formaturas tem experiência com cerimônias de colação de grau em São Paulo desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e garanta a cobertura da sua cerimônia."
+        "text": "A colação de grau é um momento simbólico que merece um registro fotográfico cuidadoso, do protocolo oficial à celebração final. A Pixi Formaturas atua com cerimônias de colação de grau em São Paulo desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e garanta a cobertura da sua cerimônia."
       }
     ],
     "faq": [
@@ -774,6 +760,7 @@ export const SEO_POSTS_4: BlogPost[] = [
     "metaDescription": "O baile de formatura é a celebração do fim de ciclo. Veja como garantir fotos e vídeos incríveis da festa, do discurso à pista de dança.",
     "category": "Guia da Comissão",
     "date": "2025-12-16",
+    "dateModified": "2026-12-04",
     "excerpt": "Baile de formatura: os momentos essenciais que o fotógrafo precisa capturar, da entrada à pista de dança, e como funciona a entrega digital.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - pista de dança em baile de formatura com luzes",
     "relatedService": "jantar-baile-de-gala",
@@ -784,7 +771,7 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas tem experiência em baile formatura fotos sp, capturando tanto os momentos formais quanto a espontaneidade da festa."
+        "text": "A Pixi Formaturas atua com baile formatura fotos sp, capturando tanto os momentos formais quanto a espontaneidade da festa."
       },
       {
         "type": "h2",
@@ -853,7 +840,7 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O baile de formatura merece uma cobertura fotográfica preparada para os diferentes momentos da festa, da chegada à pista de dança. A Pixi Formaturas tem experiência com esse tipo de evento em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e garanta o registro completo da sua festa."
+        "text": "O baile de formatura merece uma cobertura fotográfica preparada para os diferentes momentos da festa, da chegada à pista de dança. A Pixi Formaturas atua com esse tipo de evento em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e garanta o registro completo da sua festa."
       }
     ],
     "faq": [
@@ -882,7 +869,8 @@ export const SEO_POSTS_4: BlogPost[] = [
     "metaDescription": "A formatura universitária em SP exige planejamento antecipado e fotógrafo experiente. Veja o guia completo da Pixi Formaturas para comissões.",
     "category": "Guia da Comissão",
     "date": "2025-12-17",
-    "excerpt": "Formatura universitária em SP: guia completo para comissões sobre como planejar a fotografia, dividir custos e o que exigir em contrato.",
+    "dateModified": "2026-12-04",
+    "excerpt": "Formatura universitária em SP: planejamento da fotografia e divisão de custos.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - formandos universitários em cerimônia de formatura",
     "relatedService": "colacao-de-grau",
     "content": [
@@ -900,7 +888,7 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O planejamento da fotografia da formatura deve começar com a definição de quais eventos serão registrados: apenas a cerimônia oficial, ou também o ensaio, a festa e eventos pré-formatura. A partir dessa definição, a comissão pode buscar propostas que atendam ao escopo definido, com prazo suficiente para negociar condições e garantir a data."
+        "text": "O planejamento da fotografia da formatura deve começar com a definição de quais eventos serão registrados: apenas a cerimônia oficial, ou também o ensaio, a festa e eventos pré-formatura. A partir dessa definição, a comissão pode solicitar a proposta para o escopo definido, com prazo suficiente para garantir a data."
       },
       {
         "type": "p",
@@ -937,18 +925,6 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "O que exigir em contrato"
-      },
-      {
-        "type": "p",
-        "text": "O contrato para a fotografia da formatura universitária deve detalhar: quais eventos serão cobertos, número de fotógrafos, prazo de entrega do [álbum digital](/servicos/album-digital/), condições de pagamento e parcelamento, e política de cancelamento ou reagendamento. Esses pontos garantem segurança tanto para a comissão quanto para a empresa contratada."
-      },
-      {
-        "type": "p",
-        "text": "**[Solicite proposta para formatura universitária](/contato/)** e receba um contrato detalhado para apresentar à turma."
-      },
-      {
-        "type": "h2",
         "text": "Diferenciais da Pixi para formaturas universitárias em SP"
       },
       {
@@ -961,7 +937,33 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A fotografia da formatura universitária em SP envolve diversas etapas que precisam ser planejadas com antecedência, do ensaio ao baile. A Pixi Formaturas apoia comissões nesse processo desde 2015, com contrato claro e entrega organizada. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje a fotografia da sua formatura."
+        "text": "A fotografia da formatura universitária em SP envolve diversas etapas que precisam ser planejadas com antecedência, do ensaio ao baile. A Pixi Formaturas apoia comissões nesse processo desde 2015, com entrega organizada. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje a fotografia da sua formatura."
+      },
+      {
+        "type": "h2",
+        "text": "Serviços da Pixi Formaturas para a sua turma"
+      },
+      {
+        "type": "p",
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, em São Paulo, ABC e Grande SP. Conheça os serviços:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "[Fotos de Turma](/servicos/fotos-de-turma/): ensaio fotográfico da turma em locações internas ou externas.",
+          "[Photo Day](/servicos/photo-day/): um dia dedicado à turma, com diferentes cenários, looks e poses.",
+          "[Ensaio Personalizado](/servicos/ensaio-personalizado/): conceito e locação definidos junto à comissão.",
+          "[Pré-Eventos](/servicos/pre-eventos/): cobertura de chá de turma, encontros da comissão e celebrações.",
+          "[Colação de Grau](/servicos/colacao-de-grau/): cobertura fotográfica da cerimônia oficial.",
+          "[Colação Festiva](/servicos/colacao-festiva/) e [Jantar e Baile de Gala](/servicos/jantar-baile-de-gala/): registro da festa de formatura.",
+          "[Filmagem de Formatura](/servicos/filmagem-formatura/): complemento da fotografia, com vídeo de melhores momentos.",
+          "[Identificação Personalizada](/servicos/identificacao-personalizada/): reconhecimento facial para cada aluno encontrar suas fotos.",
+          "[Álbum Impresso](/servicos/album-impresso/): álbum físico personalizado por turma."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento. [Solicite seu orçamento](/contato/)."
       }
     ],
     "faq": [
@@ -971,7 +973,7 @@ export const SEO_POSTS_4: BlogPost[] = [
       },
       {
         "question": "A faculdade precisa aprovar o fotógrafo?",
-        "answer": "Depende da instituição. Algumas faculdades têm normas específicas para a presença de fotógrafos externos durante a cerimônia oficial, por isso vale verificar com antecedência."
+        "answer": "Depende da instituição. Algumas faculdades têm normas específicas para a presença de fotógrafos externos durante a cerimônia oficial, por isso o alinhamento é feito com antecedência."
       },
       {
         "question": "Tem cobertura para mais de uma cerimônia?",

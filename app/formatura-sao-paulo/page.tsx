@@ -6,7 +6,7 @@ import CTASection from '@/components/CTASection'
 import FAQSection from '@/components/FAQSection'
 import SchemaOrg from '@/components/SchemaOrg'
 import { whatsappLink } from '@/lib/constants'
-import { faqSchema } from '@/lib/schema'
+import { faqSchema, pageServiceSchema } from '@/lib/schema'
 import { pageMetadata } from '@/lib/metadata'
 
 export const metadata: Metadata = pageMetadata({
@@ -25,7 +25,7 @@ const FAQ_ITEMS = [
   {
     question: 'Qual o prazo de entrega das fotos de formatura em SP?',
     answer:
-      'Entregamos o álbum digital com galeria online, com prazo combinado com a comissão. As fotos passam por curadoria profissional, tratamento de cor e reconhecimento facial por aluno.',
+      'Entregamos o álbum digital em galeria online em até 30 dias corridos após o evento. As fotos passam por curadoria profissional, tratamento de cor e reconhecimento facial por aluno.',
   },
   {
     question: 'Vocês fotografam formaturas de escolas públicas em São Paulo?',
@@ -220,6 +220,9 @@ export default function FormaturaSaoPauloPage() {
       <CTASection />
 
       <SchemaOrg schema={faqSchema(FAQ_ITEMS)} />
+      <SchemaOrg
+        schema={pageServiceSchema('/formatura-sao-paulo/', 'Fotografia de Formatura em São Paulo', metadata.description as string, 'São Paulo')}
+      />
     </>
   )
 }

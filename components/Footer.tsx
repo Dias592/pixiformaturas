@@ -43,7 +43,8 @@ export default function Footer() {
                   Instagram @pixiformaturas
                 </a>
               </li>
-              <li>São Paulo - SP, Brasil</li>
+              <li>{BUSINESS.address}</li>
+              {BUSINESS.cnpj && <li>CNPJ: {BUSINESS.cnpj}</li>}
             </ul>
           </address>
 
@@ -104,7 +105,7 @@ export default function Footer() {
           </p>
           <p className="mt-1">
             9º Ano · Terceirão · Ensino Médio · Colação de Grau · Universitária · Medicina · Direito
-            · Engenharia · Administração · Fotos de turma · Álbum digital · Baile de gala
+            · Engenharia · Administração · Fotos de turma · Baile de gala
           </p>
         </div>
       </div>

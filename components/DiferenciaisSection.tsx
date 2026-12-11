@@ -5,7 +5,6 @@ export default function DiferenciaisSection() {
     <section className="bg-bgCard py-20">
       <div className="mx-auto max-w-7xl px-6">
         <div className="mb-12 max-w-2xl">
-          <p className="eyebrow mb-2">Por que a Pixi Formaturas?</p>
           <h2 className="font-sans text-3xl font-bold md:text-4xl">
             Por que escolher a Pixi Formaturas <span className="gold-italic">para sua turma?</span>
           </h2>

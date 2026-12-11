@@ -42,7 +42,7 @@ const ALL_POSTS: BlogPost[] = [
 // Posição fixa de cada artigo, por ordem de publicação (mais antigo primeiro; empate de data → slug).
 // Define qual foto do pool ilustra o artigo (ver getPostImage), de forma idêntica em todo build e
 // também no navegador. Artigos novos têm data mais recente e entram no fim, sem deslocar os existentes.
-// Artigos consolidados (301 no .htaccess). Continuam contando na posição das capas
+// Artigos consolidados ou retirados (301 no .htaccess). Continuam contando na posição das capas
 // para que a foto dos demais artigos não mude.
 const CONSOLIDADOS: { slug: string; date: string }[] = [
   { slug: 'formatura-sao-paulo-fotografia', date: '2025-12-12' },
@@ -54,6 +54,24 @@ const CONSOLIDADOS: { slug: string; date: string }[] = [
   { slug: 'fotografo-colacao-grau-sp', date: '2025-11-19' },
   { slug: 'fotografo-de-formatura-sp', date: '2025-11-08' },
   { slug: 'fotografo-formatura-grande-sp', date: '2026-02-05' },
+  { slug: 'empresa-de-formatura-vs-fotografo-independente', date: '2026-02-11' },
+  { slug: 'empresa-formatura-completa-x-especializada', date: '2026-02-12' },
+  { slug: 'empresa-de-formatura-pequena-vs-grande-agencia', date: '2026-02-15' },
+  { slug: 'album-formatura-gratis', date: '2025-11-29' },
+  { slug: 'o-que-perguntar-antes-de-contratar-fotografo-de-formatura', date: '2025-09-11' },
+  { slug: 'avaliacoes-de-fotografos-de-formatura-como-pesquisar', date: '2025-10-11' },
+  { slug: 'erros-comuns-ao-contratar-fotografo-de-formatura', date: '2025-10-14' },
+  { slug: 'como-escolher-empresa-de-formatura-sp', date: '2026-02-13' },
+  { slug: 'erros-contratar-empresa-de-formatura', date: '2026-02-14' },
+  { slug: 'empresa-de-formatura-credenciada', date: '2026-02-16' },
+  { slug: 'contrato-empresa-de-formatura-clausulas', date: '2026-02-17' },
+  { slug: 'empresa-de-formatura-reclamacoes-evitar', date: '2026-02-18' },
+  { slug: 'empresas-formatura-sao-paulo-comparativo-2026', date: '2026-02-19' },
+  { slug: 'empresa-formatura-isenta-taxas', date: '2026-02-20' },
+  { slug: 'contratar-empresa-formatura-ensino-medio-passo-a-passo', date: '2026-02-18' },
+  { slug: 'comissao-formatura-ensino-medio-guia-organizacao', date: '2026-02-22' },
+  { slug: 'perguntas-antes-contratar-fotografo-formatura', date: '2026-01-16' },
+  { slug: 'como-contratar-empresa-fotografia-formatura-sp', date: '2026-01-25' },
 ]
 
 const COVER_RANK = new Map(

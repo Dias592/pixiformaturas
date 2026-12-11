@@ -9,7 +9,7 @@ import { pageMetadata } from '@/lib/metadata'
 export const metadata: Metadata = pageMetadata({
   title: 'Serviços Fotografia de Formatura SP | Pixi Formaturas',
   description:
-    'Serviços da Pixi Formaturas: fotos de turma, colação de grau, colação festiva, ensaio externo, baile de gala e álbum digital. Orçamento grátis.',
+    'Serviços da Pixi Formaturas: fotos de turma, colação de grau, colação festiva, ensaio externo e baile de gala. Orçamento grátis.',
   path: '/servicos/',
 })
 

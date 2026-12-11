@@ -123,7 +123,7 @@ export const SEO_POSTS_7: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Turmas que já tiveram experiências frustrantes com prazos longos e indefinidos costumam priorizar a entrega na hora de escolher o fotógrafo. Saber que o álbum vai chegar em um prazo definido faz diferença no planejamento da turma."
+        "text": "Saber que o álbum vai chegar em um prazo definido faz diferença no planejamento da turma."
       },
       {
         "type": "p",
@@ -147,7 +147,7 @@ export const SEO_POSTS_7: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas estrutura seu processo de edição e entrega especificamente para cumprir o prazo de 30 dias: a seleção das melhores fotos, a edição de cor e luz, e a organização do álbum digital com reconhecimento facial são feitas em um fluxo definido, sem depender de etapas externas que possam atrasar a entrega."
+        "text": "A Pixi Formaturas estrutura seu processo de edição e entrega especificamente para cumprir o prazo de 30 dias: a seleção das melhores fotos, a edição de cor e luz, e a organização do álbum digital com reconhecimento facial são feitas em um fluxo definido."
       },
       {
         "type": "ul",
@@ -207,10 +207,6 @@ export const SEO_POSTS_7: BlogPost[] = [
       {
         "question": "Posso pedir urgência antes dos 30 dias?",
         "answer": "Solicitações de urgência podem ser conversadas diretamente com a equipe, conforme a disponibilidade do cronograma."
-      },
-      {
-        "question": "Tem penalidade se o prazo não for cumprido?",
-        "answer": "O prazo é um compromisso assumido na proposta de contratação, e qualquer questão relacionada pode ser tratada diretamente com a equipe."
       }
     ]
   },
@@ -221,6 +217,7 @@ export const SEO_POSTS_7: BlogPost[] = [
     "metaDescription": "O álbum digital de formatura com reconhecimento facial é a forma mais eficiente de distribuir fotos para centenas de formandos. Veja como funciona.",
     "category": "Entrega e Tecnologia",
     "date": "2026-01-09",
+    "dateModified": "2026-12-04",
     "excerpt": "Álbum digital de formatura com reconhecimento facial: passo a passo de como cada aluno encontra suas fotos, mesmo em turmas grandes.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - galeria inteligente de álbum digital com reconhecimento facial",
     "relatedService": "album-digital",
@@ -289,7 +286,7 @@ export const SEO_POSTS_7: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas integra o reconhecimento facial como parte padrão do processo de entrega, sem custo adicional. Após o evento, a equipe cuida de toda a configuração — desde a edição das fotos até a criação das galerias individuais — entregando o álbum completo dentro do prazo combinado."
+        "text": "A Pixi Formaturas integra o reconhecimento facial como parte padrão do processo de entrega, sem custo adicional. Após o evento, a equipe cuida de toda a configuração — desde a edição das fotos até a criação das galerias individuais — entregando o álbum completo em até 30 dias corridos."
       },
       {
         "type": "h2",
@@ -297,7 +294,7 @@ export const SEO_POSTS_7: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O álbum digital com reconhecimento facial é a forma mais eficiente de organizar e distribuir fotos de formatura para turmas grandes, garantindo que cada formando encontre suas fotos rapidamente. A Pixi Formaturas oferece essa tecnologia em todos os álbuns. [Solicite seu orçamento pelo WhatsApp](/contato/) e organize o álbum da sua formatura."
+        "text": "O álbum digital com reconhecimento facial é a forma mais eficiente de organizar e distribuir fotos de formatura para turmas grandes, garantindo que cada formando encontre suas fotos rapidamente. A Pixi Formaturas oferece essa tecnologia em todos os álbuns. O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. [Solicite seu orçamento pelo WhatsApp](/contato/) e organize o álbum da sua formatura."
       }
     ],
     "faq": [
@@ -307,11 +304,11 @@ export const SEO_POSTS_7: BlogPost[] = [
       },
       {
         "question": "E se o sistema errar o reconhecimento?",
-        "answer": "Caso ocorra algum erro, o formando pode buscar suas fotos manualmente na galeria geral do álbum."
+        "answer": "Se uma foto não aparecer na busca, o formando pode buscar suas fotos manualmente na galeria geral do álbum."
       },
       {
         "question": "O álbum fica disponível online para sempre?",
-        "answer": "O acesso fica disponível por um período definido na proposta, sendo recomendado o download das fotos para guarda permanente."
+        "answer": "O acesso fica disponível por 90 dias, sendo recomendado o download das fotos para guarda permanente."
       },
       {
         "question": "Posso baixar as fotos em alta resolução?",
@@ -321,13 +318,14 @@ export const SEO_POSTS_7: BlogPost[] = [
   },
   {
     "slug": "empresa-de-formatura-que-parcela-em-12x",
-    "title": "Empresa de Formatura que Parcela em até 12x: Como Funciona e O Que Cobrir no Contrato",
+    "title": "Empresa de Formatura que Parcela em até 12x: Como Funciona",
     "metaTitle": "Empresa de Formatura Parcela em 12x",
-    "metaDescription": "Parcelar a formatura em 12x facilita para toda a turma. Veja como funciona, o que verificar no contrato e como a Pixi Formaturas oferece esse benefício.",
+    "metaDescription": "Parcelar a formatura em 12x facilita para toda a turma. Veja como funciona e como a Pixi Formaturas oferece esse benefício.",
     "category": "Orçamento",
     "date": "2026-01-10",
-    "excerpt": "Empresa de formatura que parcela em até 12x: como funciona na prática, o que verificar no contrato e diferenças entre parcelamento com e sem juros.",
-    "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - comissão de formandos analisando contrato com opções de parcelamento",
+    "dateModified": "2026-12-04",
+    "excerpt": "Empresa de formatura que parcela em até 12x: como funciona na prática.",
+    "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - comissão de formandos analisando opções de parcelamento",
     "relatedService": "fotos-de-turma",
     "content": [
       {
@@ -369,23 +367,11 @@ export const SEO_POSTS_7: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "O que verificar nas condições de parcelamento"
-      },
-      {
-        "type": "p",
-        "text": "Antes de fechar o contrato, é importante verificar: se há juros aplicados ao parcelamento, qual o número máximo de parcelas disponível, se o parcelamento é feito diretamente com a empresa ou por meio de operadora de cartão, e se há alguma condição especial para pagamento à vista."
-      },
-      {
-        "type": "p",
-        "text": "**[Consulte condições de parcelamento pelo WhatsApp](/contato/)** e veja as opções disponíveis para a sua turma."
-      },
-      {
-        "type": "h2",
         "text": "Diferença entre parcelamento com e sem juros"
       },
       {
         "type": "p",
-        "text": "O parcelamento sem juros mantém o valor total do pacote igual, independente do número de parcelas escolhido. Já o parcelamento com juros aumenta o valor total conforme o número de parcelas aumenta. Essa diferença pode impactar significativamente o custo final, especialmente em pacotes de maior valor, por isso vale a pena confirmar essa condição antes de fechar."
+        "text": "O parcelamento sem juros mantém o valor total do pacote igual, independente do número de parcelas escolhido. Já o parcelamento com juros aumenta o valor total conforme o número de parcelas aumenta."
       },
       {
         "type": "h2",
@@ -393,7 +379,7 @@ export const SEO_POSTS_7: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas apresenta as condições de parcelamento já na proposta inicial, com clareza sobre o número de parcelas disponível e o valor de cada uma. Isso ajuda a comissão a planejar a divisão de custos entre os formandos desde o início da negociação, evitando surpresas mais adiante."
+        "text": "A Pixi Formaturas apresenta as condições de parcelamento já na proposta inicial, com clareza sobre o número de parcelas disponível e o valor de cada uma. Isso ajuda a comissão a planejar a divisão de custos entre os formandos desde o início da negociação."
       },
       {
         "type": "h2",
@@ -402,6 +388,32 @@ export const SEO_POSTS_7: BlogPost[] = [
       {
         "type": "p",
         "text": "Contratar uma empresa de formatura que oferece parcelamento em até 12x facilita o planejamento financeiro de toda a turma. A Pixi Formaturas oferece essa condição com transparência desde a proposta inicial. [Solicite seu orçamento pelo WhatsApp](/contato/) e conheça as condições de pagamento."
+      },
+      {
+        "type": "h2",
+        "text": "Serviços da Pixi Formaturas para a sua turma"
+      },
+      {
+        "type": "p",
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, em São Paulo, ABC e Grande SP. Conheça os serviços:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "[Fotos de Turma](/servicos/fotos-de-turma/): ensaio fotográfico da turma em locações internas ou externas.",
+          "[Photo Day](/servicos/photo-day/): um dia dedicado à turma, com diferentes cenários, looks e poses.",
+          "[Ensaio Personalizado](/servicos/ensaio-personalizado/): conceito e locação definidos junto à comissão.",
+          "[Pré-Eventos](/servicos/pre-eventos/): cobertura de chá de turma, encontros da comissão e celebrações.",
+          "[Colação de Grau](/servicos/colacao-de-grau/): cobertura fotográfica da cerimônia oficial.",
+          "[Colação Festiva](/servicos/colacao-festiva/) e [Jantar e Baile de Gala](/servicos/jantar-baile-de-gala/): registro da festa de formatura.",
+          "[Filmagem de Formatura](/servicos/filmagem-formatura/): complemento da fotografia, com vídeo de melhores momentos.",
+          "[Identificação Personalizada](/servicos/identificacao-personalizada/): reconhecimento facial para cada aluno encontrar suas fotos.",
+          "[Álbum Impresso](/servicos/album-impresso/): álbum físico personalizado por turma."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento. [Solicite seu orçamento](/contato/)."
       }
     ],
     "faq": [
@@ -430,6 +442,7 @@ export const SEO_POSTS_7: BlogPost[] = [
     "metaDescription": "Os parques de São Paulo oferecem cenários incríveis para ensaio externo de formatura. Veja os melhores, como usar e o que precisa de autorização.",
     "category": "Fotógrafo de Formatura",
     "date": "2026-01-12",
+    "dateModified": "2026-12-04",
     "excerpt": "Ensaio externo de formatura em parque de SP: os melhores parques, dicas de horário e o que precisa de autorização.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio de formatura em parque com áreas verdes de São Paulo",
     "relatedService": "ensaio-personalizado",
@@ -440,7 +453,7 @@ export const SEO_POSTS_7: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas já realizou fotos formatura parque são paulo em diferentes parques da cidade, com planejamento de horário e autorização quando necessário."
+        "text": "A Pixi Formaturas realiza fotos formatura parque são paulo em diferentes parques da cidade, com planejamento de horário e autorização quando necessário."
       },
       {
         "type": "h2",
@@ -509,7 +522,7 @@ export const SEO_POSTS_7: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O Museu do Ipiranga oferece um cenário versátil, gratuito e sem restrição de uso comercial para ensaios de formatura. A Pixi Formaturas tem experiência em planejar esses ensaios no local. [Solicite seu orçamento pelo WhatsApp](/contato/) e agende o ensaio da sua turma no Museu do Ipiranga."
+        "text": "O Museu do Ipiranga oferece um cenário versátil, gratuito e sem restrição de uso comercial para ensaios de formatura. A Pixi Formaturas planeja esses ensaios no local. [Solicite seu orçamento pelo WhatsApp](/contato/) e agende o ensaio da sua turma no Museu do Ipiranga."
       }
     ],
     "faq": [
@@ -538,13 +551,14 @@ export const SEO_POSTS_7: BlogPost[] = [
     "metaDescription": "Receber o álbum digital em 30 dias significa compartilhar as fotos enquanto a emoção ainda está fresca. Veja como a Pixi garante esse prazo.",
     "category": "Entrega e Tecnologia",
     "date": "2026-01-13",
+    "dateModified": "2026-12-04",
     "excerpt": "Álbum digital de formatura com entrega em 30 dias: por que esse prazo importa e como o processo da Pixi garante essa entrega.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - calendário marcando prazo de 30 dias para entrega de álbum digital",
     "relatedService": "album-digital",
     "content": [
       {
         "type": "p",
-        "text": "Fotos formatura entrega 30 dias é um diferencial que muitas turmas só valorizam depois de já terem vivido a frustração de esperar meses por fotos de um evento importante. Receber o material rapidamente faz parte da experiência completa da formatura."
+        "text": "Receber o material rapidamente faz parte da experiência completa da formatura."
       },
       {
         "type": "p",
@@ -613,14 +627,10 @@ export const SEO_POSTS_7: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Receber o álbum digital em até 30 dias permite que a turma compartilhe e reviva os momentos da formatura enquanto a emoção ainda está presente. A Pixi Formaturas estrutura todo o processo de edição e entrega para cumprir esse prazo. [Solicite seu orçamento pelo WhatsApp](/contato/) e garanta essa entrega para a sua formatura."
+        "text": "Receber o álbum digital em até 30 dias permite que a turma compartilhe e reviva os momentos da formatura enquanto a emoção ainda está presente. A Pixi Formaturas estrutura todo o processo de edição e entrega para cumprir esse prazo. O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. [Solicite seu orçamento pelo WhatsApp](/contato/) e garanta essa entrega para a sua formatura."
       }
     ],
     "faq": [
-      {
-        "question": "30 dias é garantido em contrato?",
-        "answer": "O prazo de 30 dias é informado claramente na proposta de contratação, sendo um padrão da Pixi Formaturas para todas as coberturas."
-      },
       {
         "question": "O prazo vale para turmas de qualquer tamanho?",
         "answer": "Sim, o processo é estruturado com reconhecimento facial justamente para cumprir esse prazo mesmo em turmas grandes."
@@ -642,6 +652,7 @@ export const SEO_POSTS_7: BlogPost[] = [
     "metaDescription": "Organizar um baile de formatura com buffet incluso exige planejamento. Veja o passo a passo para a comissão criar uma festa inesquecível.",
     "category": "Guia da Comissão",
     "date": "2026-01-14",
+    "dateModified": "2026-12-04",
     "excerpt": "Como organizar baile de formatura com buffet incluso: passo a passo para a comissão planejar fornecedores, fotógrafo e divisão de custos.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - mesa de buffet decorada para baile de formatura",
     "relatedService": "jantar-baile-de-gala",
@@ -674,27 +685,15 @@ export const SEO_POSTS_7: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Como incluir buffet no pacote e negociar com fornecedores"
+        "text": "Como incluir buffet no pacote do baile"
       },
       {
         "type": "p",
-        "text": "Ao negociar com fornecedores de buffet, é importante definir claramente o número estimado de convidados, o cardápio desejado (jantar completo, coquetel, ou ambos) e se o local do evento já possui estrutura para receber o buffet ou se será necessário contratar estrutura adicional. Negociar com antecedência costuma trazer melhores condições."
+        "text": "Ao contratar o buffet, é importante definir claramente o número estimado de convidados, o cardápio desejado (jantar completo, coquetel, ou ambos) e se o local do evento já possui estrutura para receber o buffet ou se será necessário contratar estrutura adicional."
       },
       {
         "type": "p",
-        "text": "Algumas casas de festa já oferecem pacotes que incluem buffet e estrutura, o que pode simplificar a negociação para a comissão."
-      },
-      {
-        "type": "h2",
-        "text": "Fotógrafo do baile: o que exigir"
-      },
-      {
-        "type": "p",
-        "text": "Ao contratar o [fotógrafo para o baile de formatura](/blog/fotografo-baile-de-gala/), é importante verificar a experiência da equipe com eventos noturnos e ambientes de pouca luz, o número de profissionais que estarão presentes, e o prazo de entrega das fotos editadas."
-      },
-      {
-        "type": "p",
-        "text": "**[Solicite orçamento para o baile pelo WhatsApp](/contato/)** e veja como a Pixi pode integrar essa cobertura ao planejamento do evento."
+        "text": "Algumas casas de festa já oferecem pacotes que incluem buffet e estrutura, o que pode simplificar a organização."
       },
       {
         "type": "h2",
@@ -714,7 +713,7 @@ export const SEO_POSTS_7: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A divisão de custos costuma ser feita dividindo o valor total do evento (buffet, decoração, som, fotografia) pelo número de formandos participantes, com possibilidade de parcelamento das contribuições ao longo de alguns meses antes do evento. Ter clareza sobre o orçamento total desde o início ajuda a evitar surpresas na hora de cobrar os valores."
+        "text": "A divisão de custos costuma ser feita dividindo o valor total do evento (buffet, decoração, som, fotografia) pelo número de formandos participantes, com possibilidade de parcelamento das contribuições ao longo de alguns meses antes do evento. Ter clareza sobre o orçamento total desde o início ajuda na divisão dos valores."
       },
       {
         "type": "h2",
@@ -723,6 +722,32 @@ export const SEO_POSTS_7: BlogPost[] = [
       {
         "type": "p",
         "text": "Organizar um baile de formatura com buffet incluso exige planejamento de fornecedores, orçamento e divisão de custos, mas o resultado é uma festa memorável para toda a turma. A Pixi Formaturas pode integrar a cobertura fotográfica a esse planejamento. [Solicite seu orçamento pelo WhatsApp](/contato/) e organize o baile da sua turma."
+      },
+      {
+        "type": "h2",
+        "text": "Serviços da Pixi Formaturas para a sua turma"
+      },
+      {
+        "type": "p",
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, em São Paulo, ABC e Grande SP. Conheça os serviços:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "[Fotos de Turma](/servicos/fotos-de-turma/): ensaio fotográfico da turma em locações internas ou externas.",
+          "[Photo Day](/servicos/photo-day/): um dia dedicado à turma, com diferentes cenários, looks e poses.",
+          "[Ensaio Personalizado](/servicos/ensaio-personalizado/): conceito e locação definidos junto à comissão.",
+          "[Pré-Eventos](/servicos/pre-eventos/): cobertura de chá de turma, encontros da comissão e celebrações.",
+          "[Colação de Grau](/servicos/colacao-de-grau/): cobertura fotográfica da cerimônia oficial.",
+          "[Colação Festiva](/servicos/colacao-festiva/) e [Jantar e Baile de Gala](/servicos/jantar-baile-de-gala/): registro da festa de formatura.",
+          "[Filmagem de Formatura](/servicos/filmagem-formatura/): complemento da fotografia, com vídeo de melhores momentos.",
+          "[Identificação Personalizada](/servicos/identificacao-personalizada/): reconhecimento facial para cada aluno encontrar suas fotos.",
+          "[Álbum Impresso](/servicos/album-impresso/): álbum físico personalizado por turma."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento. [Solicite seu orçamento](/contato/)."
       }
     ],
     "faq": [
@@ -751,6 +776,7 @@ export const SEO_POSTS_7: BlogPost[] = [
     "metaDescription": "A Zona Sul de SP tem parques incríveis para ensaio de formatura universitária. Veja as melhores opções, horários e como a Pixi organiza tudo.",
     "category": "Fotógrafo por Região",
     "date": "2026-01-15",
+    "dateModified": "2026-12-04",
     "excerpt": "Ensaio de formatura em parque na Zona Sul de SP: as melhores opções de parques da região e como planejar o ensaio.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio de formatura em parque na Zona Sul de São Paulo",
     "relatedService": "ensaio-personalizado",
@@ -826,7 +852,7 @@ export const SEO_POSTS_7: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Os parques da Zona Sul de São Paulo oferecem cenários naturais convenientes para turmas universitárias da região realizarem seu ensaio de formatura. A Pixi Formaturas tem experiência em planejar esses ensaios na Zona Sul. [Solicite seu orçamento pelo WhatsApp](/contato/) e organize o ensaio da sua turma."
+        "text": "Os parques da Zona Sul de São Paulo oferecem cenários naturais convenientes para turmas universitárias da região realizarem seu ensaio de formatura. A Pixi Formaturas planeja esses ensaios na Zona Sul. [Solicite seu orçamento pelo WhatsApp](/contato/) e organize o ensaio da sua turma."
       }
     ],
     "faq": [
@@ -848,111 +874,4 @@ export const SEO_POSTS_7: BlogPost[] = [
       }
     ]
   },
-  {
-    "slug": "perguntas-antes-contratar-fotografo-formatura",
-    "title": "15 Perguntas que Toda Comissão Deve Fazer Antes de Contratar o Fotógrafo de Formatura",
-    "metaTitle": "Perguntas Antes de Contratar Fotógrafo de Formatura",
-    "metaDescription": "Antes de assinar qualquer contrato de fotografia de formatura, faça essas 15 perguntas. Elas vão proteger sua turma e garantir o melhor resultado.",
-    "category": "Guia da Comissão",
-    "date": "2026-01-16",
-    "excerpt": "15 perguntas que toda comissão deve fazer antes de contratar o fotógrafo de formatura, e o que cada resposta revela.",
-    "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - comissão de formandos em reunião com checklist de perguntas",
-    "relatedService": "fotos-de-turma",
-    "content": [
-      {
-        "type": "p",
-        "text": "O que perguntar fotografo formatura é uma das dúvidas mais comuns entre comissões que estão pela primeira vez no processo de contratação. Fazer as perguntas certas antes de assinar qualquer contrato é a melhor forma de evitar problemas e garantir um resultado que atenda às expectativas da turma."
-      },
-      {
-        "type": "p",
-        "text": "Este checklist contratacao fotografo formatura reúne 15 perguntas essenciais baseadas na experiência da Pixi Formaturas com comissões de formandos."
-      },
-      {
-        "type": "h2",
-        "text": "Por que fazer perguntas antes de contratar é essencial"
-      },
-      {
-        "type": "p",
-        "text": "A formatura é um evento que não se repete, e qualquer falha no registro fotográfico não pode ser corrigida depois. Por isso, entender exatamente o que está incluso no serviço, como funciona o processo de edição e entrega, e quais são as condições contratuais evita surpresas desagradáveis — e ajuda a comissão a comparar propostas de diferentes fornecedores de forma justa."
-      },
-      {
-        "type": "p",
-        "text": "Esse cuidado complementa as orientações do [guia de como escolher o fotógrafo certo](/blog/como-escolher-fotografo-formatura/)."
-      },
-      {
-        "type": "h2",
-        "text": "15 perguntas obrigatórias para qualquer fotógrafo"
-      },
-      {
-        "type": "p",
-        "text": "Entre as principais perguntas estão: quantos profissionais estarão presentes no evento? Qual o prazo de entrega das fotos? O álbum digital está incluso? Como funciona o reconhecimento facial? Há parcelamento disponível e em quantas vezes? O que acontece em caso de imprevistos (chuva, atraso)? Existe contrato formal? Quais equipamentos serão utilizados? É possível ver exemplos de trabalhos anteriores completos?"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Quantos profissionais estarão presentes no evento?",
-          "Qual o prazo de entrega das fotos editadas?",
-          "O álbum digital com reconhecimento facial está incluso?",
-          "Há parcelamento disponível e em quantas vezes?",
-          "Existe contrato formal com todas as condições?",
-          "É possível ver álbuns completos de eventos anteriores?",
-          "O que acontece em caso de imprevistos no dia do evento?"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "O que a resposta de cada pergunta revela"
-      },
-      {
-        "type": "p",
-        "text": "A forma como o fornecedor responde a essas perguntas já diz muito sobre o profissionalismo da empresa. Respostas vagas sobre prazo de entrega, ausência de contrato formal, ou dificuldade em apresentar exemplos completos de trabalhos anteriores são sinais de que a comissão deve avaliar com mais cuidado antes de fechar negócio."
-      },
-      {
-        "type": "p",
-        "text": "**[Fale com a Pixi e tire todas as dúvidas pelo WhatsApp](/contato/)** e veja como cada uma dessas perguntas é respondida com transparência."
-      },
-      {
-        "type": "h2",
-        "text": "Sinais de alerta que indicam profissional problemático"
-      },
-      {
-        "type": "p",
-        "text": "Alguns sinais de alerta incluem: recusa em formalizar contrato, prazo de entrega indefinido ou muito longo sem justificativa, falta de clareza sobre o que está incluso no valor, e ausência de exemplos verificáveis de trabalhos anteriores. A presença de qualquer um desses sinais deve motivar uma reavaliação antes de assinar qualquer compromisso."
-      },
-      {
-        "type": "h2",
-        "text": "Como a Pixi Formaturas responde cada uma dessas perguntas"
-      },
-      {
-        "type": "p",
-        "text": "A Pixi Formaturas apresenta, já na proposta inicial, informações claras sobre número de profissionais, [prazo de entrega de 30 dias](/blog/album-digital-formatura-entrega-30-dias/), [álbum digital com reconhecimento facial](/blog/album-digital-formatura-reconhecimento-facial/), [condições de parcelamento](/blog/empresa-de-formatura-que-parcela-em-12x/) e contrato formal com todas as condições especificadas."
-      },
-      {
-        "type": "h2",
-        "text": "Conclusão"
-      },
-      {
-        "type": "p",
-        "text": "Fazer as perguntas certas antes de contratar o fotógrafo de formatura protege a turma de surpresas e garante um registro à altura desse momento único. A Pixi Formaturas responde a esses pontos com transparência desde o primeiro contato. [Solicite seu orçamento pelo WhatsApp](/contato/) e tire todas as suas dúvidas."
-      }
-    ],
-    "faq": [
-      {
-        "question": "Quais perguntas são mais importantes?",
-        "answer": "Prazo de entrega, o que está incluso no valor, condições de parcelamento e existência de contrato formal estão entre as perguntas mais importantes."
-      },
-      {
-        "question": "Posso pedir referências de outras turmas?",
-        "answer": "Sim, pedir exemplos de álbuns completos de eventos anteriores é uma forma importante de avaliar a qualidade do trabalho."
-      },
-      {
-        "question": "Como verificar se o fotógrafo tem experiência?",
-        "answer": "Verificar o tempo de atuação com eventos de formatura e a consistência do portfólio em eventos anteriores são bons indicadores de experiência."
-      },
-      {
-        "question": "O contrato deve responder todas essas perguntas?",
-        "answer": "O contrato deve cobrir os pontos principais: serviços incluídos, prazo de entrega, condições de pagamento e o que acontece em caso de imprevistos."
-      }
-    ]
-  }
 ]

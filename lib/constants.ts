@@ -14,6 +14,9 @@ export const BUSINESS = {
   city: 'São Paulo',
   state: 'SP',
   country: 'BR',
+  address: 'São Paulo - SP',
+  // TODO: preencher CNPJ oficial (rodapé e taxID do JSON-LD só aparecem quando preenchido)
+  cnpj: '',
   foundingYear: 2015,
   logoUrl: '/images/pixi-formaturas-logo.png',
   ogImage: '/images/og-pixi-formaturas.jpg',
@@ -176,17 +179,6 @@ export const SERVICES = [
     cover: '/images/servicos/solucoes-digitais-capa.jpg',
   },
   {
-    slug: 'album-digital',
-    name: 'Álbum Digital de Formatura',
-    shortName: 'Álbum Digital',
-    title: 'Álbum Digital de Formatura SP',
-    h1: 'Álbum Digital de Formatura em São Paulo',
-    description:
-      'Galeria online em alta resolução, com link de download e compartilhamento para toda a turma.',
-    tags: ['Galeria Online', 'Download Direto', 'Alta Resolução'],
-    cover: '/images/servicos/album-digital-capa.jpg',
-  },
-  {
     slug: 'album-impresso',
     name: 'Álbum Impresso Personalizado',
     shortName: 'Álbum Impresso',
@@ -215,7 +207,6 @@ export const FOOTER_SERVICES = [
   'Filmagem de Formatura',
   'Identificação Personalizada (reconhecimento facial)',
   'Soluções Digitais para Fotografia de Formatura',
-  'Álbum Digital de Formatura',
   'Álbum Impresso Personalizado por Turma',
 ]
 
@@ -230,7 +221,7 @@ export const DIFERENCIAIS = [
     number: '02',
     icon: '🔗',
     title: 'Álbum digital com galeria online',
-    text: 'Galeria online em alta resolução, com link de download e compartilhamento para toda a turma. O prazo de entrega é combinado com a comissão.',
+    text: 'Galeria online em alta resolução, com link de download e compartilhamento para toda a turma. Entrega em até 30 dias corridos após o evento.',
   },
   {
     number: '03',
@@ -266,7 +257,12 @@ export const HOME_FAQ = [
   {
     question: 'Qual o prazo de entrega das fotos de formatura?',
     answer:
-      'O prazo de entrega é combinado com a comissão durante o orçamento personalizado. O álbum digital é entregue em galeria online de alta resolução, com link de download para toda a turma.',
+      'As fotos tratadas em alta resolução são entregues em até 30 dias corridos após o evento, em galeria online com acesso por link compartilhado com a turma, reconhecimento facial e download ilimitado durante 90 dias. Para álbuns impressos personalizados, o prazo estimado de produção e entrega é de 30 a 45 dias a partir da aprovação da diagramação pela comissão.',
+  },
+  {
+    question: 'Como funciona o orçamento e quanto custa a fotografia de formatura?',
+    answer:
+      'O valor é definido em um orçamento personalizado, conforme o número de alunos e os eventos escolhidos: ensaio, colação e baile. A contratação é feita diretamente pela comissão, com parcelamento em até 12x no cartão de crédito e com todos os valores detalhados previamente no orçamento. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é informado no orçamento. [Solicite o seu](/contato/).',
   },
   {
     question: 'O que é o reconhecimento facial nas fotos de formatura?',

@@ -53,8 +53,7 @@ export default function SobrePage() {
             <div className="mt-6 space-y-4 text-textMuted">
               <p>
                 A Pixi Formaturas é conduzida por <strong className="text-white">Ivan Dias</strong>,
-                fotógrafo profissional <strong>desde 2011</strong>, com mais de{' '}
-                <strong>700 casamentos</strong> e <strong>500 turmas de formatura</strong> registradas.
+                fotógrafo profissional <strong>desde 2011</strong>.
                 Sua experiência como fotógrafo de eventos em São Paulo é a base de toda a operação
                 da Pixi: da direção artística à <strong>entrega organizada das fotos</strong>.
               </p>

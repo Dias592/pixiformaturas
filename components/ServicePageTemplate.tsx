@@ -37,6 +37,7 @@ function renderInline(text: string) {
 }
 
 export interface ServicePageData {
+  ctaMessage?: string
   slug: string
   name: string
   h1: string
@@ -87,7 +88,7 @@ export default function ServicePageTemplate({ data }: { data: ServicePageData })
             ))}
           </div>
 
-          <a href={whatsappLink(`Olá! Gostaria de um orçamento para ${data.name}.`)} target="_blank" rel="noopener noreferrer" className="btn-primary mt-8 inline-flex">
+          <a href={whatsappLink(data.ctaMessage ?? `Olá! Gostaria de um orçamento para ${data.name}.`)} target="_blank" rel="noopener noreferrer" className="btn-primary mt-8 inline-flex">
             SOLICITAR ORÇAMENTO GRÁTIS ⊕
           </a>
         </div>

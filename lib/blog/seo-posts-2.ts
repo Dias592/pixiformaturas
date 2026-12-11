@@ -3,12 +3,13 @@ import type { BlogPost } from './types'
 export const SEO_POSTS_2: BlogPost[] = [
   {
     "slug": "fotografo-colacao-de-grau",
-    "title": "Fotógrafo para Colação de Grau: O Que a Comissão Precisa Saber Antes de Contratar",
+    "title": "Fotógrafo para Colação de Grau: Cobertura da Cerimônia com a Pixi",
     "metaTitle": "Fotógrafo para Colação de Grau",
-    "metaDescription": "Fotógrafo para colação de grau precisa entender protocolos formais. Veja o que exigir, como negociar e por que a Pixi Formaturas é a escolha certa.",
+    "metaDescription": "Fotógrafo para colação de grau em SP: cobertura com discrição, protocolo respeitado e entrega em álbum digital pela Pixi Formaturas.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-11-18",
-    "excerpt": "Fotógrafo para colação de grau: entenda a diferença entre cobertura de cerimônia e de festa, e o que exigir antes de contratar para o seu evento.",
+    "dateModified": "2026-12-04",
+    "excerpt": "Fotógrafo para colação de grau: a diferença entre cobertura de cerimônia e de festa e como a Pixi trabalha em cada evento.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cobertura de colação de grau em auditório",
     "relatedService": "colacao-de-grau",
     "content": [
@@ -30,7 +31,7 @@ export const SEO_POSTS_2: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Por isso, contratar alguém que já tenha experiência específica com fotografo para colação de grau são paulo reduz o risco de perder momentos importantes por desconhecimento do formato da cerimônia."
+        "text": "Por isso, a cobertura da colação de grau segue o formato da cerimônia, para registrar os momentos importantes sem interferir no protocolo."
       },
       {
         "type": "h2",
@@ -91,7 +92,7 @@ export const SEO_POSTS_2: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Contratar um fotógrafo para colação de grau exige mais do que apenas verificar disponibilidade de agenda: é preciso garantir que o profissional entenda o protocolo formal da cerimônia e saiba se posicionar com discrição. A Pixi Formaturas tem experiência com esse tipo de cobertura desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e garanta o registro da sua colação de grau."
+        "text": "Contratar um fotógrafo para colação de grau exige mais do que apenas verificar disponibilidade de agenda: é preciso garantir que o profissional entenda o protocolo formal da cerimônia e saiba se posicionar com discrição. A Pixi Formaturas atua com esse tipo de cobertura desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e garanta o registro da sua colação de grau."
       }
     ],
     "faq": [
@@ -101,7 +102,7 @@ export const SEO_POSTS_2: BlogPost[] = [
       },
       {
         "question": "Cobre formatura de medicina e direito?",
-        "answer": "Sim, a equipe tem experiência com colações de grau de diferentes cursos, incluindo medicina e direito, que costumam ter cerimônias com protocolo próprio. Veja mais sobre [ensaio de formatura de medicina](/blog/ensaio-formatura-medicina-sp/)."
+        "answer": "Sim, a equipe atua com colações de grau de diferentes cursos, incluindo medicina e direito, que costumam ter cerimônias com protocolo próprio. Veja mais sobre [ensaio de formatura de medicina](/blog/ensaio-formatura-medicina-sp/)."
       },
       {
         "question": "Tem seguro de equipamento?",
@@ -228,6 +229,7 @@ export const SEO_POSTS_2: BlogPost[] = [
     "metaDescription": "Ensaio de formatura de medicina em SP com jaleco, maquete anatômica e hospital escola. Veja como a Pixi Formaturas registra essa conquista única.",
     "category": "Segmentos",
     "date": "2025-11-21",
+    "dateModified": "2026-12-04",
     "excerpt": "Ensaio de formatura de medicina em SP: locações, poses tradicionais e criativas, e como registrar essa conquista com tradição e emoção.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio de formatura de medicina com jaleco",
     "relatedService": "ensaio-personalizado",
@@ -238,7 +240,7 @@ export const SEO_POSTS_2: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas tem experiência em ensaio medico formatura são paulo, entendendo essas referências e ajudando a transformá-las em fotos que traduzem toda a trajetória do curso."
+        "text": "A Pixi Formaturas atua com ensaio medico formatura são paulo, entendendo essas referências e ajudando a transformá-las em fotos que traduzem toda a trajetória do curso."
       },
       {
         "type": "h2",
@@ -320,10 +322,6 @@ export const SEO_POSTS_2: BlogPost[] = [
         "answer": "Sim, quando autorizado pela instituição, é possível realizar parte do ensaio no hospital escola ou em laboratórios, respeitando as normas e horários de cada local."
       },
       {
-        "question": "Tem experiência com turmas de medicina da USP e Unifesp?",
-        "answer": "Sim, a equipe já atendeu turmas de diferentes universidades de São Paulo, adaptando o ensaio às particularidades de cada instituição. Veja também o conteúdo sobre [fotógrafo de formatura da USP](/blog/fotografa-formatura-usp/)."
-      },
-      {
         "question": "Quanto custa o ensaio para medicina?",
         "answer": "O valor varia conforme as locações escolhidas e a duração do ensaio. O ideal é solicitar um orçamento personalizado pelo WhatsApp, informando o número de formandos e as locações de interesse."
       },
@@ -340,6 +338,7 @@ export const SEO_POSTS_2: BlogPost[] = [
     "metaDescription": "Fotos de formatura de medicina que traduzem 6 anos de dedicação, do jaleco ao diploma. Álbum digital com entrega por formando. Peça orçamento.",
     "category": "Segmentos",
     "date": "2025-11-22",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotos de formatura de medicina: entenda o significado desse registro e como a Pixi Formaturas captura emoção e técnica em cada imagem.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - formando de medicina com diploma e jaleco",
     "relatedService": "album-digital",
@@ -424,8 +423,8 @@ export const SEO_POSTS_2: BlogPost[] = [
     ],
     "faq": [
       {
-        "question": "Tem experiência com formaturas de medicina?",
-        "answer": "Sim, a Pixi Formaturas já atendeu turmas de medicina de diferentes instituições de São Paulo, com ensaios que utilizam elementos simbólicos do curso, como jaleco e estetoscópio."
+        "question": "Atende formaturas de medicina?",
+        "answer": "Sim, a Pixi Formaturas atende turmas de medicina de diferentes instituições de São Paulo, com ensaios que utilizam elementos simbólicos do curso, como jaleco e estetoscópio."
       },
       {
         "question": "Pode incluir pacientes e residentes?",
@@ -448,6 +447,7 @@ export const SEO_POSTS_2: BlogPost[] = [
     "metaDescription": "Ensaio de formatura de enfermagem em SP valorizando jaleco, touca e identidade profissional. Veja como funciona o pacote da Pixi Formaturas.",
     "category": "Segmentos",
     "date": "2025-11-23",
+    "dateModified": "2026-12-04",
     "excerpt": "Ensaio de formatura de enfermagem em SP: elementos icônicos, locações hospitalares e poses que valorizam a identidade da profissão.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio de formatura de enfermagem com jaleco e touca",
     "relatedService": "ensaio-personalizado",
@@ -458,7 +458,7 @@ export const SEO_POSTS_2: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas tem experiência em fotos formatura enfermagem sp, ajudando turmas a criar ensaios que valorizam tanto a técnica quanto a essência humana da profissão."
+        "text": "A Pixi Formaturas atua com fotos formatura enfermagem sp, ajudando turmas a criar ensaios que valorizam tanto a técnica quanto a essência humana da profissão."
       },
       {
         "type": "h2",
@@ -536,8 +536,8 @@ export const SEO_POSTS_2: BlogPost[] = [
         "answer": "Quando autorizado pela instituição, é possível realizar parte do ensaio no hospital escola, respeitando as normas e horários do local."
       },
       {
-        "question": "Tem experiência com turmas de enfermagem?",
-        "answer": "Sim, a equipe já realizou ensaios para turmas de enfermagem de diferentes instituições de São Paulo, com elementos simbólicos da profissão."
+        "question": "Atende turmas de enfermagem?",
+        "answer": "Sim, a equipe realiza ensaios para turmas de enfermagem de diferentes instituições de São Paulo, com elementos simbólicos da profissão."
       },
       {
         "question": "Inclui técnico de enfermagem?",
@@ -551,31 +551,31 @@ export const SEO_POSTS_2: BlogPost[] = [
   },
   {
     "slug": "fotografa-formatura-usp",
-    "title": "Fotógrafo de Formatura da USP: Experiência com as Maiores Cerimônias de SP",
-    "metaTitle": "Fotógrafo de Formatura da USP",
-    "metaDescription": "Fotógrafo de formatura da USP com experiência em grandes cerimônias. Veja como a Pixi Formaturas atende turmas da Universidade de São Paulo.",
+    "title": "Fotografia de Colação de Grau para Turmas Universitárias Grandes",
+    "metaTitle": "Colação de Grau para Turmas Grandes",
+    "metaDescription": "Fotografia de colação de grau para turmas universitárias grandes em São Paulo: cobertura de palco e plateia e reconhecimento facial.",
     "category": "Segmentos",
     "date": "2025-11-24",
     "dateModified": "2026-12-04",
-    "excerpt": "Fotógrafo de formatura da USP: conheça o protocolo das cerimônias, os desafios de grandes formaturas e como funciona o reconhecimento facial em turmas grandes.",
-    "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - formatura de turma da USP em auditório",
+    "excerpt": "Como funciona a fotografia de colação de grau para turmas universitárias grandes e o reconhecimento facial na entrega.",
+    "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - formatura de turma universitária em auditório",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "As turmas da USP se preparam para uma das maiores e mais tradicionais cerimônias de formatura do Brasil. Com diversos campi espalhados por São Paulo e cursos que reúnem centenas de formandos por cerimônia, a USP exige um fotógrafo preparado para lidar com a escala e o protocolo dessas formaturas."
+        "text": "Colações de grau de turmas universitárias grandes reúnem muitos formandos em um único evento e pedem planejamento da cobertura fotográfica."
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas tem experiência com fotografo formatura usp sp, atendendo turmas de diferentes unidades da universidade com cobertura completa, do ensaio à colação de grau."
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, com cobertura do ensaio à colação de grau."
       },
       {
         "type": "h2",
-        "text": "Como são as formaturas da USP: protocolo e estrutura"
+        "text": "Como é a colação de grau: protocolo e estrutura"
       },
       {
         "type": "p",
-        "text": "As cerimônias de colação de grau da USP costumam seguir um protocolo formal, com ordem de entrada por curso, discursos de representantes da turma e da instituição, e outorga de grau para cada formando. Dependendo da unidade, a cerimônia pode reunir centenas de formandos em um único evento, o que exige planejamento cuidadoso da cobertura fotográfica."
+        "text": "A cerimônia costuma seguir um protocolo formal, com ordem de entrada, discursos de representantes da turma e da instituição e outorga de grau para cada formando. Em turmas grandes, isso exige planejamento cuidadoso da cobertura fotográfica."
       },
       {
         "type": "p",
@@ -587,7 +587,7 @@ export const SEO_POSTS_2: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Cobrir fotos formatura universidade de sao paulo em cerimônias grandes traz desafios específicos: garantir que cada formando seja fotografado individualmente durante a outorga de grau, mesmo quando o tempo dedicado a cada pessoa é curto; lidar com ambientes de auditório, com iluminação e acústica próprias de espaços grandes; e organizar depois um volume grande de fotos de forma que cada família encontre facilmente seus registros."
+        "text": "Cobrir cerimônias grandes traz desafios específicos: garantir que cada formando seja fotografado individualmente durante a outorga de grau, mesmo quando o tempo dedicado a cada pessoa é curto; lidar com ambientes de auditório, com iluminação e acústica próprias de espaços grandes; e organizar depois um volume grande de fotos de forma que cada família encontre facilmente seus registros."
       },
       {
         "type": "ul",
@@ -600,15 +600,15 @@ export const SEO_POSTS_2: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Locações na cidade universitária para ensaio"
+        "text": "Locações para o ensaio da turma"
       },
       {
         "type": "p",
-        "text": "Além da cerimônia oficial, muitas turmas da USP optam por realizar o [ensaio personalizado](/servicos/ensaio-personalizado/) em locações dentro ou próximas à Cidade Universitária, aproveitando a arquitetura e os espaços verdes que marcaram a trajetória acadêmica da turma. Esses ensaios costumam ser realizados algumas semanas antes da colação de grau."
+        "text": "Além da cerimônia oficial, a turma pode incluir o [ensaio personalizado](/servicos/ensaio-personalizado/), com conceito e locação definidos junto à comissão."
       },
       {
         "type": "p",
-        "text": "**[Solicite orçamento para formatura da USP](/contato/)** e converse sobre as opções de ensaio e cobertura para a sua turma."
+        "text": "**[Solicite orçamento para a colação de grau](/contato/)** e converse sobre as opções de ensaio e cobertura para a sua turma."
       },
       {
         "type": "h2",
@@ -620,15 +620,15 @@ export const SEO_POSTS_2: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Esse recurso é especialmente valioso em cerimônias da USP, onde o volume de fotos produzido durante uma colação de grau pode ser bastante alto, dada a quantidade de formandos por turma."
+        "text": "Esse recurso é especialmente útil em colações de grau com muitos formandos, que geram um volume alto de fotos."
       },
       {
         "type": "h2",
-        "text": "Como agendar para formaturas da USP"
+        "text": "Como solicitar orçamento"
       },
       {
         "type": "p",
-        "text": "Para agendar a cobertura de uma formatura da USP, recomenda-se entrar em contato com bastante antecedência, já que as datas de colação de grau costumam ser definidas pela própria universidade e concentradas em determinados períodos do ano. A Pixi Formaturas retorna com uma proposta personalizada considerando o curso, a unidade e o número estimado de formandos."
+        "text": "Entre em contato informando o curso, o número estimado de formandos e a data prevista. A Pixi Formaturas monta uma proposta personalizada."
       },
       {
         "type": "h2",
@@ -636,47 +636,43 @@ export const SEO_POSTS_2: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Cobrir uma formatura da USP exige experiência com cerimônias grandes, protocolo formal e organização de grande volume de fotos. A Pixi Formaturas atua nesse segmento desde 2015, com reconhecimento facial para facilitar a entrega a cada formando. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje a cobertura da formatura da sua turma."
+        "text": "Cerimônias grandes pedem respeito ao protocolo e organização de um grande volume de fotos. A Pixi Formaturas atua com formaturas desde 2015, com reconhecimento facial para facilitar a entrega a cada formando. [Solicite seu orçamento pelo WhatsApp](/contato/)."
       }
     ],
     "faq": [
       {
-        "question": "Atende todos os cursos da USP?",
-        "answer": "A Pixi Formaturas atende turmas de diferentes cursos e unidades da USP, adaptando a cobertura ao formato específico de cada cerimônia de colação de grau."
-      },
-      {
-        "question": "Já fotografou formatura da USP antes?",
-        "answer": "Sim, a equipe tem experiência com cerimônias de colação de grau de universidades de São Paulo, incluindo formatos com grande número de formandos."
+        "question": "Atende turmas universitárias grandes?",
+        "answer": "Sim, a cobertura é planejada conforme o número de formandos e o formato da cerimônia."
       },
       {
         "question": "Como funciona em auditórios grandes?",
         "answer": "Em auditórios grandes, a equipe planeja o posicionamento com antecedência e pode contar com mais de um fotógrafo para cobrir simultaneamente o palco e a plateia."
       },
       {
-        "question": "Tem cobertura para ensaio na Cidade Universitária?",
-        "answer": "Sim, é possível realizar o [ensaio personalizado](/servicos/ensaio-personalizado/) em locações dentro ou próximas à Cidade Universitária, conforme a disponibilidade e as normas do espaço."
+        "question": "Tem ensaio personalizado?",
+        "answer": "Sim, o [ensaio personalizado](/servicos/ensaio-personalizado/) tem conceito e locação definidos junto à comissão."
       }
     ]
   },
   {
     "slug": "fotografo-formatura-fapcom",
-    "title": "Fotógrafo de Formatura da FAPCOM em SP: Cobertura Completa para Sua Turma",
-    "metaTitle": "Fotógrafo de Formatura FAPCOM",
-    "metaDescription": "Fotógrafo de formatura da FAPCOM em SP com ensaios criativos para turmas de comunicação. Veja como a Pixi Formaturas atende sua faculdade.",
+    "title": "Fotógrafo de Formatura para Cursos de Comunicação em SP",
+    "metaTitle": "Formatura de Cursos de Comunicação",
+    "metaDescription": "Fotografia de formatura para cursos de comunicação em São Paulo: ensaios criativos e cobertura da colação de grau pela Pixi Formaturas.",
     "category": "Segmentos",
     "date": "2025-11-25",
     "dateModified": "2026-12-04",
-    "excerpt": "Fotógrafo de formatura da FAPCOM em SP: locações criativas para turmas de comunicação e cobertura completa da cerimônia oficial.",
+    "excerpt": "Fotografia de formatura para turmas de comunicação: locações criativas e cobertura da cerimônia oficial.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio criativo de turma de comunicação",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Turmas de jornalismo, publicidade, rádio e TV e relações públicas da FAPCOM se formam em uma das faculdades de comunicação mais conhecidas de São Paulo. Cursos de comunicação costumam ter turmas criativas, que valorizam ensaios diferentes do padrão tradicional de formatura."
+        "text": "Turmas de jornalismo, publicidade, rádio e TV e relações públicas costumam ter um perfil criativo e valorizam ensaios diferentes."
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas tem experiência com fotos formatura fapcom sp, criando ensaios que aproveitam essa criatividade característica das turmas de comunicação."
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, com ensaios que aproveitam essa criatividade."
       },
       {
         "type": "h2",
@@ -709,7 +705,7 @@ export const SEO_POSTS_2: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Cobertura da cerimônia oficial da FAPCOM"
+        "text": "Cobertura da cerimônia oficial"
       },
       {
         "type": "p",
@@ -717,7 +713,7 @@ export const SEO_POSTS_2: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "**[Solicite orçamento para formatura da FAPCOM](/contato/)** e converse sobre conceitos de ensaio criativo para a sua turma."
+        "text": "**[Solicite orçamento para a formatura](/contato/)** e converse sobre conceitos de ensaio criativo para a sua turma."
       },
       {
         "type": "h2",
@@ -741,13 +737,13 @@ export const SEO_POSTS_2: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Turmas da FAPCOM têm um perfil criativo que pode (e deve) ser explorado no ensaio de formatura, sem deixar de lado a cobertura completa da cerimônia oficial. A Pixi Formaturas oferece essa combinação desde 2015, com entrega em álbum digital em até 30 dias. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje o ensaio da sua turma."
+        "text": "Turmas de comunicação têm um perfil criativo que pode (e deve) ser explorado no ensaio de formatura, sem deixar de lado a cobertura completa da cerimônia oficial. A Pixi Formaturas oferece essa combinação desde 2015, com entrega em álbum digital em até 30 dias. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje o ensaio da sua turma."
       }
     ],
     "faq": [
       {
-        "question": "Já atendeu turmas da FAPCOM?",
-        "answer": "A Pixi Formaturas tem experiência com turmas de faculdades de comunicação em São Paulo, criando ensaios criativos alinhados ao perfil de cada turma."
+        "question": "Atende turmas de cursos de comunicação?",
+        "answer": "Sim, com ensaios criativos alinhados ao perfil de cada turma."
       },
       {
         "question": "Pode fazer ensaio no campus?",

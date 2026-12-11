@@ -109,7 +109,7 @@ const FAQ_CATEGORIES = [
       {
         question: 'Qual o prazo de entrega das fotos de formatura?',
         answer:
-          'O prazo de entrega é combinado com a comissão durante o orçamento personalizado. O álbum digital é entregue em galeria online de alta resolução, com link de download para toda a turma.',
+          'As fotos tratadas em alta resolução são entregues em até 30 dias corridos após o evento, em galeria online com acesso por link compartilhado com a turma, reconhecimento facial e download ilimitado durante 90 dias. Para álbuns impressos personalizados, o prazo estimado de produção e entrega é de 30 a 45 dias a partir da aprovação da diagramação pela comissão.',
       },
       {
         question: 'Como funciona o álbum digital de formatura?',
@@ -175,11 +175,6 @@ const FAQ_CATEGORIES = [
         question: 'É possível contratar o fotógrafo em cima da hora?',
         answer:
           'Em alguns casos sim, dependendo da disponibilidade da agenda. Recomendamos entrar em contato o quanto antes para verificarmos a possibilidade.',
-      },
-      {
-        question: 'Como funciona o contrato com a Pixi Formaturas?',
-        answer:
-          'Após o alinhamento do pacote com a comissão de formatura, formalizamos um contrato com escopo de serviços, datas, condições de pagamento e prazo de entrega.',
       },
       {
         question: 'A comissão de formatura participa do planejamento?',

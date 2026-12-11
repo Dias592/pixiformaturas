@@ -18,7 +18,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Diferente de fotógrafos avulsos que cobram por evento isolado, a Pixi acompanha o calendário inteiro da turma no Ipiranga: do primeiro Photo Day até a entrega do álbum digital, com um único ponto de contato para a comissão. Isso evita o retrabalho de negociar com profissionais diferentes para cada etapa e garante um padrão visual consistente em todas as fotos da formatura."
+        "text": "Diferente de fotógrafos avulsos que cobram por evento isolado, a Pixi acompanha o calendário inteiro da turma no Ipiranga: do primeiro Photo Day até a entrega do álbum digital, com um único ponto de contato para a comissão. Isso garante um padrão visual consistente em todas as fotos da formatura."
       },
       {
         "type": "h2",
@@ -82,7 +82,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Conversa inicial com a comissão de formatura para entender o número de alunos, datas e local do evento, e montagem de uma proposta sob medida",
           "Alinhamento de roteiro com a escola ou buffet, incluindo horários da cerimônia e pontos de fotografia",
           "No dia do evento, a equipe se desloca até Ipiranga com toda a estrutura de câmeras, luz e apoio",
-          "Entrega das fotos tratadas pela galeria online, com prazo combinado previamente"
+          "Entrega das fotos tratadas pela galeria online, em até 30 dias corridos"
         ]
       },
       {
@@ -128,7 +128,7 @@ export const LOCAL_POSTS: BlogPost[] = [
         "answer": "Sim. O Museu do Ipiranga (Museu Paulista da USP) fica no próprio bairro e é uma locação pública e gratuita, com cenário histórico e luz natural, muito procurada para ensaios de formatura. Também realizamos ensaios personalizados em outras locações ao ar livre, conforme a disponibilidade do local e a preferência da turma. Basta indicar o local de interesse durante a conversa de orçamento."
       }
     ],
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-saude",
@@ -137,13 +137,14 @@ export const LOCAL_POSTS: BlogPost[] = [
     "metaDescription": "Fotógrafo de formatura escolar em Saúde, São Paulo. Cobertura de fotos de turma, colação de grau, ensaio externo e baile. Peça seu orçamento pelo WhatsApp.",
     "category": "Fotógrafo por Região",
     "date": "2025-09-03",
+    "dateModified": "2026-12-04",
     "excerpt": "Tudo o que sua turma precisa saber para contratar um fotógrafo de formatura em Saúde e região: cobertura completa, locações e como funciona o orçamento.",
     "coverAlt": "Fotógrafo de formatura em Saúde - São Paulo - Pixi Formaturas",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Quem está organizando a formatura de uma turma no bairro Saúde e procura um fotógrafo de confiança encontra na Pixi Formaturas uma equipe que atua na região desde 2015, com experiência em colégios particulares e públicos do entorno e cobertura completa do início ao fim do ciclo de formatura."
+        "text": "Quem está organizando a formatura de uma turma no bairro Saúde e procura um fotógrafo de confiança encontra na Pixi Formaturas uma equipe que atua na região desde 2015, com atuação em colégios particulares e públicos do entorno e cobertura completa do início ao fim do ciclo de formatura."
       },
       {
         "type": "p",
@@ -271,7 +272,7 @@ export const LOCAL_POSTS: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Comissões de formatura de escolas do Jabaquara que buscam um fotógrafo especializado encontram na Pixi Formaturas um parceiro que atua na zona sul de São Paulo desde 2015, com experiência em colégios próximos ao metrô Jabaquara e cobertura completa de todas as etapas da formatura."
+        "text": "Comissões de formatura de escolas do Jabaquara que buscam um fotógrafo especializado encontram na Pixi Formaturas um parceiro que atua na zona sul de São Paulo desde 2015, com atuação em colégios próximos ao metrô Jabaquara e cobertura completa de todas as etapas da formatura."
       },
       {
         "type": "p",
@@ -339,7 +340,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Conversa inicial com a comissão para entender datas, número de formandos e expectativas, com proposta personalizada",
           "Alinhamento do roteiro de cobertura com a escola e o buffet escolhido",
           "No dia do evento, a equipe se desloca até o Jabaquara com toda a estrutura de fotografia",
-          "Entrega das fotos tratadas pela galeria online no prazo combinado"
+          "Entrega das fotos tratadas pela galeria online em até 30 dias corridos"
         ]
       },
       {
@@ -368,7 +369,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Se a comissão de formatura já está organizando o calendário do ano, [solicite seu orçamento](/contato/) pelo WhatsApp e receba uma resposta rápida com proposta personalizada. Veja também nosso [checklist da comissão de formatura para fotografia](/blog/checklist-da-comissao-de-formatura-para-fotografia/) para organizar tudo com antecedência."
+        "text": "Se a comissão de formatura já está organizando o calendário do ano, [solicite seu orçamento](/contato/) pelo WhatsApp e receba uma resposta rápida com proposta personalizada. Conheça também os [serviços de fotografia de formatura para a comissão](/blog/checklist-da-comissao-de-formatura-para-fotografia/)."
       }
     ],
     "faq": [
@@ -385,7 +386,7 @@ export const LOCAL_POSTS: BlogPost[] = [
         "answer": "Sim, realizamos ensaios personalizados em parques e espaços externos próximos ao Jabaquara, de acordo com a preferência da turma. É só indicar o local de interesse durante a conversa de orçamento."
       }
     ],
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-santo-amaro",
@@ -400,7 +401,7 @@ export const LOCAL_POSTS: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Para quem procura fotógrafo de formatura em Santo Amaro, a Pixi Formaturas atua na região desde 2015, com experiência em colégios e faculdades do bairro, conhecidos pelo grande número de instituições de ensino concentradas em poucos quilômetros."
+        "text": "Para quem procura fotógrafo de formatura em Santo Amaro, a Pixi Formaturas atua na região desde 2015, com atuação em colégios e faculdades do bairro, conhecidos pelo grande número de instituições de ensino concentradas em poucos quilômetros."
       },
       {
         "type": "p",
@@ -468,7 +469,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Conversa inicial com a comissão de formatura para entender o pacote desejado e elaborar uma proposta sob medida",
           "Alinhamento do roteiro de cobertura com a instituição de ensino e o local da festa",
           "No dia do evento, nossa equipe se desloca até Santo Amaro com toda a estrutura de câmeras e iluminação",
-          "Entrega das fotos editadas pela galeria online dentro do prazo combinado"
+          "Entrega das fotos editadas pela galeria online em até 30 dias corridos"
         ]
       },
       {
@@ -514,7 +515,7 @@ export const LOCAL_POSTS: BlogPost[] = [
         "answer": "Sim, realizamos ensaios personalizados em parques e espaços externos próximos a Santo Amaro, conforme a preferência da turma. Basta indicar o local desejado na conversa de orçamento."
       }
     ],
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-vila-mariana",
@@ -529,7 +530,7 @@ export const LOCAL_POSTS: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Famílias e comissões de formatura que procuram fotógrafo em Vila Mariana encontram na Pixi Formaturas uma equipe que atua na região desde 2015, com experiência em colégios tradicionais do bairro e em universidades próximas, conhecidas pela grande movimentação de formandos todos os anos."
+        "text": "Famílias e comissões de formatura que procuram fotógrafo em Vila Mariana encontram na Pixi Formaturas uma equipe que atua na região desde 2015, com atuação em colégios tradicionais do bairro e em universidades próximas, conhecidas pela grande movimentação de formandos todos os anos."
       },
       {
         "type": "p",
@@ -597,7 +598,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Primeiro contato com a comissão para entender datas, número de formandos e pacote desejado, com elaboração de orçamento personalizado",
           "Alinhamento detalhado do roteiro do evento com a instituição de ensino",
           "No dia do evento, a equipe se desloca até Vila Mariana com toda a estrutura de fotografia",
-          "Entrega das fotos tratadas pela galeria online dentro do prazo combinado"
+          "Entrega das fotos tratadas pela galeria online em até 30 dias corridos"
         ]
       },
       {
@@ -643,7 +644,7 @@ export const LOCAL_POSTS: BlogPost[] = [
         "answer": "Sim, fazemos ensaios personalizados em parques e espaços externos próximos a Vila Mariana, de acordo com a preferência da turma. Basta indicar o local na conversa de orçamento."
       }
     ],
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-moema",
@@ -726,7 +727,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Conversa inicial com a comissão para entender o padrão do evento e elaborar uma proposta sob medida",
           "Alinhamento do roteiro com a escola e a casa de eventos escolhida em Moema",
           "No dia do evento, a equipe se desloca até Moema com toda a estrutura de câmeras e iluminação",
-          "Entrega das fotos editadas pela galeria online no prazo combinado"
+          "Entrega das fotos editadas pela galeria online em até 30 dias corridos"
         ]
       },
       {
@@ -765,14 +766,14 @@ export const LOCAL_POSTS: BlogPost[] = [
       },
       {
         "question": "Com quanto tempo de antecedência devo contratar para formatura em Moema?",
-        "answer": "Como Moema costuma ter bailes em casas de eventos concorridas, recomendamos contratar com vários meses de antecedência, assim que a data do evento estiver definida. Isso garante o alinhamento de toda a logística."
+        "answer": "Como Moema costuma ter bailes em casas de eventos concorridas, a reserva com vários meses de antecedência, assim que a data do evento estiver definida, garante a agenda. Isso garante o alinhamento de toda a logística."
       },
       {
         "question": "Vocês fazem ensaio externo em locações de Moema?",
         "answer": "Sim, fazemos ensaios externos no Museu do Ipiranga, uma das locações mais procuradas pelas turmas da zona sul, além de ensaios personalizados em outras locações conforme a preferência da turma. Basta indicar a preferência na conversa de orçamento."
       }
     ],
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-brooklin",
@@ -787,7 +788,7 @@ export const LOCAL_POSTS: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Quem procura fotógrafo de formatura no Brooklin encontra na Pixi Formaturas uma equipe que atua na zona sul de São Paulo desde 2015, com experiência em colégios bilíngues e faculdades da região, conhecidas pela exigência em registros de alta qualidade."
+        "text": "Quem procura fotógrafo de formatura no Brooklin encontra na Pixi Formaturas uma equipe que atua na zona sul de São Paulo desde 2015, com atuação em colégios bilíngues e faculdades da região, conhecidas pela exigência em registros de alta qualidade."
       },
       {
         "type": "p",
@@ -855,7 +856,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Conversa inicial com a comissão para entender o pacote desejado e elaborar uma proposta sob medida",
           "Alinhamento do roteiro do evento com a escola e o local da festa no Brooklin",
           "No dia do evento, a equipe se desloca até o Brooklin com toda a estrutura de câmeras e iluminação",
-          "Entrega das fotos tratadas pela galeria online dentro do prazo combinado"
+          "Entrega das fotos tratadas pela galeria online em até 30 dias corridos"
         ]
       },
       {
@@ -901,7 +902,7 @@ export const LOCAL_POSTS: BlogPost[] = [
         "answer": "Sim, fazemos ensaios personalizados em parques e espaços externos próximos ao Brooklin, conforme a preferência da turma. Basta indicar o local na conversa de orçamento."
       }
     ],
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-campo-limpo",
@@ -916,7 +917,7 @@ export const LOCAL_POSTS: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Comissões de formatura de escolas do Campo Limpo que buscam um fotógrafo de confiança encontram na Pixi Formaturas uma equipe que atua na zona sul de São Paulo desde 2015, com experiência tanto em escolas públicas quanto particulares da região."
+        "text": "Comissões de formatura de escolas do Campo Limpo que buscam um fotógrafo de confiança encontram na Pixi Formaturas uma equipe que atua na zona sul de São Paulo desde 2015, com atuação tanto em escolas públicas quanto particulares da região."
       },
       {
         "type": "p",
@@ -984,7 +985,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Conversa inicial com a comissão ou direção da escola para entender o pacote desejado e montar uma proposta sob medida",
           "Alinhamento do roteiro de cobertura com a escola e o local da festa",
           "No dia do evento, a equipe se desloca até o Campo Limpo com toda a estrutura de câmeras e iluminação",
-          "Entrega das fotos tratadas pela galeria online dentro do prazo combinado"
+          "Entrega das fotos tratadas pela galeria online em até 30 dias corridos"
         ]
       },
       {
@@ -1030,7 +1031,7 @@ export const LOCAL_POSTS: BlogPost[] = [
         "answer": "Sim, fazemos ensaios personalizados em parques e espaços externos próximos ao Campo Limpo, conforme a preferência da turma. Basta indicar o local de interesse durante a conversa de orçamento."
       }
     ],
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-santana",
@@ -1045,7 +1046,7 @@ export const LOCAL_POSTS: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Para comissões de formatura de escolas em Santana, na zona norte de São Paulo, a Pixi Formaturas é uma equipe que atua na cidade desde 2015 e tem experiência em colégios tradicionais do bairro, conhecidos pela proximidade com o Parque da Juventude e diversos espaços de eventos."
+        "text": "Para comissões de formatura de escolas em Santana, na zona norte de São Paulo, a Pixi Formaturas é uma equipe que atua na cidade desde 2015 e atua com colégios tradicionais do bairro, conhecidos pela proximidade com o Parque da Juventude e diversos espaços de eventos."
       },
       {
         "type": "p",
@@ -1113,7 +1114,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Conversa inicial com a comissão para entender o pacote desejado e elaborar uma proposta sob medida",
           "Alinhamento do roteiro do evento com a escola e o local da festa em Santana",
           "No dia do evento, a equipe se desloca até Santana com toda a estrutura de câmeras e iluminação",
-          "Entrega das fotos editadas pela galeria online dentro do prazo combinado"
+          "Entrega das fotos editadas pela galeria online em até 30 dias corridos"
         ]
       },
       {
@@ -1159,7 +1160,7 @@ export const LOCAL_POSTS: BlogPost[] = [
         "answer": "Sim, fazemos ensaios personalizados no Parque da Juventude e em outras locações externas próximas a Santana, conforme a preferência da turma. Basta indicar o local na conversa de orçamento."
       }
     ],
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-tucuruvi",
@@ -1174,7 +1175,7 @@ export const LOCAL_POSTS: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Quem procura fotógrafo de formatura em Tucuruvi, na zona norte de São Paulo, encontra na Pixi Formaturas uma equipe que atua na cidade desde 2015, com experiência em escolas próximas ao metrô Tucuruvi e em colégios que costumam organizar bailes em salões de bairro e clubes da região."
+        "text": "Quem procura fotógrafo de formatura em Tucuruvi, na zona norte de São Paulo, encontra na Pixi Formaturas uma equipe que atua na cidade desde 2015, com atuação em escolas próximas ao metrô Tucuruvi e em colégios que costumam organizar bailes em salões de bairro e clubes da região."
       },
       {
         "type": "p",
@@ -1242,7 +1243,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Conversa inicial com a comissão para entender datas, número de formandos e pacote desejado, com proposta sob medida",
           "Alinhamento do roteiro de cobertura com a escola e o local da festa",
           "No dia do evento, a equipe se desloca até Tucuruvi com toda a estrutura de câmeras e iluminação",
-          "Entrega das fotos editadas pela galeria online dentro do prazo combinado"
+          "Entrega das fotos editadas pela galeria online em até 30 dias corridos"
         ]
       },
       {
@@ -1288,7 +1289,7 @@ export const LOCAL_POSTS: BlogPost[] = [
         "answer": "Sim, realizamos ensaios personalizados em parques e espaços externos próximos a Tucuruvi, conforme a preferência da turma. Basta indicar o local de interesse durante a conversa de orçamento."
       }
     ],
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-casa-verde",
@@ -1302,7 +1303,7 @@ export const LOCAL_POSTS: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Se você está organizando a formatura de uma turma em Casa Verde e está pesquisando por um fotógrafo de confiança, a Pixi Formaturas atua na região desde 2015, cobrindo eventos de escolas particulares e públicas do bairro e arredores. Já fotografamos colações de grau, bailes e sessões de fotos de turma em diversos colégios próximos à Avenida Casa Verde e ao Parque da Juventude, sempre levando nossa própria estrutura de iluminação e equipamentos até o local."
+        "text": "Se você está organizando a formatura de uma turma em Casa Verde e está pesquisando por um fotógrafo de confiança, a Pixi Formaturas atua na região desde 2015, cobrindo eventos de escolas particulares e públicas do bairro e arredores. Fotografamos colações de grau, bailes e sessões de fotos de turma em colégios próximos à Avenida Casa Verde e ao Parque da Juventude, sempre levando nossa própria estrutura de iluminação e equipamentos até o local."
       },
       {
         "type": "p",
@@ -1370,7 +1371,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Você entra em contato e recebe um orçamento personalizado de acordo com o tipo de formatura, número de alunos e serviços desejados",
           "Alinhamos com a comissão de formatura ou coordenação da escola os horários, o roteiro do evento e as expectativas de fotos",
           "No dia do evento, nossa equipe se desloca até Casa Verde com toda a estrutura de câmeras, lentes e iluminação necessária",
-          "Após o evento, fazemos o tratamento das imagens e entregamos o material dentro do prazo combinado"
+          "Após o evento, fazemos o tratamento das imagens e entregamos o material em até 30 dias corridos"
         ]
       },
       {
@@ -1417,7 +1418,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       }
     ],
     "relatedService": "fotos-de-turma",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-pirituba",
@@ -1628,7 +1629,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Você solicita um orçamento personalizado, informando o tipo de formatura e os serviços de interesse",
           "Fazemos o alinhamento com a comissão ou escola sobre roteiro, horários e expectativas de imagem",
           "No dia do evento, a equipe se desloca até Mandaqui com toda a estrutura de câmeras e iluminação",
-          "Depois do evento, tratamos as imagens e entregamos o material no prazo combinado"
+          "Depois do evento, tratamos as imagens e entregamos o material em até 30 dias corridos"
         ]
       },
       {
@@ -1693,7 +1694,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Nosso diferencial em Penha é a estrutura própria: levamos câmeras, lentes e iluminação até a escola ou o salão, sem depender de terceirizados. Também atendemos turmas de Mooca, Tatuapé, Vila Prudente, Itaquera e Sapopemba, e planejamos a cobertura com antecedência, junto à comissão."
+        "text": "Nosso diferencial em Penha é a estrutura própria: levamos câmeras, lentes e iluminação até a escola ou o salão. Também atendemos turmas de Mooca, Tatuapé, Vila Prudente, Itaquera e Sapopemba, e planejamos a cobertura com antecedência, junto à comissão."
       },
       {
         "type": "h2",
@@ -1757,7 +1758,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Solicitação de orçamento personalizado, com base no tipo de formatura e nos serviços escolhidos",
           "Alinhamento com a comissão de formatura sobre roteiro, horários e expectativas",
           "Deslocamento da equipe até Penha no dia do evento, com toda a estrutura de equipamentos",
-          "Tratamento das imagens e entrega do material dentro do prazo combinado"
+          "Tratamento das imagens e entrega do material em até 30 dias corridos"
         ]
       },
       {
@@ -1804,7 +1805,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       }
     ],
     "relatedService": "fotos-de-turma",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-mooca",
@@ -1818,11 +1819,11 @@ export const LOCAL_POSTS: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Para quem busca um fotógrafo de formatura em Mooca, a primeira pergunta costuma ser: a equipe conhece a região e tem experiência com cerimônias de colação de grau? A resposta da Pixi Formaturas é sim — atuamos desde 2015 e atendemos formaturas de escolas e faculdades em Mooca, do tradicional bairro italiano da Zona Leste, com fotos de turma, colação de grau e festas de formatura."
+        "text": "Para quem busca um fotógrafo de formatura em Mooca, a primeira pergunta costuma ser: a equipe conhece a região e atua com cerimônias de colação de grau? A resposta da Pixi Formaturas é sim — atuamos desde 2015 e atendemos formaturas de escolas e faculdades em Mooca, do tradicional bairro italiano da Zona Leste, com fotos de turma, colação de grau e festas de formatura."
       },
       {
         "type": "p",
-        "text": "Trabalhamos com equipe própria e equipamento completo, o que garante autonomia total no dia do evento, sem depender de fornecedores externos. Em Mooca, também atendemos turmas de Penha, Tatuapé, Vila Prudente, Itaquera e Sapopemba, conhecendo bem os salões de festa, igrejas e espaços de eventos do entorno."
+        "text": "Trabalhamos com equipe própria e equipamento completo, o que garante autonomia no dia do evento. Em Mooca, também atendemos turmas de Penha, Tatuapé, Vila Prudente, Itaquera e Sapopemba, conhecendo bem os salões de festa, igrejas e espaços de eventos do entorno."
       },
       {
         "type": "h2",
@@ -1886,7 +1887,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Você solicita um orçamento personalizado de acordo com o tipo de formatura e os serviços de interesse",
           "Alinhamos com a comissão de formatura ou escola o roteiro, os horários e as expectativas de fotos",
           "No dia do evento, a equipe se desloca até Mooca com toda a estrutura de câmeras e iluminação",
-          "Depois do evento, fazemos o tratamento das imagens e entregamos o material no prazo combinado"
+          "Depois do evento, fazemos o tratamento das imagens e entregamos o material em até 30 dias corridos"
         ]
       },
       {
@@ -1933,7 +1934,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       }
     ],
     "relatedService": "fotos-de-turma",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-tatuape",
@@ -2015,7 +2016,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Você solicita um orçamento personalizado conforme o tipo de formatura e os serviços de interesse",
           "Alinhamos com a comissão de formatura ou escola o roteiro completo do evento",
           "No dia da formatura, a equipe se desloca até Tatuapé com toda a estrutura de câmeras e iluminação",
-          "Após o evento, tratamos as imagens e entregamos o material dentro do prazo combinado"
+          "Após o evento, tratamos as imagens e entregamos o material em até 30 dias corridos"
         ]
       },
       {
@@ -2076,7 +2077,7 @@ export const LOCAL_POSTS: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Comissões de formatura em Vila Prudente costumam procurar um fotógrafo que consiga cobrir desde a sessão de fotos na escola até o baile de gala no mesmo padrão de qualidade. A Pixi Formaturas atua desde 2015 e já fotografou formaturas de escolas de Vila Prudente, incluindo fotos de turma, colação de grau e festas realizadas em salões da região."
+        "text": "Comissões de formatura em Vila Prudente costumam procurar um fotógrafo que consiga cobrir desde a sessão de fotos na escola até o baile de gala no mesmo padrão de qualidade. A Pixi Formaturas atua desde 2015 e fotografa formaturas de escolas de Vila Prudente, incluindo fotos de turma, colação de grau e festas realizadas em salões da região."
       },
       {
         "type": "p",
@@ -2144,7 +2145,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Você solicita um orçamento personalizado de acordo com o tipo de formatura e os serviços escolhidos",
           "Alinhamos com a comissão ou escola o roteiro, os horários e as expectativas de imagem",
           "No dia do evento, a equipe se desloca até Vila Prudente com toda a estrutura de equipamentos",
-          "Após o evento, fazemos o tratamento das imagens e a entrega dentro do prazo combinado"
+          "Após o evento, fazemos o tratamento das imagens e a entrega em até 30 dias corridos"
         ]
       },
       {
@@ -2173,7 +2174,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas está pronta para atender sua turma em Vila Prudente com a mesma estrutura usada em Penha, Mooca e Itaquera. [Solicite seu orçamento](/contato/) e tenha resposta rápida pelo WhatsApp. Veja também o artigo [checklist da comissão de formatura para fotografia](/blog/checklist-da-comissao-de-formatura-para-fotografia/) para se organizar com antecedência."
+        "text": "A Pixi Formaturas está pronta para atender sua turma em Vila Prudente com a mesma estrutura usada em Penha, Mooca e Itaquera. [Solicite seu orçamento](/contato/) e tenha resposta rápida pelo WhatsApp. Conheça também os [serviços de fotografia de formatura para a comissão](/blog/checklist-da-comissao-de-formatura-para-fotografia/)."
       }
     ],
     "faq": [
@@ -2191,7 +2192,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       }
     ],
     "relatedService": "fotos-de-turma",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-itaquera",
@@ -2273,7 +2274,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Você solicita um orçamento personalizado de acordo com o tamanho da turma e os serviços escolhidos",
           "Alinhamos com a escola ou comissão o roteiro completo, considerando o número de alunos",
           "No dia do evento, a equipe se desloca até Itaquera com toda a estrutura de câmeras e iluminação",
-          "Após o evento, tratamos as imagens e entregamos o material dentro do prazo combinado"
+          "Após o evento, tratamos as imagens e entregamos o material em até 30 dias corridos"
         ]
       },
       {
@@ -2302,7 +2303,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas está pronta para atender sua turma em Itaquera com a mesma qualidade levada para Penha, Tatuapé e Vila Prudente. [Solicite seu orçamento](/contato/) e receba resposta rápida pelo WhatsApp. Veja também o artigo [erros comuns ao contratar fotógrafo de formatura](/blog/erros-comuns-ao-contratar-fotografo-de-formatura/) antes de fechar a contratação."
+        "text": "A Pixi Formaturas está pronta para atender sua turma em Itaquera com a mesma qualidade levada para Penha, Tatuapé e Vila Prudente. [Solicite seu orçamento](/contato/) e receba resposta rápida pelo WhatsApp."
       }
     ],
     "faq": [
@@ -2320,7 +2321,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       }
     ],
     "relatedService": "fotos-de-turma",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-sapopemba",
@@ -2338,7 +2339,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Trabalhamos com equipe própria e equipamento completo, levando tudo o que é necessário até a escola ou o salão de festas, sem custos extras de deslocamento surpresa. Em Sapopemba, também atendemos turmas de Penha, Mooca, Tatuapé, Vila Prudente e Itaquera, o que facilita quando a cerimônia e a festa acontecem em locais diferentes."
+        "text": "Trabalhamos com equipe própria e equipamento completo, levando tudo o que é necessário até a escola ou o salão de festas; o deslocamento depende da localidade da turma e é definido no orçamento. Em Sapopemba, também atendemos turmas de Penha, Mooca, Tatuapé, Vila Prudente e Itaquera, o que facilita quando a cerimônia e a festa acontecem em locais diferentes."
       },
       {
         "type": "h2",
@@ -2402,7 +2403,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Você solicita um orçamento personalizado de acordo com o tipo de formatura e os serviços de interesse",
           "Alinhamos com a comissão ou escola o roteiro, os horários e as expectativas de imagem",
           "No dia do evento, a equipe se desloca até Sapopemba com toda a estrutura de câmeras e iluminação",
-          "Após o evento, tratamos as imagens e entregamos o material dentro do prazo combinado"
+          "Após o evento, tratamos as imagens e entregamos o material em até 30 dias corridos"
         ]
       },
       {
@@ -2449,7 +2450,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       }
     ],
     "relatedService": "fotos-de-turma",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-lapa",
@@ -2463,7 +2464,7 @@ export const LOCAL_POSTS: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Na Lapa, bairro tradicional da Zona Oeste com muitas escolas e faculdades, é comum que a comissão de formatura comece a pesquisar fotógrafo com bastante antecedência, já que a agenda de eventos costuma ser concorrida. A Pixi Formaturas atua desde 2015 e atende formaturas de escolas e faculdades da Lapa, com fotos de turma, colação de grau e bailes de gala."
+        "text": "Na Lapa, bairro tradicional da Zona Oeste com muitas escolas e faculdades, é comum reservar o fotógrafo com bastante antecedência, já que a agenda de eventos costuma ser concorrida. A Pixi Formaturas atua desde 2015 e atende formaturas de escolas e faculdades da Lapa, com fotos de turma, colação de grau e bailes de gala."
       },
       {
         "type": "p",
@@ -2519,7 +2520,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Lapa concentra diversas faculdades, e nossa equipe tem experiência em colações universitárias, registrando a outorga de grau e o juramento de forma discreta, sem interferir no protocolo da instituição."
+        "text": "A Lapa concentra diversas faculdades, e nossa equipe atua com colações universitárias, registrando a outorga de grau e o juramento de forma discreta, sem interferir no protocolo da instituição."
       },
       {
         "type": "h2",
@@ -2531,7 +2532,7 @@ export const LOCAL_POSTS: BlogPost[] = [
           "Você solicita um orçamento personalizado de acordo com o tipo de formatura e os serviços de interesse",
           "Alinhamos com a comissão ou instituição o roteiro, os horários e as expectativas de imagem",
           "No dia do evento, a equipe se desloca até a Lapa com toda a estrutura de câmeras e iluminação",
-          "Após o evento, tratamos as imagens e entregamos o material dentro do prazo combinado"
+          "Após o evento, tratamos as imagens e entregamos o material em até 30 dias corridos"
         ]
       },
       {
@@ -2570,7 +2571,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       },
       {
         "question": "Com quanto tempo de antecedência devo contratar para formatura na Lapa?",
-        "answer": "Como a Lapa tem muitas escolas e faculdades com agenda concorrida, recomendamos contratar com alguns meses de antecedência, assim que as datas dos eventos forem definidas."
+        "answer": "Como a Lapa tem muitas escolas e faculdades com agenda concorrida, a reserva com alguns meses de antecedência, assim que as datas dos eventos forem definidas, garante a agenda."
       },
       {
         "question": "Vocês fazem ensaio externo em locações da Lapa?",
@@ -2578,7 +2579,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       }
     ],
     "relatedService": "fotos-de-turma",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-pinheiros",
@@ -2733,7 +2734,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A vantagem de contratar a Pixi para uma formatura no Butantã é a familiaridade com o ritmo da região: sabemos lidar com o trânsito da Avenida Vital Brasil e do entorno da USP, conhecemos os horários de pico e organizamos a chegada da equipe com folga para montar a estrutura antes do início da cerimônia, sem atrasos que prejudiquem o cronograma da turma."
+        "text": "A vantagem de contratar a Pixi para uma formatura no Butantã é a familiaridade com o ritmo da região: planejamos o trânsito da Avenida Vital Brasil e arredores e organizamos a chegada da equipe com folga para montar a estrutura antes do início da cerimônia."
       },
       {
         "type": "h2",
@@ -2822,7 +2823,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi atende tanto escolas públicas quanto particulares no Butantã, incluindo escolas próximas à USP e instituições de ensino superior da região, além de turmas de Lapa, Pinheiros, Perdizes, Itaim Bibi e Vila Leopoldina. O orçamento é sempre personalizado conforme o número de alunos, o pacote escolhido e o formato da cerimônia. [Entre em contato](/contato/) e conte para a gente os detalhes da formatura da sua turma."
+        "text": "A Pixi atende tanto escolas públicas quanto particulares no Butantã, incluindo escolas e instituições de ensino superior da região, além de turmas de Lapa, Pinheiros, Perdizes, Itaim Bibi e Vila Leopoldina. O orçamento é sempre personalizado conforme o número de alunos, o pacote escolhido e o formato da cerimônia. [Entre em contato](/contato/) e conte para a gente os detalhes da formatura da sua turma."
       },
       {
         "type": "h2",
@@ -2840,11 +2841,11 @@ export const LOCAL_POSTS: BlogPost[] = [
     "faq": [
       {
         "question": "Vocês atendem escolas e faculdades no Butantã?",
-        "answer": "Sim. A Pixi cobre tanto formaturas escolares quanto colações de grau universitárias no Butantã, incluindo instituições próximas à região da USP. Também atendemos turmas de bairros vizinhos, como Pinheiros, Lapa, Perdizes, Itaim Bibi e Vila Leopoldina."
+        "answer": "Sim. A Pixi cobre tanto formaturas escolares quanto colações de grau universitárias no Butantã, incluindo instituições da região. Também atendemos turmas de bairros vizinhos, como Pinheiros, Lapa, Perdizes, Itaim Bibi e Vila Leopoldina."
       },
       {
         "question": "Com quanto tempo de antecedência devo contratar para formatura no Butantã?",
-        "answer": "Recomendamos contato assim que a data da cerimônia for definida pela comissão ou pela coordenação acadêmica, idealmente com alguns meses de antecedência. Isso evita conflitos de agenda, especialmente em períodos de alta demanda, como novembro e dezembro."
+        "answer": "Recomendamos contato assim que a data da cerimônia for definida pela comissão ou pela coordenação acadêmica, idealmente com alguns meses de antecedência. Isso garante a agenda, especialmente em períodos de alta demanda, como novembro e dezembro."
       },
       {
         "question": "Vocês fazem ensaio externo em locações do Butantã?",
@@ -2852,7 +2853,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       }
     ],
     "relatedService": "fotos-de-turma",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-perdizes",
@@ -2906,7 +2907,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Na formatura do 9º ano em Perdizes, costumamos atender cerimônias que reúnem toda a turma, professores e famílias em auditórios escolares ou salões próximos. O registro foca na emoção das crianças e no carinho das famílias presentes nesse marco do Ensino Fundamental, sem deixar de lado os bastidores antes da entrada no palco."
+        "text": "Na formatura do 9º ano em Perdizes, atendemos cerimônias que reúnem toda a turma, professores e famílias em auditórios escolares ou salões próximos. O registro foca na emoção das crianças e no carinho das famílias presentes nesse marco do Ensino Fundamental, sem deixar de lado os bastidores antes da entrada no palco."
       },
       {
         "type": "h3",
@@ -2989,7 +2990,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       }
     ],
     "relatedService": "fotos-de-turma",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-itaim-bibi",
@@ -3144,7 +3145,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Trabalhar no Centro exige uma equipe acostumada com a logística própria da região: acesso a prédios antigos, restrições de estacionamento e horários de cerimônia que muitas vezes coincidem com a movimentação intensa da Sé. A Pixi já realizou diversas coberturas na região e sabe se planejar para chegar com antecedência e montar a estrutura sem atrasos."
+        "text": "Trabalhar no Centro exige uma equipe acostumada com a logística própria da região: acesso a prédios antigos, restrições de estacionamento e horários de cerimônia que muitas vezes coincidem com a movimentação intensa da Sé. A Pixi atende a região e planeja a chegada com antecedência para montar a estrutura com folga."
       },
       {
         "type": "h2",
@@ -3263,7 +3264,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       }
     ],
     "relatedService": "fotos-de-turma",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-liberdade",
@@ -3277,7 +3278,7 @@ export const LOCAL_POSTS: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Quem busca um fotógrafo de formatura na Liberdade geralmente está organizando o evento de uma escola tradicional do bairro ou de uma instituição próxima à Avenida da Liberdade, conhecida por sua identidade cultural marcante. A Pixi Formaturas atua na Liberdade desde 2015, com experiência em cerimônias escolares e universitárias na região central de São Paulo."
+        "text": "Quem busca um fotógrafo de formatura na Liberdade geralmente está organizando o evento de uma escola tradicional do bairro ou de uma instituição próxima à Avenida da Liberdade, conhecida por sua identidade cultural marcante. A Pixi Formaturas atua na Liberdade desde 2015, com atuação em cerimônias escolares e universitárias na região central de São Paulo."
       },
       {
         "type": "p",
@@ -3400,7 +3401,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       }
     ],
     "relatedService": "fotos-de-turma",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-guarulhos",
@@ -3414,11 +3415,11 @@ export const LOCAL_POSTS: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Guarulhos é uma das maiores cidades da região metropolitana de São Paulo, com centenas de escolas públicas e particulares que organizam formaturas todos os anos. Quem procura um fotógrafo de formatura em Guarulhos quer uma equipe que se desloque até a cidade sem cobrar valores abusivos por deslocamento e que entenda a rotina de colégios espalhados por bairros como Macedo, Vila Galvão, Cumbica e Centro. A Pixi Formaturas atende Guarulhos desde 2015."
+        "text": "Guarulhos é uma das maiores cidades da região metropolitana de São Paulo, com centenas de escolas públicas e particulares que organizam formaturas todos os anos. Quem procura um fotógrafo de formatura em Guarulhos quer uma equipe que informe o custo de deslocamento até a cidade já no orçamento e que entenda a rotina de colégios espalhados por bairros como Macedo, Vila Galvão, Cumbica e Centro. A Pixi Formaturas atende Guarulhos desde 2015."
       },
       {
         "type": "p",
-        "text": "Diferente de fotógrafos que só atendem dentro da capital, a Pixi tem experiência consolidada em deslocamentos para a Grande SP, incluindo Guarulhos e cidades vizinhas como Osasco, Santo André, São Bernardo do Campo, São Caetano do Sul e Diadema. Isso significa que a equipe já conhece os principais espaços de eventos e escolas da região e consegue planejar a logística do dia com tranquilidade."
+        "text": "A Pixi atende a Grande SP, incluindo Guarulhos e cidades vizinhas como Osasco, Santo André, São Bernardo do Campo, São Caetano do Sul e Diadema. Isso significa que a equipe já conhece os principais espaços de eventos e escolas da região e consegue planejar a logística do dia com tranquilidade."
       },
       {
         "type": "h2",
@@ -3525,7 +3526,7 @@ export const LOCAL_POSTS: BlogPost[] = [
     "faq": [
       {
         "question": "Vocês atendem escolas em Guarulhos?",
-        "answer": "Sim. A Pixi Formaturas atende escolas públicas e particulares em Guarulhos e em toda a região metropolitana, incluindo cidades vizinhas como Osasco, Santo André, São Bernardo do Campo, São Caetano do Sul e Diadema. O deslocamento da equipe está incluído no planejamento da cobertura."
+        "answer": "Sim. A Pixi Formaturas atende escolas públicas e particulares em Guarulhos e em toda a região metropolitana, incluindo cidades vizinhas como Osasco, Santo André, São Bernardo do Campo, São Caetano do Sul e Diadema. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento."
       },
       {
         "question": "Com quanto tempo de antecedência devo contratar para formatura em Guarulhos?",
@@ -3537,7 +3538,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       }
     ],
     "relatedService": "fotos-de-turma",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-osasco",
@@ -3551,7 +3552,7 @@ export const LOCAL_POSTS: BlogPost[] = [
     "content": [
       {
         "type": "p",
-        "text": "Osasco concentra um grande número de escolas e faculdades que realizam formaturas ao longo do ano, e quem procura um fotógrafo de formatura na cidade quer uma equipe confiável, que conheça a rotina local e não cobre valores extras abusivos por deslocamento. A Pixi Formaturas atende Osasco desde 2015, com cobertura de formaturas escolares e universitárias em diferentes regiões da cidade."
+        "text": "Osasco concentra um grande número de escolas e faculdades que realizam formaturas ao longo do ano, e quem procura um fotógrafo de formatura na cidade quer uma equipe confiável, que conheça a rotina local. A Pixi Formaturas atende Osasco desde 2015, com cobertura de formaturas escolares e universitárias em diferentes regiões da cidade."
       },
       {
         "type": "p",
@@ -3674,7 +3675,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       }
     ],
     "relatedService": "fotos-de-turma",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   },
   {
     "slug": "fotografo-de-formatura-sao-bernardo-do-campo",
@@ -3692,7 +3693,7 @@ export const LOCAL_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A experiência da Pixi no ABC Paulista inclui São Bernardo do Campo e cidades vizinhas como Santo André, São Caetano do Sul, Diadema, além de Guarulhos e Osasco. Essa vivência regional ajuda a equipe a planejar o melhor trajeto entre a escola, o local da colação e o salão de festas escolhido para o baile, evitando atrasos no cronograma do dia."
+        "text": "A experiência da Pixi no ABC Paulista inclui São Bernardo do Campo e cidades vizinhas como Santo André, São Caetano do Sul, Diadema, além de Guarulhos e Osasco. Essa vivência regional ajuda a equipe a planejar o melhor trajeto entre a escola, o local da colação e o salão de festas escolhido para o baile, mantendo o cronograma do dia."
       },
       {
         "type": "h2",
@@ -3811,6 +3812,6 @@ export const LOCAL_POSTS: BlogPost[] = [
       }
     ],
     "relatedService": "fotos-de-turma",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-04"
   }
 ]

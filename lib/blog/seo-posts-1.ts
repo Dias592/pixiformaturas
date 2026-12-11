@@ -8,6 +8,7 @@ export const SEO_POSTS_1: BlogPost[] = [
     "metaDescription": "Fotógrafo formatura São Paulo para 9º ano, Ensino Médio e colação de grau universitária. Cobertura completa do ensaio à festa. Solicite orçamento online.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-11-09",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo formatura São Paulo especializado em 9º ano, Ensino Médio e faculdade, com cobertura completa do ensaio à colação de grau e entrega digital.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - cobertura de colação de grau em São Paulo",
     "relatedService": "colacao-de-grau",
@@ -26,11 +27,11 @@ export const SEO_POSTS_1: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Um fotógrafo generalista, que atende casamentos, aniversários e formaturas ao mesmo tempo, nem sempre conhece os detalhes específicos de uma cerimônia de colação de grau ou de uma festa de formatura escolar. Já um fotografo formatura sp dedicado sabe, por exemplo, em que momento acontece a entrega do diploma, como se posicionar durante o juramento da turma e qual o melhor ângulo para capturar o lançamento de capelos sem perder o foco dos formandos."
+        "text": "Atuar só com formaturas dá à equipe da Pixi o conhecimento dos detalhes específicos de uma cerimônia de colação de grau ou de uma festa de formatura escolar. Um fotografo formatura sp dedicado sabe, por exemplo, em que momento acontece a entrega do diploma, como se posicionar durante o juramento da turma e qual o melhor ângulo para capturar o lançamento de capelos sem perder o foco dos formandos."
       },
       {
         "type": "p",
-        "text": "Essa especialização também aparece na agenda: como atua só com formaturas, a equipe consegue se planejar para os períodos de maior demanda do calendário escolar e universitário, como novembro e dezembro, evitando conflitos de datas que poderiam comprometer a cobertura da sua turma."
+        "text": "Essa especialização também aparece na agenda: como atua só com formaturas, a equipe se planeja para os períodos de maior demanda do calendário escolar e universitário, como novembro e dezembro."
       },
       {
         "type": "h2",
@@ -67,7 +68,7 @@ export const SEO_POSTS_1: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "**[Fale conosco no WhatsApp e garanta sua data](/contato/)** — atendemos formaturas em toda São Paulo e organizamos a agenda com antecedência para não haver conflito com o calendário da sua turma."
+        "text": "**[Fale conosco no WhatsApp e garanta sua data](/contato/)** — atendemos formaturas em toda São Paulo e organizamos a agenda com antecedência de acordo com o calendário da sua turma."
       },
       {
         "type": "h2",
@@ -75,7 +76,7 @@ export const SEO_POSTS_1: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas atende escolas particulares, públicas, universidades e espaços de eventos em toda a cidade de São Paulo e região metropolitana. Isso inclui desde bairros centrais até regiões mais afastadas, sempre com deslocamento da equipe completa de fotógrafos e equipamentos até o local do evento, sem custo adicional de logística dentro da Grande SP."
+        "text": "A Pixi Formaturas atende escolas particulares, públicas, universidades e espaços de eventos em toda a cidade de São Paulo e região metropolitana. Isso inclui desde bairros centrais até regiões mais afastadas, com a equipe completa de fotógrafos e equipamentos no local do evento; o deslocamento depende da localidade da turma e é definido no orçamento."
       },
       {
         "type": "h2",
@@ -101,7 +102,7 @@ export const SEO_POSTS_1: BlogPost[] = [
       },
       {
         "question": "A empresa atende faculdades públicas e particulares?",
-        "answer": "Sim, a Pixi Formaturas tem experiência em colações de grau de universidades públicas e particulares de São Paulo, adaptando a cobertura ao protocolo específico de cada instituição."
+        "answer": "Sim, a Pixi Formaturas atua com colações de grau de universidades públicas e particulares de São Paulo, adaptando a cobertura ao protocolo específico de cada instituição."
       },
       {
         "question": "Quantos fotógrafos vão ao evento?",
@@ -213,8 +214,8 @@ export const SEO_POSTS_1: BlogPost[] = [
         "answer": "Sim, a cobertura do [jantar e baile de gala](/servicos/jantar-baile-de-gala/) está entre os serviços oferecidos, com registro espontâneo da festa, das homenagens e dos momentos de celebração da turma."
       },
       {
-        "question": "Tem experiência com turmas grandes?",
-        "answer": "Sim, a equipe já atendeu turmas de diferentes tamanhos, desde grupos pequenos até turmas com várias dezenas de formandos, ajustando o número de fotógrafos presentes conforme a necessidade do evento."
+        "question": "Atende turmas grandes?",
+        "answer": "Sim, a equipe atende turmas de diferentes tamanhos, desde grupos pequenos até turmas com várias dezenas de formandos, ajustando o número de fotógrafos presentes conforme a necessidade do evento."
       },
       {
         "question": "As fotos ficam prontas em quanto tempo?",
@@ -228,34 +229,23 @@ export const SEO_POSTS_1: BlogPost[] = [
   },
   {
     "slug": "fotos-de-formatura-sp",
-    "title": "Fotos de Formatura em SP: Tudo que Você Precisa Saber Antes de Contratar",
+    "title": "Fotos de Formatura em SP: Coberturas, Equipamentos e Entrega",
     "metaTitle": "Fotos de Formatura SP",
-    "metaDescription": "Fotos de formatura SP com cobertura de ensaio, cerimônia e festa, edição profissional e entrega em álbum digital com reconhecimento facial em 30 dias.",
+    "metaDescription": "Fotos de formatura em SP: tipos de cobertura, equipamentos, entrega em álbum digital com reconhecimento facial e como solicitar orçamento com a Pixi.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-11-11",
-    "excerpt": "Fotos de formatura SP: entenda o que avaliar antes de contratar, da diferença entre ensaio e cerimônia até a entrega do álbum digital com reconhecimento facial.",
+    "dateModified": "2026-12-04",
+    "excerpt": "Fotos de formatura SP: conheça a diferença entre ensaio e cerimônia, os equipamentos e a entrega do álbum digital com reconhecimento facial.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - álbum digital de fotos de formatura",
     "relatedService": "album-digital",
     "content": [
       {
         "type": "p",
-        "text": "Fotos de formatura SP é o que toda comissão de formandos busca para registrar um dos momentos mais marcantes da vida escolar ou acadêmica. Mas antes de contratar qualquer fornecedor, é importante entender o que está incluso em um pacote completo, qual a diferença entre os tipos de cobertura disponíveis e como funciona a entrega final do material."
+        "text": "Fotos de formatura SP é o que toda comissão de formandos busca para registrar um dos momentos mais marcantes da vida escolar ou acadêmica. É importante conhecer o que está incluso em um pacote completo, qual a diferença entre os tipos de cobertura disponíveis e como funciona a entrega final do material."
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas reúne, desde 2015, experiência em fotos formatura são paulo para escolas e universidades, com um processo estruturado que vai do primeiro contato até a entrega do álbum digital, sempre com foco em qualidade de imagem e organização do material entregue à turma."
-      },
-      {
-        "type": "h2",
-        "text": "O que avaliar nas fotos de formatura"
-      },
-      {
-        "type": "p",
-        "text": "Ao comparar propostas de fotografia de formatura sp, vale prestar atenção em alguns pontos: quantidade de fotógrafos presentes no evento, equipamentos utilizados (câmeras, lentes, iluminação), tempo de cobertura contratado e, principalmente, como será feita a entrega final — se em álbum digital, impresso ou ambos."
-      },
-      {
-        "type": "p",
-        "text": "Outro ponto importante é entender se a edição está incluída no valor. Fotos brutas, sem tratamento de cor e seleção, raramente representam a qualidade real do trabalho. Por isso, vale perguntar quantas fotos editadas estarão disponíveis na entrega final e qual o padrão de edição aplicado."
+        "text": "A Pixi Formaturas atua desde 2015 com fotos formatura são paulo para escolas e universidades, com um processo estruturado que vai do primeiro contato até a entrega do álbum digital, sempre com foco em qualidade de imagem e organização do material entregue à turma."
       },
       {
         "type": "h2",
@@ -291,7 +281,7 @@ export const SEO_POSTS_1: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "**[Peça seu orçamento pelo WhatsApp](/contato/)** e veja exemplos reais de álbuns de formaturas já realizadas pela Pixi em São Paulo."
+        "text": "**[Peça seu orçamento pelo WhatsApp](/contato/)** e conheça o trabalho da Pixi em São Paulo."
       },
       {
         "type": "h2",
@@ -319,7 +309,7 @@ export const SEO_POSTS_1: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Contratar fotos de formatura SP exige atenção a detalhes como tipo de cobertura, equipamentos, edição incluída e formato de entrega. A Pixi Formaturas oferece, desde 2015, um processo completo e transparente, com álbum digital com reconhecimento facial entregue em até 30 dias e parcelamento em até 12x. [Solicite seu orçamento pelo WhatsApp](/contato/) e tire todas as suas dúvidas antes de contratar."
+        "text": "Contratar fotos de formatura SP exige atenção a detalhes como tipo de cobertura, equipamentos, edição incluída e formato de entrega. A Pixi Formaturas oferece, desde 2015, um processo completo e transparente, com álbum digital com reconhecimento facial entregue em até 30 dias e parcelamento em até 12x. [Solicite seu orçamento pelo WhatsApp](/contato/) e tire as suas dúvidas."
       }
     ],
     "faq": [
@@ -348,6 +338,7 @@ export const SEO_POSTS_1: BlogPost[] = [
     "metaDescription": "Fotos de formatura 2026 em SP: reserve seu fotógrafo com antecedência. Pacotes com ensaio, cerimônia, baile e álbum digital. Consulte disponibilidade.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-11-12",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotos de formatura 2026 em SP: veja por que reservar com antecedência, o calendário de datas de pico e como garantir o pacote completo para a sua turma.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - planejamento de formatura 2026",
     "relatedService": "fotos-de-turma",
@@ -370,7 +361,7 @@ export const SEO_POSTS_1: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Além disso, reservar com antecedência permite negociar melhores condições de pagamento, como parcelamento em até 12x, e dá tempo suficiente para planejar o ensaio externo, escolher locações e alinhar todos os detalhes da cobertura sem pressa."
+        "text": "Além disso, reservar com antecedência permite parcelar em até 12x, e dá tempo suficiente para planejar o ensaio externo, escolher locações e alinhar todos os detalhes da cobertura sem pressa."
       },
       {
         "type": "h2",
@@ -378,7 +369,7 @@ export const SEO_POSTS_1: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Em São Paulo, a maior concentração de formaturas costuma ocorrer entre outubro e dezembro, período em que escolas e universidades realizam suas colações de grau e festas de fim de ano. Esse é o período de maior procura por fotos formatura 2026 sp, e também o que apresenta maior risco de indisponibilidade de fornecedores para quem deixa a contratação para os últimos meses do ano."
+        "text": "Em São Paulo, a maior concentração de formaturas costuma ocorrer entre outubro e dezembro, período em que escolas e universidades realizam suas colações de grau e festas de fim de ano. Esse é o período de maior procura por fotos formatura 2026 sp, por isso a reserva antecipada garante a data."
       },
       {
         "type": "ul",
@@ -459,6 +450,7 @@ export const SEO_POSTS_1: BlogPost[] = [
     "metaDescription": "Ensaio de formatura SP em locações externas, com direção de cena para fotos individuais e em grupo. Saiba como se preparar e agende pelo WhatsApp.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-11-13",
+    "dateModified": "2026-12-04",
     "excerpt": "Ensaio de formatura SP: guia completo sobre quando fazer, quais locações escolher, como se preparar e o que esperar da sessão fotográfica da sua turma.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio externo de formandos em locação ao ar livre",
     "relatedService": "ensaio-personalizado",
@@ -534,7 +526,7 @@ export const SEO_POSTS_1: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas já realizou ensaios de formatura sp em diferentes locações de São Paulo, sempre adaptando o estilo da sessão ao perfil da turma — desde ensaios mais descontraídos, com foco em momentos espontâneos, até produções mais elaboradas, com direção de cena detalhada e composição cuidadosa de cada cena."
+        "text": "A Pixi Formaturas realiza ensaios de formatura sp em diferentes locações de São Paulo, sempre adaptando o estilo da sessão ao perfil da turma — desde ensaios mais descontraídos, com foco em momentos espontâneos, até produções mais elaboradas, com direção de cena detalhada e composição cuidadosa de cada cena."
       },
       {
         "type": "h2",
@@ -795,6 +787,7 @@ export const SEO_POSTS_1: BlogPost[] = [
     "metaDescription": "Book de formatura SP com produção fotográfica completa e álbum impresso ou digital. Saiba como funciona e solicite orçamento pelo WhatsApp.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-11-16",
+    "dateModified": "2026-12-04",
     "excerpt": "Book de formatura SP: entenda a diferença entre book físico e álbum digital, como funciona a produção e como solicitar o seu pela Pixi Formaturas.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - book de formatura impresso e digital",
     "relatedService": "album-impresso",
@@ -849,7 +842,7 @@ export const SEO_POSTS_1: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "**[Peça seu book de formatura pelo WhatsApp](/contato/)** e veja exemplos de produções já realizadas pela Pixi Formaturas em São Paulo."
+        "text": "**[Peça seu book de formatura pelo WhatsApp](/contato/)** e conheça as produções da Pixi Formaturas em São Paulo."
       },
       {
         "type": "h2",
@@ -906,6 +899,7 @@ export const SEO_POSTS_1: BlogPost[] = [
     "metaDescription": "Book de formatura em estúdio em SP, com iluminação profissional e fundos personalizados. Combine com ensaio externo. Solicite orçamento pelo WhatsApp.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-11-17",
+    "dateModified": "2026-12-04",
     "excerpt": "Book de formatura em estúdio em SP: vantagens da iluminação controlada, comparativo com ensaio externo e como combinar os dois formatos.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio de formatura em estúdio fotográfico",
     "relatedService": "ensaio-personalizado",
@@ -924,7 +918,7 @@ export const SEO_POSTS_1: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A principal vantagem do book formatura estúdio é o controle total sobre a iluminação e o fundo da cena. Isso significa que não há risco de chuva cancelar a sessão, nem variação de luz natural ao longo do dia interferindo no resultado das fotos — tudo é ajustado previamente para garantir consistência visual em todas as imagens."
+        "text": "A principal vantagem do book formatura estúdio é o controle total sobre a iluminação e o fundo da cena. Isso significa que a sessão não depende da chuva nem da variação de luz natural ao longo do dia — tudo é ajustado previamente para garantir consistência visual em todas as imagens."
       },
       {
         "type": "p",

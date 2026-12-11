@@ -6,7 +6,6 @@ export default function PortfolioGallery() {
     <section className="bg-bgCard py-20">
       <div className="mx-auto max-w-7xl px-6">
         <div className="mb-12 max-w-2xl">
-          <p className="eyebrow mb-2">Portfólio</p>
           <h2 className="font-sans text-3xl font-bold md:text-4xl">
             Como é o portfólio de <span className="gold-italic">formaturas da Pixi?</span>
           </h2>

@@ -634,6 +634,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     intro: [
       'O álbum digital de formatura é a forma mais prática e rápida de receber e compartilhar todas as fotos da turma, em alta resolução e organizadas por evento.',
       'A Pixi Formaturas entrega álbuns digitais de formatura com galeria online de alta resolução, link de download e reconhecimento facial para toda a turma em São Paulo.',
+      'O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente.',
     ],
     body: [
       'Depois de um dia inteiro de celebração, a turma quer rever as fotos com tranquilidade. A agilidade na organização e disponibilização das fotos é parte importante do serviço, e a organização da entrega é um dos pilares do trabalho da Pixi Formaturas.',
@@ -648,7 +649,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       'Fotos em alta resolução, prontas para impressão',
       'Reconhecimento facial automático por aluno',
       'Link de download individual e compartilhamento facilitado',
-      'Prazo de entrega combinado com a comissão',
+      'Entrega em até 30 dias corridos após o evento',
       'Disponibilidade prolongada da galeria online',
     ],
     steps: [
@@ -669,7 +670,13 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
         text: 'A turma recebe o link de acesso e download.',
       },
     ],
+    ctaMessage: 'Olá! Gostaria de um orçamento de cobertura de formatura para a turma.',
     faqs: [
+      {
+        question: 'Posso contratar só o álbum digital?',
+        answer:
+          'Não. O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente.',
+      },
       {
         question: 'Como funciona o álbum digital de formatura?',
         answer:
@@ -678,7 +685,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       {
         question: 'Quanto tempo leva para receber o álbum digital?',
         answer:
-          'O prazo de entrega é combinado com a comissão durante o orçamento personalizado e informado antes da contratação.',
+          'As fotos tratadas são entregues em galeria online em até 30 dias corridos após o evento.',
       },
       {
         question: 'O reconhecimento facial funciona para todos os alunos da turma?',
