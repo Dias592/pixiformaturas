@@ -7,7 +7,7 @@ import FAQSection from '@/components/FAQSection'
 import GuiasComissaoSection from '@/components/GuiasComissaoSection'
 import SchemaOrg from '@/components/SchemaOrg'
 import { whatsappLink } from '@/lib/constants'
-import { faqSchema } from '@/lib/schema'
+import { faqSchema, pageServiceSchema } from '@/lib/schema'
 import { pageMetadata } from '@/lib/metadata'
 
 export const metadata: Metadata = pageMetadata({
@@ -46,7 +46,7 @@ const FAQ_ITEMS = [
   {
     question: 'Como funciona o álbum digital para turmas grandes?',
     answer:
-      'Para turmas grandes do terceirão, utilizamos tecnologia de reconhecimento facial para organizar as fotos por aluno automaticamente. Cada estudante acessa sua galeria individual online e pode baixar suas imagens em alta resolução. O prazo de entrega é combinado com a comissão no orçamento personalizado.',
+      'Para turmas grandes do terceirão, utilizamos tecnologia de reconhecimento facial para organizar as fotos por aluno automaticamente. Cada estudante acessa sua galeria individual online e pode baixar suas imagens em alta resolução. A entrega acontece em até 30 dias corridos após o evento.',
   },
 ]
 
@@ -80,7 +80,7 @@ export default function EmpresasFormaturasEnsinoMedioPage() {
             cobertura fotográfica completa para turmas do{' '}
             <strong>3º ano</strong>, <strong>9º ano</strong> e{' '}
             <strong>terceirão</strong>. Desde <strong>2015</strong>, registramos
-            os momentos mais importantes da vida escolar de milhares de alunos
+            os momentos mais importantes da vida escolar dos alunos
             na capital paulista — da colação de grau ao baile de gala, passando
             pelo Photo Day e ensaios externos.
           </p>
@@ -423,6 +423,9 @@ export default function EmpresasFormaturasEnsinoMedioPage() {
       <CTASection />
 
       <SchemaOrg schema={faqSchema(FAQ_ITEMS)} />
+      <SchemaOrg
+        schema={pageServiceSchema('/empresas-de-formatura-ensino-medio/', 'Fotografia de Formatura do Ensino Médio', metadata.description as string, 'São Paulo')}
+      />
     </>
   )
 }

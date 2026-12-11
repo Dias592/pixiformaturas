@@ -116,6 +116,7 @@ export const SEO_POSTS_6: BlogPost[] = [
     "metaDescription": "A formatura do 3º ano do ensino médio é um divisor de águas. Veja como a Pixi Formaturas cobre esse momento com qualidade e emoção.",
     "category": "Segmentos",
     "date": "2025-12-29",
+    "dateModified": "2026-12-04",
     "excerpt": "Formatura do ensino médio em SP: etapas da cobertura fotográfica do 3º ano, do ensaio de turma ao baile, e como contratar.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - turma do 3º ano do ensino médio em ensaio de formatura",
     "relatedService": "fotos-de-turma",
@@ -195,7 +196,7 @@ export const SEO_POSTS_6: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A formatura do ensino médio é um divisor de águas que merece um registro fotográfico completo, do ensaio de turma ao baile de formatura. A Pixi Formaturas tem experiência com esse tipo de cobertura para escolas em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje a formatura da turma."
+        "text": "A formatura do ensino médio é um divisor de águas que merece um registro fotográfico completo, do ensaio de turma ao baile de formatura. A Pixi Formaturas atua com esse tipo de cobertura para escolas em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje a formatura da turma."
       }
     ],
     "faq": [
@@ -224,6 +225,7 @@ export const SEO_POSTS_6: BlogPost[] = [
     "metaDescription": "Fazer o ensaio de formatura no campus da faculdade é uma homenagem à trajetória. Veja como planejar e o que é preciso para acontecer.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-12-30",
+    "dateModified": "2026-12-04",
     "excerpt": "Ensaio de formatura no campus: por que esse cenário é tão significativo, como obter autorização e as locações mais fotogênicas.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - formandos em ensaio de formatura no campus universitário",
     "relatedService": "ensaio-personalizado",
@@ -234,7 +236,7 @@ export const SEO_POSTS_6: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas já realizou ensaio fotográfico campus universitário sp em diferentes instituições, sempre respeitando as normas de cada uma."
+        "text": "A Pixi Formaturas realiza ensaio fotográfico campus universitário sp em diferentes instituições, sempre respeitando as normas de cada uma."
       },
       {
         "type": "h2",
@@ -307,7 +309,7 @@ export const SEO_POSTS_6: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Usar o campus universitário como cenário do ensaio de formatura é uma forma de homenagear a trajetória acadêmica, com fotos que carregam significado pessoal para os formandos. A Pixi Formaturas tem experiência em planejar esse tipo de ensaio em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje o ensaio no campus da sua faculdade."
+        "text": "Usar o campus universitário como cenário do ensaio de formatura é uma forma de homenagear a trajetória acadêmica, com fotos que carregam significado pessoal para os formandos. A Pixi Formaturas planeja esse tipo de ensaio em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje o ensaio no campus da sua faculdade."
       }
     ],
     "faq": [
@@ -444,6 +446,7 @@ export const SEO_POSTS_6: BlogPost[] = [
     "metaDescription": "Quando e como você recebe o álbum digital de formatura? Veja os prazos praticados no mercado e como a Pixi entrega em até 30 dias.",
     "category": "Entrega e Tecnologia",
     "date": "2026-01-01",
+    "dateModified": "2026-12-04",
     "excerpt": "Entrega do álbum digital de formatura: prazos do mercado, formato de acesso e o que fazer caso alguma foto não esteja como esperado.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - notificação de entrega de álbum digital de formatura no celular",
     "relatedService": "album-digital",
@@ -523,13 +526,13 @@ export const SEO_POSTS_6: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A entrega do álbum digital de formatura é um processo que envolve curadoria, edição e organização por reconhecimento facial, e a Pixi Formaturas entrega esse material em até 30 dias — um prazo competitivo em relação ao mercado. [Solicite seu orçamento pelo WhatsApp](/contato/) e saiba mais sobre prazos e formato de entrega."
+        "text": "A entrega do álbum digital de formatura é um processo que envolve curadoria, edição e organização por reconhecimento facial, e a Pixi Formaturas entrega esse material em até 30 dias — um prazo competitivo em relação ao mercado. O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. [Solicite seu orçamento pelo WhatsApp](/contato/) e saiba mais sobre prazos e formato de entrega."
       }
     ],
     "faq": [
       {
         "question": "O álbum fica disponível para sempre?",
-        "answer": "O acesso à galeria fica disponível por um período definido na proposta. Recomenda-se fazer o download das fotos para guardar permanentemente."
+        "answer": "O acesso à galeria fica disponível por 90 dias. Recomenda-se fazer o download das fotos para guardar permanentemente."
       },
       {
         "question": "Posso pedir reentrega se perder o link?",
@@ -547,84 +550,40 @@ export const SEO_POSTS_6: BlogPost[] = [
   },
   {
     "slug": "como-escolher-fotografo-formatura",
-    "title": "Como Escolher o Fotógrafo de Formatura Certo: Guia Definitivo para Comissões",
+    "title": "Fotógrafo de Formatura em SP: Experiência, Portfólio e Entrega",
     "metaTitle": "Como Escolher Fotógrafo de Formatura",
-    "metaDescription": "Escolher o fotógrafo de formatura errado pode arruinar memórias que deveriam durar para sempre. Use este guia para tomar a decisão certa.",
+    "metaDescription": "Fotógrafo de formatura em São Paulo: conheça a atuação da Pixi Formaturas, o portfólio, o processo de edição e o prazo de entrega.",
     "category": "Guia da Comissão",
     "date": "2026-01-02",
-    "excerpt": "Como escolher o fotógrafo de formatura certo: 5 critérios essenciais, como analisar portfólio e sinais de alerta para ficar atento.",
+    "dateModified": "2026-12-04",
+    "excerpt": "Fotógrafo de formatura: experiência, portfólio e entrega com a Pixi Formaturas.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - comissão de formandos avaliando portfólio de fotógrafos",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Como escolher fotógrafo formatura é uma das decisões mais importantes que uma comissão de formandos vai tomar — afinal, são esses registros que vão representar para sempre um dos momentos mais marcantes da vida dos formandos. Seguir critérios objetivos ajuda a reduzir o risco de decepções."
+        "text": "Os registros da formatura representam para sempre um dos momentos mais marcantes da vida dos formandos. A Pixi Formaturas cuida de cada etapa com critérios objetivos de experiência, portfólio, edição e entrega."
       },
       {
         "type": "p",
-        "text": "Este guia reúne dicas escolher fotografo formatura baseadas na experiência da Pixi Formaturas em São Paulo desde 2015."
+        "text": "Este conteúdo apresenta como a Pixi Formaturas trabalha em São Paulo desde 2015."
       },
       {
         "type": "h2",
-        "text": "5 critérios para avaliar um fotógrafo de formatura"
+        "text": "Como a Pixi trabalha"
       },
       {
         "type": "p",
-        "text": "Os principais critérios escolher fotografo formatura incluem: tempo de experiência com eventos de formatura, qualidade e consistência do portfólio, processo de edição e entrega, clareza do contrato, e reputação verificável por meio de depoimentos de turmas anteriores."
+        "text": "A Pixi trabalha com: tempo de atuação em eventos de formatura, portfólio consistente, processo de edição e entrega definidos e atendimento próximo a cada turma."
       },
       {
         "type": "ul",
         "items": [
-          "Tempo de experiência específica com eventos de formatura",
-          "Qualidade e consistência do portfólio apresentado",
+          "Atuação em eventos de formatura desde 2015",
+          "Portfólio com galerias completas de cada evento",
           "Processo de edição e prazo de entrega definidos",
-          "Contrato claro com todas as condições especificadas",
-          "Reputação verificável por depoimentos de turmas atendidas"
+          "Atendimento próximo à comissão e às famílias"
         ]
-      },
-      {
-        "type": "h2",
-        "text": "Como analisar portfólio com olhar crítico"
-      },
-      {
-        "type": "p",
-        "text": "Ao analisar um portfólio, vá além das fotos isoladas mais bonitas — peça para ver álbuns completos de eventos anteriores. Isso mostra a consistência do trabalho ao longo de todo o evento, desde os registros mais formais até os momentos espontâneos. Avalie também se o portfólio inclui exemplos de eventos com características parecidas com o seu: tamanho de turma, tipo de cerimônia, locação."
-      },
-      {
-        "type": "p",
-        "text": "Um portfólio consistente, com qualidade uniforme do início ao fim do evento, é um bom indicador de profissionalismo."
-      },
-      {
-        "type": "h2",
-        "text": "O que o contrato deve garantir obrigatoriamente"
-      },
-      {
-        "type": "p",
-        "text": "O contrato com o fotógrafo de formatura deve garantir, no mínimo: descrição detalhada dos serviços contratados, número de profissionais envolvidos, prazo de entrega do material, o que está incluso no valor (edição, álbum digital) e condições de pagamento, parcelamento e cancelamento."
-      },
-      {
-        "type": "p",
-        "text": "**[Fale com a Pixi e tire todas as dúvidas pelo WhatsApp](/contato/)** e veja como esses pontos são apresentados de forma clara desde o primeiro contato."
-      },
-      {
-        "type": "h2",
-        "text": "Perguntas que a comissão deve fazer antes de fechar"
-      },
-      {
-        "type": "p",
-        "text": "Antes de fechar com qualquer fornecedor, a comissão deve perguntar: quantos fotógrafos estarão presentes no evento, qual o prazo de entrega, como funciona a edição, o que está incluso no álbum digital, e quais as condições de pagamento e cancelamento. Essas perguntas ajudam a identificar fornecedores com processos bem estruturados."
-      },
-      {
-        "type": "p",
-        "text": "Critérios contratar fotografo formatura também incluem verificar se a empresa tem experiência específica com o tipo de evento da sua turma — universitário, ensino médio ou outro segmento."
-      },
-      {
-        "type": "h2",
-        "text": "Sinais de alerta que indicam profissional não confiável"
-      },
-      {
-        "type": "p",
-        "text": "Alguns sinais de alerta merecem atenção: ausência de contrato formal, falta de clareza sobre o que está incluso no valor, prazo de entrega não especificado ou muito longo sem justificativa, e dificuldade em apresentar exemplos de trabalhos anteriores completos. A presença de qualquer um desses sinais deve motivar uma avaliação mais cuidadosa antes de fechar negócio."
       },
       {
         "type": "h2",
@@ -632,25 +591,47 @@ export const SEO_POSTS_6: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Escolher o fotógrafo de formatura certo envolve avaliar experiência, portfólio, contrato e reputação — não apenas o preço. A Pixi Formaturas reúne esses critérios com um histórico consolidado em São Paulo desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e tome a decisão certa para a sua turma."
+        "text": "A Pixi Formaturas reúne experiência, portfólio e atendimento dedicado, com atuação em São Paulo desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/)."
+      },
+      {
+        "type": "h2",
+        "text": "Serviços da Pixi Formaturas para a sua turma"
+      },
+      {
+        "type": "p",
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, em São Paulo, ABC e Grande SP. Conheça os serviços:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "[Fotos de Turma](/servicos/fotos-de-turma/): ensaio fotográfico da turma em locações internas ou externas.",
+          "[Photo Day](/servicos/photo-day/): um dia dedicado à turma, com diferentes cenários, looks e poses.",
+          "[Ensaio Personalizado](/servicos/ensaio-personalizado/): conceito e locação definidos junto à comissão.",
+          "[Pré-Eventos](/servicos/pre-eventos/): cobertura de chá de turma, encontros da comissão e celebrações.",
+          "[Colação de Grau](/servicos/colacao-de-grau/): cobertura fotográfica da cerimônia oficial.",
+          "[Colação Festiva](/servicos/colacao-festiva/) e [Jantar e Baile de Gala](/servicos/jantar-baile-de-gala/): registro da festa de formatura.",
+          "[Filmagem de Formatura](/servicos/filmagem-formatura/): complemento da fotografia, com vídeo de melhores momentos.",
+          "[Identificação Personalizada](/servicos/identificacao-personalizada/): reconhecimento facial para cada aluno encontrar suas fotos.",
+          "[Álbum Impresso](/servicos/album-impresso/): álbum físico personalizado por turma."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento. [Solicite seu orçamento](/contato/)."
       }
     ],
     "faq": [
       {
-        "question": "Devo priorizar preço ou qualidade?",
-        "answer": "O ideal é buscar o melhor equilíbrio entre os dois, avaliando o que está incluso em cada proposta e comparando com base em critérios objetivos, não apenas no valor final."
+        "question": "Como a Pixi monta o orçamento?",
+        "answer": "A Pixi monta a proposta de acordo com o que cada turma precisa, detalhando o que está incluso em cada serviço."
       },
       {
-        "question": "Fotógrafo individual é melhor que empresa?",
-        "answer": "Depende da necessidade da turma. Empresas com equipe estruturada conseguem cobrir múltiplas frentes do evento simultaneamente, o que costuma ser vantajoso em formaturas com vários momentos."
-      },
-      {
-        "question": "Como verificar se o fotógrafo é confiável?",
-        "answer": "Verifique tempo de experiência, portfólio completo de eventos anteriores, depoimentos de turmas atendidas e clareza no contrato apresentado."
+        "question": "Por que contratar uma empresa de fotografia de formatura?",
+        "answer": "Uma empresa com equipe estruturada cobre múltiplas frentes do evento simultaneamente, o que é vantajoso em formaturas com vários momentos."
       },
       {
         "question": "Qual o prazo ideal para contratar?",
-        "answer": "Recomenda-se iniciar a pesquisa e contratação com vários meses de antecedência, especialmente em períodos de alta demanda."
+        "answer": "A reserva com vários meses de antecedência garante a data, especialmente em períodos de alta demanda."
       }
     ]
   },
@@ -661,6 +642,7 @@ export const SEO_POSTS_6: BlogPost[] = [
     "metaDescription": "O campus universitário é o melhor cenário para resgatar a memória acadêmica. Veja como a Pixi organiza ensaios no campus das faculdades de SP.",
     "category": "Fotógrafo de Formatura",
     "date": "2026-01-03",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura no campus: como conseguir autorização, locações fotogênicas em diferentes faculdades e logística do ensaio.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio de formatura em fachada de universidade",
     "relatedService": "ensaio-personalizado",
@@ -708,7 +690,7 @@ export const SEO_POSTS_6: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Cada instituição tem seus próprios pontos icônicos: fachadas históricas, áreas verdes amplas, espaços de convivência ou estruturas arquitetônicas marcantes. A Pixi Formaturas tem experiência em identificar esses pontos em diferentes faculdades de São Paulo, sugerindo combinações de locações que aproveitam o melhor de cada campus."
+        "text": "Cada instituição tem seus próprios pontos icônicos: fachadas históricas, áreas verdes amplas, espaços de convivência ou estruturas arquitetônicas marcantes. A Pixi Formaturas identifica esses pontos em diferentes faculdades de São Paulo, sugerindo combinações de locações que aproveitam o melhor de cada campus."
       },
       {
         "type": "p",
@@ -744,13 +726,13 @@ export const SEO_POSTS_6: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Realizar o ensaio de formatura no campus da faculdade cria fotos com identidade própria, conectadas à trajetória acadêmica da turma. A Pixi Formaturas tem experiência com esse tipo de ensaio em diferentes instituições de São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje o ensaio no campus da sua faculdade."
+        "text": "Realizar o ensaio de formatura no campus da faculdade cria fotos com identidade própria, conectadas à trajetória acadêmica da turma. A Pixi Formaturas atua com esse tipo de ensaio em diferentes instituições de São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje o ensaio no campus da sua faculdade."
       }
     ],
     "faq": [
       {
-        "question": "Atende ensaio no campus da USP, PUC e Mackenzie?",
-        "answer": "A equipe tem experiência em diferentes instituições de São Paulo, e o processo de autorização é verificado conforme as normas específicas de cada campus."
+        "question": "Atende ensaio no campus da faculdade?",
+        "answer": "O ensaio é planejado conforme o processo de autorização e as normas de cada campus."
       },
       {
         "question": "Precisa de aprovação da administração?",
@@ -773,6 +755,7 @@ export const SEO_POSTS_6: BlogPost[] = [
     "metaDescription": "Muita gente questiona se o ensaio de formatura é necessário. Veja todos os motivos pelos quais esse momento é indispensável para qualquer turma.",
     "category": "Dicas",
     "date": "2026-01-04",
+    "dateModified": "2026-12-04",
     "excerpt": "Vantagens do ensaio de formatura: o que ele representa, por que vale a pena e como ele se diferencia das fotos de turma e da cerimônia.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - formandos sorridentes durante ensaio fotográfico de formatura",
     "relatedService": "ensaio-personalizado",
@@ -853,7 +836,7 @@ export const SEO_POSTS_6: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O ensaio de formatura vai muito além de \"mais um conjunto de fotos\" — é um momento dedicado à fotografia, com benefícios que vão da qualidade visual ao fortalecimento dos laços da turma. A Pixi Formaturas tem experiência em criar esses ensaios em São Paulo desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e descubra todas as vantagens."
+        "text": "O ensaio de formatura vai muito além de \"mais um conjunto de fotos\" — é um momento dedicado à fotografia, com benefícios que vão da qualidade visual ao fortalecimento dos laços da turma. A Pixi Formaturas cria esses ensaios em São Paulo desde 2015. [Solicite seu orçamento pelo WhatsApp](/contato/) e descubra todas as vantagens."
       }
     ],
     "faq": [
@@ -882,6 +865,7 @@ export const SEO_POSTS_6: BlogPost[] = [
     "metaDescription": "Cansado das poses tradicionais? Veja dicas de ensaio de formatura criativo que vão surpreender sua turma e produzir fotos que ninguém vai esquecer.",
     "category": "Dicas",
     "date": "2026-01-05",
+    "dateModified": "2026-12-04",
     "excerpt": "Dicas de ensaio de formatura criativo: ideias de conceito, locações inusitadas em SP e como a direção de cena faz a diferença.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio de formatura criativo com conceito diferenciado",
     "relatedService": "ensaio-personalizado",
@@ -892,7 +876,7 @@ export const SEO_POSTS_6: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas reúne aqui algumas ideias ensaio formatura criativo baseadas em ensaios já realizados em São Paulo."
+        "text": "A Pixi Formaturas reúne aqui algumas ideias ensaio formatura criativo para ensaios em São Paulo."
       },
       {
         "type": "h2",
@@ -954,7 +938,7 @@ export const SEO_POSTS_6: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas já realizou ensaios com diferentes conceitos, como [ensaios médicos](/blog/ensaios-medicos-formatura/) com elementos simbólicos da profissão, ensaios de [pedagogia](/blog/ensaio-pedagoga-formatura/) com lousa e livros, e [ensaios externos](/blog/ensaio-externo-formatura/) com diferentes estilos visuais. Cada um desses ensaios foi planejado considerando a identidade da turma envolvida."
+        "text": "A Pixi Formaturas realiza ensaios com diferentes conceitos, como [ensaios médicos](/blog/ensaios-medicos-formatura/) com elementos simbólicos da profissão, ensaios de [pedagogia](/blog/ensaio-pedagoga-formatura/) com lousa e livros, e [ensaios externos](/blog/ensaio-externo-formatura/) com diferentes estilos visuais. Cada um desses ensaios foi planejado considerando a identidade da turma envolvida."
       },
       {
         "type": "h2",
@@ -962,7 +946,7 @@ export const SEO_POSTS_6: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Um ensaio de formatura criativo cria fotos que contam uma história, indo além das poses tradicionais. A Pixi Formaturas tem experiência em desenvolver esses conceitos para turmas em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e crie um ensaio com a identidade da sua turma."
+        "text": "Um ensaio de formatura criativo cria fotos que contam uma história, indo além das poses tradicionais. A Pixi Formaturas desenvolve esses conceitos para turmas em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e crie um ensaio com a identidade da sua turma."
       }
     ],
     "faq": [
@@ -991,6 +975,7 @@ export const SEO_POSTS_6: BlogPost[] = [
     "metaDescription": "As fotos de formatura com a família são as mais emocionantes do álbum. Veja como planejar e garantir registros que vão durar para sempre.",
     "category": "Dicas",
     "date": "2026-01-06",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotos de formatura com a família em SP: os melhores momentos para incluir parentes, da cerimônia ao ensaio, e como cada um recebe as fotos.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - família reunida com formando após cerimônia de colação de grau",
     "relatedService": "ensaio-personalizado",
@@ -1001,7 +986,7 @@ export const SEO_POSTS_6: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas tem experiência em registros família colação sp, em diferentes momentos do ciclo de formatura."
+        "text": "A Pixi Formaturas atua com registros família colação sp, em diferentes momentos do ciclo de formatura."
       },
       {
         "type": "h2",
@@ -1070,7 +1055,7 @@ export const SEO_POSTS_6: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "As fotos de formatura com a família costumam ser as mais emocionantes do álbum, e merecem um momento planejado dentro do roteiro do evento. A Pixi Formaturas tem experiência em capturar esses registros em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e garanta esses momentos no registro da sua formatura."
+        "text": "As fotos de formatura com a família costumam ser as mais emocionantes do álbum, e merecem um momento planejado dentro do roteiro do evento. A Pixi Formaturas captura esses registros em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e garanta esses momentos no registro da sua formatura."
       }
     ],
     "faq": [

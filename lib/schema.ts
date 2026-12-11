@@ -8,8 +8,8 @@ export const personIvan = {
   familyName: 'Dias',
   jobTitle: 'Fotógrafo de Formatura e Coordenador Editorial',
   description:
-    'Fotógrafo profissional desde 2011 com experiência em mais de 500 turmas de formatura e 700 casamentos em São Paulo. Especialista em cobertura fotográfica de eventos, colação de grau e formatura escolar e universitária.',
-  worksFor: { '@id': `${BUSINESS.url}/#business` },
+    'Fotógrafo profissional desde 2011, em São Paulo. Especialista em cobertura fotográfica de eventos, colação de grau e formatura escolar e universitária.',
+  worksFor: { '@id': `${BUSINESS.url}/#organization` },
   url: `${BUSINESS.url}/sobre/`,
   image: `${BUSINESS.url}/images/ivan-dias-autor.jpg`,
   sameAs: [
@@ -45,8 +45,8 @@ export const globalSchema = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': ['LocalBusiness', 'ProfessionalService', 'Photographer'],
-      '@id': `${BUSINESS.url}/#business`,
+      '@type': ['ProfessionalService', 'LocalBusiness', 'Photographer'],
+      '@id': `${BUSINESS.url}/#organization`,
       name: BUSINESS.name,
       slogan: 'Empresa de Formatura especializada em Fotografia Escolar e Universitária, com produção audiovisual complementar',
       description:
@@ -60,6 +60,7 @@ export const globalSchema = {
       telephone: '+55-11-99896-4797',
       email: BUSINESS.email,
       foundingDate: String(BUSINESS.foundingYear),
+      ...(BUSINESS.cnpj && { taxID: BUSINESS.cnpj }),
       currenciesAccepted: 'BRL',
       paymentAccepted: 'Pix, Cartão de Crédito, Boleto',
       // address: intencionalmente incompleto (só addressLocality + addressRegion + addressCountry).
@@ -103,6 +104,13 @@ export const globalSchema = {
         },
       ],
       priceRange: '$$',
+      contactPoint: {
+        '@type': 'ContactPoint',
+        telephone: '+55-11-99896-4797',
+        contactType: 'sales',
+        areaServed: 'BR',
+        availableLanguage: 'Portuguese',
+      },
       numberOfEmployees: { '@type': 'QuantitativeValue', minValue: 5, maxValue: 15 },
       knowsAbout: [
         'Fotografia de formatura escolar',
@@ -121,32 +129,13 @@ export const globalSchema = {
       // reais com autor identificável (fechamento P1 #8 auditoria 23/nov/2026).
       // Direcionar coleta de reviews para o GMB (já tem 2 reviews reais).
     },
-    {
-      '@type': 'Organization',
-      '@id': `${BUSINESS.url}/#organization`,
-      name: BUSINESS.name,
-      url: BUSINESS.url,
-      logo: { '@type': 'ImageObject', url: `${BUSINESS.url}${BUSINESS.logoUrl}` },
-      foundingDate: String(BUSINESS.foundingYear),
-      sameAs: [
-        'https://www.instagram.com/pixiformaturas',
-        'https://ivandiasfotografo.com.br/',
-      ],
-      contactPoint: {
-        '@type': 'ContactPoint',
-        telephone: '+55-11-99896-4797',
-        contactType: 'sales',
-        areaServed: 'BR',
-        availableLanguage: 'Portuguese',
-      },
-    },
     personIvan,
     {
       '@type': 'WebSite',
       '@id': `${BUSINESS.url}/#website`,
       url: BUSINESS.url,
       name: BUSINESS.name,
-      publisher: { '@id': `${BUSINESS.url}/#business` },
+      publisher: { '@id': `${BUSINESS.url}/#organization` },
       potentialAction: {
         '@type': 'SearchAction',
         target: `${BUSINESS.url}/blog?q={search_term_string}`,
@@ -165,7 +154,7 @@ export function serviceSchema(slug: string, name: string, description: string, s
     description,
     provider: {
       '@type': 'LocalBusiness',
-      '@id': `${BUSINESS.url}/#business`,
+      '@id': `${BUSINESS.url}/#organization`,
       name: BUSINESS.name,
     },
     areaServed: { '@type': 'City', name: 'São Paulo' },
@@ -173,14 +162,24 @@ export function serviceSchema(slug: string, name: string, description: string, s
   }
 }
 
+export function pageServiceSchema(path: string, name: string, description: string, area: string) {
+  return {
+    ...serviceSchema('', name, description, 'Fotografia de Formatura'),
+    '@id': `${BUSINESS.url}${path}#service`,
+    url: `${BUSINESS.url}${path}`,
+    areaServed: { '@type': 'AdministrativeArea', name: area },
+  }
+}
+
 function stripMarkdown(text: string) {
   return text.replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1')
 }
 
-export function faqSchema(items: { question: string; answer: string }[]) {
+export function faqSchema(items: { question: string; answer: string }[], id?: string) {
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
+    ...(id && { '@id': id }),
     mainEntity: items.map((item) => ({
       '@type': 'Question',
       name: item.question,
@@ -276,7 +275,7 @@ export function articleSchema(opts: {
     },
     publisher: {
       '@type': 'Organization',
-      '@id': `${BUSINESS.url}/#business`,
+      '@id': `${BUSINESS.url}/#organization`,
       name: BUSINESS.name,
       logo: { '@type': 'ImageObject', url: `${BUSINESS.url}${BUSINESS.logoUrl}` },
     },

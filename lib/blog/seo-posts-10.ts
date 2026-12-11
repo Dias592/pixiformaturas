@@ -9,7 +9,7 @@ export const SEO_POSTS_10: BlogPost[] = [
     "category": "Fotógrafo de Formatura",
     "date": "2026-02-12",
     "dateModified": "2026-12-04",
-    "excerpt": "Guia completo sobre o ensaio de formatura no Museu do Ipiranga (Museu Paulista da USP): história, cenários, horários ideais, logística e casos reais da Pixi Formaturas.",
+    "excerpt": "Guia completo sobre o ensaio de formatura no Museu do Ipiranga (Museu Paulista da USP): história, cenários, horários ideais e logística.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio de formatura na fachada do Museu do Ipiranga",
     "relatedService": "ensaio-externo",
     "content": [
@@ -64,7 +64,7 @@ export const SEO_POSTS_10: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Um receio comum de comissões de turmas grandes é se um cenário histórico e concorrido de visitantes vai comportar bem um grupo de 50, 80 ou mais de 100 formandos. No caso do Museu do Ipiranga, a resposta é sim: os jardins amplos e a extensão da fachada permitem organizar a turma em diferentes formações — do grupo completo posicionado nos degraus da escadaria a subgrupos menores espalhados pelos canteiros dos jardins — sem que o cenário fique apertado ou repetitivo nas fotos."
+        "text": "Uma pergunta comum de turmas grandes é se um cenário histórico e concorrido de visitantes comporta bem um grupo de 50, 80 ou mais de 100 formandos. No caso do Museu do Ipiranga, a resposta é sim: os jardins amplos e a extensão da fachada permitem organizar a turma em diferentes formações — do grupo completo posicionado nos degraus da escadaria a subgrupos menores espalhados pelos canteiros dos jardins — sem que o cenário fique apertado ou repetitivo nas fotos."
       },
       {
         "type": "p",
@@ -112,7 +112,7 @@ export const SEO_POSTS_10: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Como todo ensaio ao ar livre, o ensaio no Museu do Ipiranga depende do clima. A Pixi Formaturas acompanha a previsão do tempo nos dias que antecedem a sessão e, se houver risco real de chuva, conversa com a comissão sobre remarcar a data com antecedência, evitando surpresas no dia combinado. Como o museu também tem áreas internas de exposição, em alguns casos é possível adaptar parte do roteiro para ambientes cobertos, mas o ideal é sempre buscar reagendar para um dia de tempo firme, já que a luz natural externa é parte importante do resultado final."
+        "text": "Como todo ensaio ao ar livre, o ensaio no Museu do Ipiranga depende do clima. A Pixi Formaturas acompanha a previsão do tempo nos dias que antecedem a sessão e, se houver risco real de chuva, conversa com a comissão sobre remarcar a data com antecedência. Como o museu também tem áreas internas de exposição, em alguns casos é possível adaptar parte do roteiro para ambientes cobertos, mas o ideal é sempre buscar reagendar para um dia de tempo firme, já que a luz natural externa é parte importante do resultado final."
       },
       {
         "type": "h2",
@@ -140,11 +140,11 @@ export const SEO_POSTS_10: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Ensaios reais da Pixi no Museu do Ipiranga"
+        "text": "Ensaios da Pixi no Museu do Ipiranga"
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas já realizou diversos ensaios externos no Museu do Ipiranga, com turmas de escolas, colégios e faculdades de diferentes regiões de São Paulo e do ABC. Essas sessões fazem parte do [portfólio](/servicos/ensaio-externo/) apresentado durante o orçamento, ajudando a comissão a visualizar como fica o resultado final antes de fechar a contratação."
+        "text": "A Pixi Formaturas realiza ensaios externos no Museu do Ipiranga, com turmas de escolas, colégios e faculdades de diferentes regiões de São Paulo e do ABC. Essas sessões fazem parte do [portfólio](/servicos/ensaio-externo/) apresentado durante o orçamento, ajudando a comissão a visualizar o resultado final."
       },
       {
         "type": "p",
@@ -152,15 +152,11 @@ export const SEO_POSTS_10: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Turmas que já fotografaram no local costumam destacar dois pontos nos comentários pós-ensaio: a sensação de estar fotografando em um cenário que parece \"emprestado\" de outro país, dado o estilo europeu da arquitetura, e a tranquilidade de não ter que lidar com custos extras de autorização que pegam algumas comissões de surpresa quando escolhem outros parques da cidade."
-      },
-      {
-        "type": "p",
         "text": "O ensaio no Museu do Ipiranga costuma ser combinado com os demais serviços da cobertura de formatura, como as [fotos de turma](/servicos/fotos-de-turma/) feitas no ambiente escolar e a cobertura da colação de grau. Se a sua turma é de São Paulo ou região, confira também nossa página sobre [empresa de formatura em SP](/empresa-de-formatura-sp/) para conhecer os demais serviços da Pixi."
       },
       {
         "type": "p",
-        "text": "Vale reforçar a diferença entre esse ensaio externo e uma sessão em estúdio: enquanto o estúdio permite controle total de luz e cenário, o ensaio no Museu do Ipiranga aposta justamente no oposto — usar um cenário real, com história e escala que nenhum fundo de estúdio reproduz. Para muitas turmas, é exatamente essa autenticidade que torna as fotos mais marcantes do que um cenário artificial, mesmo que isso exija mais adaptação da equipe às condições do dia."
+        "text": "Vale reforçar a diferença entre esse ensaio externo e uma sessão em estúdio: enquanto o estúdio permite controle total de luz e cenário, o ensaio no Museu do Ipiranga aposta justamente no oposto — usar um cenário real, com história e escala que nenhum fundo de estúdio reproduz. Para muitas turmas, é exatamente essa autenticidade que torna as fotos mais marcantes do que um cenário artificial, mesmo que isso peça mais adaptação da equipe às condições do dia."
       },
       {
         "type": "p",
@@ -240,13 +236,13 @@ export const SEO_POSTS_10: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas já realizou coberturas para turmas de diferentes instituições de Santo André, incluindo escolas particulares, colégios e faculdades — como a UFABC e outras instituições da região. Cada cobertura é adaptada às particularidades da instituição, com [álbum digital](/servicos/album-digital/) organizado por reconhecimento facial."
+        "text": "A Pixi Formaturas atende turmas de escolas, colégios e faculdades de Santo André. Cada cobertura é adaptada às particularidades da instituição, com [álbum digital](/servicos/album-digital/) organizado por reconhecimento facial."
       },
       {
         "type": "ul",
         "items": [
           "Escolas particulares e públicas de Santo André",
-          "UFABC e outras faculdades da região",
+          "Faculdades da região",
           "Cobertura de ensaio, cerimônia e baile",
           "Álbum digital com reconhecimento facial para todas as etapas"
         ]
@@ -291,11 +287,11 @@ export const SEO_POSTS_10: BlogPost[] = [
     "faq": [
       {
         "question": "Tem deslocamento para Santo André?",
-        "answer": "Sim, o deslocamento da equipe para Santo André está incluso no planejamento do orçamento."
+        "answer": "O deslocamento não está incluído por padrão: o valor para Santo André depende da localidade da turma e é definido no orçamento."
       },
       {
-        "question": "Atende UFABC e outras faculdades?",
-        "answer": "Sim, a Pixi Formaturas já realizou coberturas para turmas da UFABC e outras instituições de Santo André."
+        "question": "Atende faculdades de Santo André?",
+        "answer": "Sim, a Pixi Formaturas atende turmas de faculdades em Santo André."
       },
       {
         "question": "Qual o prazo de entrega para Santo André?",

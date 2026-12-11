@@ -5,7 +5,6 @@ export default function CoberturaMapa() {
     <section className="bg-bgCard py-20">
       <div className="mx-auto max-w-7xl px-6">
         <div className="mb-12 max-w-2xl">
-          <p className="eyebrow mb-2">Cobertura Local</p>
           <h2 className="font-sans text-3xl font-bold md:text-4xl">
             Quais regiões de São Paulo <span className="gold-italic">a Pixi atende?</span>
           </h2>

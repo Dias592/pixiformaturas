@@ -8,6 +8,7 @@ export const SEO_POSTS_5: BlogPost[] = [
     "metaDescription": "O álbum digital de formatura mudou a forma de guardar memórias. Veja como funciona, quais os formatos disponíveis e o que a Pixi entrega em 30 dias.",
     "category": "Entrega e Tecnologia",
     "date": "2025-12-18",
+    "dateModified": "2026-12-04",
     "excerpt": "Álbum digital de formatura: o que é, como funciona o reconhecimento facial e por que esse formato se tornou o padrão para entregas modernas.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - galeria de álbum digital de formatura em notebook e celular",
     "relatedService": "album-digital",
@@ -30,7 +31,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Esse formato resolve um problema comum em formaturas com muitos participantes: como cada pessoa encontra suas próprias fotos sem precisar vasculhar centenas de imagens."
+        "text": "Esse formato facilita o acesso em formaturas com muitos participantes: cada pessoa encontra suas próprias fotos sem precisar vasculhar centenas de imagens."
       },
       {
         "type": "h2",
@@ -87,7 +88,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O álbum digital de formatura combina praticidade, organização por reconhecimento facial e acesso rápido — um formato que se tornou o padrão para entregas modernas. A Pixi Formaturas entrega esse material em até 30 dias após o evento. [Solicite seu orçamento pelo WhatsApp](/contato/) e conheça o processo completo."
+        "text": "O álbum digital de formatura combina praticidade, organização por reconhecimento facial e acesso rápido — um formato que se tornou o padrão para entregas modernas. A Pixi Formaturas entrega esse material em até 30 dias após o evento. O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. [Solicite seu orçamento pelo WhatsApp](/contato/) e conheça o processo completo."
       }
     ],
     "faq": [
@@ -97,7 +98,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "question": "O álbum digital fica disponível para sempre?",
-        "answer": "O acesso à galeria fica disponível por um período definido na proposta, sendo recomendado fazer o download das fotos para guardar permanentemente."
+        "answer": "O acesso à galeria fica disponível por 90 dias, sendo recomendado fazer o download das fotos para guardar permanentemente."
       },
       {
         "question": "Tem como imprimir depois?",
@@ -223,22 +224,23 @@ export const SEO_POSTS_5: BlogPost[] = [
   },
   {
     "slug": "orcamento-formatura-sp",
-    "title": "Como Pedir Orçamento de Formatura em SP: O Que Comparar para Fazer a Melhor Escolha",
+    "title": "Como Pedir Orçamento de Formatura em SP: Informações e Proposta da Pixi",
     "metaTitle": "Orçamento de Formatura SP",
-    "metaDescription": "Solicitar orçamento de formatura em SP é o primeiro passo. Saiba o que comparar, o que pedir de cada empresa e como a Pixi apresenta sua proposta.",
+    "metaDescription": "Solicite orçamento de formatura em SP: veja as informações que a Pixi precisa e o que entra na proposta detalhada para a sua turma.",
     "category": "Orçamento",
     "date": "2025-12-20",
-    "excerpt": "Orçamento de formatura SP: o que incluir no pedido, itens que devem estar discriminados e armadilhas comuns na hora de comparar propostas.",
+    "dateModified": "2026-12-04",
+    "excerpt": "Orçamento de formatura em SP: o que informar no pedido e o que entra na proposta.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - comissão recebendo proposta de orçamento de formatura",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Orçamento formatura SP é o primeiro passo prático de qualquer comissão que está organizando a fotografia da formatura. Saber o que pedir e como comparar as propostas recebidas faz toda a diferença para evitar surpresas mais tarde."
+        "text": "Orçamento formatura SP é o primeiro passo prático de qualquer comissão que está organizando a fotografia da formatura. Saber o que informar na solicitação ajuda a receber uma proposta precisa."
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas apresenta cada orçamento fotografia formatura sp de forma detalhada, facilitando a comparação por parte da comissão."
+        "text": "A Pixi Formaturas apresenta cada orçamento fotografia formatura sp de forma detalhada."
       },
       {
         "type": "h2",
@@ -246,7 +248,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Ao pedir orçamento formatura são paulo, a comissão deve informar: número de formandos, data prevista do evento (ou eventos), quais momentos serão cobertos (ensaio, cerimônia, festa) e se há preferências de locação ou estilo. Quanto mais informações forem fornecidas, mais precisa será a proposta recebida."
+        "text": "Ao pedir orçamento formatura são paulo, informe: número de formandos, data prevista do evento (ou eventos), quais momentos serão cobertos (ensaio, cerimônia, festa) e se há preferências de locação ou estilo. Quanto mais informações forem fornecidas, mais precisa será a proposta recebida."
       },
       {
         "type": "p",
@@ -254,11 +256,11 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Itens que devem estar discriminados na proposta"
+        "text": "Itens discriminados na proposta da Pixi"
       },
       {
         "type": "p",
-        "text": "Uma boa proposta de orçamento deve discriminar claramente: quais eventos estão incluídos, quantas horas de cobertura, quantos fotógrafos estarão presentes, o que está incluso na entrega (edição, álbum digital, álbum impresso) e o prazo de entrega do material final."
+        "text": "A proposta da Pixi discrimina claramente: quais eventos estão incluídos, quantas horas de cobertura, quantos fotógrafos estarão presentes, o que está incluso na entrega (edição, álbum digital, álbum impresso) e o prazo de entrega do material final."
       },
       {
         "type": "ul",
@@ -268,30 +270,6 @@ export const SEO_POSTS_5: BlogPost[] = [
           "O que está incluso na entrega (edição, álbum digital)",
           "Prazo de entrega e condições de pagamento"
         ]
-      },
-      {
-        "type": "h2",
-        "text": "Como comparar orçamentos de diferentes empresas"
-      },
-      {
-        "type": "p",
-        "text": "Para comparar orçamentos de forma justa, é importante colocar as propostas lado a lado considerando os mesmos critérios: o que está incluso, o prazo de entrega e as condições de pagamento. Um valor mais baixo pode, na prática, representar menos horas de cobertura ou menos itens incluídos — por isso a comparação deve ir além do número final."
-      },
-      {
-        "type": "p",
-        "text": "**[Solicite orçamento gratuito pelo WhatsApp agora](/contato/)** e receba uma proposta detalhada para comparar com outras opções."
-      },
-      {
-        "type": "h2",
-        "text": "Armadilhas comuns em orçamentos de formatura"
-      },
-      {
-        "type": "p",
-        "text": "Algumas armadilhas comuns em orçamentos de formatura incluem: valores que não incluem edição completa das fotos, cobrança extra para acesso a todas as fotos da cobertura (não apenas uma seleção), prazos de entrega não especificados, e ausência de cláusulas de cancelamento ou reagendamento no contrato. Identificar esses pontos antes de fechar evita surpresas desagradáveis."
-      },
-      {
-        "type": "p",
-        "text": "Sempre que possível, peça que esses pontos sejam detalhados por escrito antes da confirmação."
       },
       {
         "type": "h2",
@@ -307,7 +285,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Pedir orçamento de formatura em SP de forma estruturada — informando os dados certos e comparando propostas pelos mesmos critérios — é o que garante uma escolha segura para a comissão. A Pixi Formaturas apresenta propostas detalhadas e transparentes. [Solicite seu orçamento pelo WhatsApp](/contato/) e compare com confiança."
+        "text": "Pedir orçamento de formatura em SP informando os dados da turma e dos eventos permite receber uma proposta precisa. A Pixi Formaturas apresenta propostas detalhadas e transparentes. [Solicite seu orçamento pelo WhatsApp](/contato/)."
       }
     ],
     "faq": [
@@ -318,31 +296,24 @@ export const SEO_POSTS_5: BlogPost[] = [
       {
         "question": "Quanto tempo leva para receber a proposta?",
         "answer": "O retorno costuma ser rápido após o contato pelo WhatsApp, com a proposta detalhada considerando as informações fornecidas pela turma."
-      },
-      {
-        "question": "O orçamento é vinculante?",
-        "answer": "A proposta apresenta os valores e condições para a contratação, que se torna vinculante a partir da confirmação formal e do pagamento do sinal."
-      },
-      {
-        "question": "Posso negociar depois de receber o orçamento?",
-        "answer": "Sim, é possível conversar sobre ajustes no pacote e nas condições de pagamento após receber a proposta inicial."
       }
     ]
   },
   {
     "slug": "empresa-de-formatura-orcamento",
-    "title": "Orçamento de Empresa de Formatura: Como Pedir, O Que Avaliar e Como Decidir",
+    "title": "Orçamento de Empresa de Formatura: Como Pedir e o Que a Proposta Inclui",
     "metaTitle": "Orçamento de Empresa de Formatura",
-    "metaDescription": "Pedir orçamento para empresa de formatura vai além do preço. Veja o que avaliar, quais perguntas fazer e como comparar propostas em SP.",
+    "metaDescription": "Peça orçamento para empresa de formatura em SP: veja o que a proposta da Pixi Formaturas inclui e como solicitar pelo WhatsApp.",
     "category": "Orçamento",
     "date": "2025-12-21",
-    "excerpt": "Orçamento de empresa de formatura: itens que devem constar em toda proposta, cláusulas de cancelamento e como decidir com segurança.",
+    "dateModified": "2026-12-04",
+    "excerpt": "Orçamento de empresa de formatura: o que informar e o que entra na proposta.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - documento de proposta de orçamento de formatura sobre mesa",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Empresa de formatura orçamento é uma etapa que exige atenção da comissão, já que decisões tomadas com base apenas no valor final podem resultar em surpresas na hora da entrega. Saber o que avaliar em cada proposta ajuda a tomar uma decisão mais segura."
+        "text": "O orçamento de empresa de formatura é montado de acordo com a turma e os eventos a cobrir. Conhecer o que a proposta inclui ajuda a comissão a decidir com segurança."
       },
       {
         "type": "p",
@@ -350,32 +321,11 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Itens que devem constar em toda proposta de formatura"
+        "text": "Itens que constam na proposta da Pixi"
       },
       {
         "type": "p",
-        "text": "Toda proposta de formatura deve conter, no mínimo: descrição dos serviços incluídos, quantidade de horas e profissionais envolvidos, o que está incluso na entrega final (edição, álbum digital, álbum impresso), prazo de entrega e condições de pagamento, incluindo possibilidade de parcelamento."
-      },
-      {
-        "type": "p",
-        "text": "Propostas que não detalham esses pontos costumam gerar dúvidas e desentendimentos mais adiante, especialmente próximo à data do evento."
-      },
-      {
-        "type": "h2",
-        "text": "Como avaliar empresa além do preço"
-      },
-      {
-        "type": "p",
-        "text": "Para avaliar uma pedir proposta empresa formatura são paulo além do preço, vale considerar: tempo de atuação no mercado, qualidade e consistência do portfólio, depoimentos de turmas atendidas anteriormente e clareza na comunicação durante o processo de orçamento. Empresas que respondem com detalhes e transparência desde o primeiro contato tendem a manter esse padrão durante todo o processo."
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Tempo de atuação e histórico de eventos realizados",
-          "Qualidade e consistência do portfólio apresentado",
-          "Depoimentos de turmas atendidas anteriormente",
-          "Clareza e transparência na comunicação do orçamento"
-        ]
+        "text": "A proposta da Pixi contém: descrição dos serviços incluídos, quantidade de horas e profissionais envolvidos, o que está incluso na entrega final (edição, álbum digital, álbum impresso), prazo de entrega e condições de pagamento, incluindo possibilidade de parcelamento."
       },
       {
         "type": "h2",
@@ -383,23 +333,11 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "É fundamental entender, em cada proposta, o que está incluso no valor principal e o que seria cobrado separadamente — por exemplo, [álbum impresso personalizado](/servicos/album-impresso/), [identificação personalizada](/servicos/identificacao-personalizada/) ou serviços adicionais de maquiagem. Essa separação evita que o valor final seja maior do que o esperado."
+        "text": "A proposta separa o que está incluso no valor principal do que é cobrado separadamente — por exemplo, [álbum impresso personalizado](/servicos/album-impresso/), [identificação personalizada](/servicos/identificacao-personalizada/) ou serviços adicionais de maquiagem. Essa separação deixa claro o valor final."
       },
       {
         "type": "p",
         "text": "**[Peça orçamento gratuito pelo WhatsApp](/contato/)** e receba uma proposta com todos os itens claramente discriminados."
-      },
-      {
-        "type": "h2",
-        "text": "Cláusulas de cancelamento e reajuste"
-      },
-      {
-        "type": "p",
-        "text": "Antes de confirmar a contratação, é importante entender as cláusulas de cancelamento — o que acontece se a turma precisar cancelar ou reagendar o evento — e de reajuste, caso o número de formandos ou o escopo do evento mude entre a contratação e a data do evento. Esses pontos protegem tanto a comissão quanto a empresa contratada."
-      },
-      {
-        "type": "p",
-        "text": "Ter esses pontos claros no contrato evita conflitos em situações imprevistas, como mudanças de data ou de local."
       },
       {
         "type": "h2",
@@ -415,7 +353,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Avaliar o orçamento de uma empresa de formatura vai muito além do valor final — envolve entender o que está incluso, as condições de pagamento e as cláusulas de cancelamento. A Pixi Formaturas apresenta propostas transparentes desde o primeiro contato. [Solicite seu orçamento pelo WhatsApp](/contato/) e decida com segurança."
+        "text": "Avaliar o orçamento de uma empresa de formatura vai muito além do valor final — envolve entender o que está incluso e as condições de pagamento. A Pixi Formaturas apresenta propostas transparentes desde o primeiro contato. [Solicite seu orçamento pelo WhatsApp](/contato/) e decida com segurança."
       }
     ],
     "faq": [
@@ -444,6 +382,7 @@ export const SEO_POSTS_5: BlogPost[] = [
     "metaDescription": "O baile de gala é a maior celebração da formatura. Veja como o fotógrafo certo captura elegância, emoção e os momentos mais especiais da noite.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-12-22",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de baile de gala: técnicas para ambientes escuros, momentos essenciais da noite e como incluir essa cobertura no pacote da turma.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - fotógrafo profissional registrando baile de gala com câmera",
     "relatedService": "jantar-baile-de-gala",
@@ -454,7 +393,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas tem experiência em fotografia baile gala sp, com equipamentos e técnicas adequadas para esse tipo de ambiente."
+        "text": "A Pixi Formaturas atua com fotografia baile gala sp, com equipamentos e técnicas adequadas para esse tipo de ambiente."
       },
       {
         "type": "h2",
@@ -519,7 +458,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Capturar a elegância e a emoção de um baile de gala exige técnica específica para ambientes com pouca luz e muito movimento. A Pixi Formaturas tem experiência com esse tipo de cobertura em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e garanta o fotógrafo certo para o baile da sua turma."
+        "text": "Capturar a elegância e a emoção de um baile de gala exige técnica específica para ambientes com pouca luz e muito movimento. A Pixi Formaturas atua com esse tipo de cobertura em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e garanta o fotógrafo certo para o baile da sua turma."
       }
     ],
     "faq": [
@@ -548,6 +487,7 @@ export const SEO_POSTS_5: BlogPost[] = [
     "metaDescription": "O baile de gala de formatura é o ponto alto da celebração. Veja como garantir fotos que capturam toda a elegância e emoção da noite.",
     "category": "Guia da Comissão",
     "date": "2025-12-23",
+    "dateModified": "2026-12-04",
     "excerpt": "Baile de gala de formatura em SP: o que é, diferença em relação à colação festiva e os momentos mais fotogênicos da noite.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - salão decorado para baile de gala de formatura",
     "relatedService": "jantar-baile-de-gala",
@@ -558,7 +498,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas tem experiência com fotos baile de gala formatura sp, cobrindo desde a recepção até os últimos momentos da pista de dança."
+        "text": "A Pixi Formaturas atua com fotos baile de gala formatura sp, cobrindo desde a recepção até os últimos momentos da pista de dança."
       },
       {
         "type": "h2",
@@ -627,7 +567,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O baile de gala de formatura é o ponto alto da celebração, e merece uma cobertura fotográfica planejada com antecedência para capturar toda a elegância e emoção da noite. A Pixi Formaturas tem experiência com esse tipo de evento em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje a cobertura da sua noite."
+        "text": "O baile de gala de formatura é o ponto alto da celebração, e merece uma cobertura fotográfica planejada com antecedência para capturar toda a elegância e emoção da noite. A Pixi Formaturas atua com esse tipo de evento em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje a cobertura da sua noite."
       }
     ],
     "faq": [
@@ -651,12 +591,13 @@ export const SEO_POSTS_5: BlogPost[] = [
   },
   {
     "slug": "foto-formatura-sp-preco",
-    "title": "Preço de Foto de Formatura em SP: Quanto Custa e O Que Você Está Pagando",
+    "title": "Preço de Foto de Formatura em SP: Quanto Custa e O Que Está Incluso",
     "metaTitle": "Preço de Foto de Formatura SP",
-    "metaDescription": "Os preços de foto de formatura em SP variam muito. Entenda o que define o valor, o que está incluso e como não ser surpreendido por cobranças extras.",
+    "metaDescription": "Preços de foto de formatura em SP: entenda o que define o valor, o que está incluso e quais itens são cobrados à parte na proposta da Pixi.",
     "category": "Orçamento",
     "date": "2025-12-24",
-    "excerpt": "Preço de foto de formatura SP: o que define o valor, faixas por tipo de cobertura e o que costuma ficar de fora das propostas mais baratas.",
+    "dateModified": "2026-12-04",
+    "excerpt": "Preço de foto de formatura SP: o que define o valor, faixas por tipo de cobertura e o que é cobrado à parte.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - calculadora e proposta de preço de fotos de formatura",
     "relatedService": "fotos-de-turma",
     "content": [
@@ -678,7 +619,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Por isso, ao receber uma proposta, é importante entender exatamente o que está incluído antes de comparar com outras opções."
+        "text": "Por isso, ao receber uma proposta, é importante entender exatamente o que está incluído."
       },
       {
         "type": "h2",
@@ -699,27 +640,15 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "O que costuma não estar incluso e cobra extra"
+        "text": "O que é cobrado à parte"
       },
       {
         "type": "p",
-        "text": "Em propostas que parecem mais baratas, alguns itens costumam ficar de fora do valor principal: edição completa de todas as fotos (em vez de apenas uma seleção), acesso a todas as fotos da cobertura (e não apenas a uma parte), [álbum impresso](/servicos/album-impresso/) e serviços adicionais como [identificação personalizada](/servicos/identificacao-personalizada/). É importante perguntar especificamente sobre esses itens antes de comparar valores."
+        "text": "Alguns itens ficam fora do valor principal: [álbum impresso](/servicos/album-impresso/), [identificação personalizada](/servicos/identificacao-personalizada/) e serviços adicionais, como maquiagem. A proposta da Pixi discrimina esses itens."
       },
       {
         "type": "p",
         "text": "**[Consulte preços pelo WhatsApp agora](/contato/)** e receba uma proposta com todos os itens já discriminados."
-      },
-      {
-        "type": "h2",
-        "text": "Como comparar preços de forma justa"
-      },
-      {
-        "type": "p",
-        "text": "Para comparar preços de forma justa, vale criar uma lista com os itens essenciais (eventos cobertos, horas, edição completa, formato de entrega, prazo) e verificar se cada proposta atende a esses itens pelo valor apresentado. Esse exercício simples evita que a comparação seja feita apenas pelo número final, que pode esconder diferenças importantes de escopo."
-      },
-      {
-        "type": "p",
-        "text": "Vale também considerar a reputação do fornecedor e o histórico de entregas, não apenas o valor."
       },
       {
         "type": "h2",
@@ -735,7 +664,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O preço de fotos de formatura em SP varia conforme escopo, horas de cobertura e formato de entrega — e entender essas variáveis é o que permite comparar propostas de forma justa. A Pixi Formaturas trabalha com transparência total nesse processo. [Solicite seu orçamento pelo WhatsApp](/contato/) e compare com segurança."
+        "text": "O preço de fotos de formatura em SP varia conforme escopo, horas de cobertura e formato de entrega. A Pixi Formaturas trabalha com transparência total nesse processo. [Solicite seu orçamento pelo WhatsApp](/contato/)."
       }
     ],
     "faq": [
@@ -761,9 +690,10 @@ export const SEO_POSTS_5: BlogPost[] = [
     "slug": "colacao-de-grau-faculdade-sp",
     "title": "Colação de Grau de Faculdade em SP: Como Planejar a Fotografia da Cerimônia",
     "metaTitle": "Colação de Grau de Faculdade SP",
-    "metaDescription": "A colação de grau de faculdade em SP exige fotógrafo com experiência em cerimônias formais. Veja como planejar e garantir o melhor registro.",
+    "metaDescription": "A colação de grau de faculdade em SP pede fotógrafo preparado para cerimônias formais. Veja como funciona a cobertura da Pixi Formaturas.",
     "category": "Guia da Comissão",
     "date": "2025-12-25",
+    "dateModified": "2026-12-04",
     "excerpt": "Colação de grau de faculdade em SP: protocolo formal, posicionamento do fotógrafo e diferenças entre instituições públicas e privadas.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - formandos em traje acadêmico durante colação de grau em auditório",
     "relatedService": "colacao-de-grau",
@@ -774,7 +704,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas tem experiência em cerimonia colação grau faculdade são paulo de diferentes instituições, adaptando-se ao protocolo de cada uma."
+        "text": "A Pixi Formaturas atua com cerimonia colação grau faculdade são paulo de diferentes instituições, adaptando-se ao protocolo de cada uma."
       },
       {
         "type": "h2",
@@ -799,7 +729,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       {
         "type": "ul",
         "items": [
-          "Verificar com antecedência as normas da instituição para fotógrafos externos",
+          "Alinhar com antecedência as normas da instituição para fotógrafos externos",
           "Identificar pontos de posicionamento permitidos no auditório ou ginásio",
           "Respeitar restrições de flash durante momentos específicos",
           "Planejar a cobertura dos momentos de outorga do grau"
@@ -835,7 +765,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Para contratar o fotógrafo para a colação de grau, a comissão deve verificar as normas da instituição, alinhar com a Pixi Formaturas os momentos prioritários da cerimônia e confirmar a contratação com antecedência, garantindo tempo suficiente para qualquer solicitação de autorização junto à faculdade."
+        "text": "Na contratação da Pixi Formaturas para a colação de grau, são alinhados os momentos prioritários da cerimônia e as normas da instituição, com a confirmação feita com antecedência para dar tempo a qualquer autorização junto à faculdade."
       },
       {
         "type": "h2",
@@ -843,7 +773,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A colação de grau de faculdade em SP exige um fotógrafo preparado para protocolos formais e diferentes tipos de ambiente, de auditórios a ginásios. A Pixi Formaturas tem experiência com esse tipo de cerimônia em diversas instituições. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje o registro da sua colação."
+        "text": "A colação de grau de faculdade em SP exige um fotógrafo preparado para protocolos formais e diferentes tipos de ambiente, de auditórios a ginásios. A Pixi Formaturas atua com esse tipo de cerimônia em diversas instituições. [Solicite seu orçamento pelo WhatsApp](/contato/) e planeje o registro da sua colação."
       }
     ],
     "faq": [
@@ -857,11 +787,11 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "question": "Cobre colações em auditórios e ginásios?",
-        "answer": "Sim, a equipe tem experiência em cerimônias realizadas em diferentes tipos de espaço, incluindo auditórios, ginásios e teatros."
+        "answer": "Sim, a equipe atua com cerimônias realizadas em diferentes tipos de espaço, incluindo auditórios, ginásios e teatros."
       },
       {
-        "question": "Tem experiência com cerimônias formais?",
-        "answer": "Sim, a Pixi Formaturas tem experiência com cerimônias de colação de grau de diferentes instituições em São Paulo, respeitando os protocolos de cada uma."
+        "question": "Atende cerimônias formais?",
+        "answer": "Sim, a Pixi Formaturas atua com cerimônias de colação de grau de diferentes instituições em São Paulo, respeitando os protocolos de cada uma."
       }
     ]
   },
@@ -976,6 +906,7 @@ export const SEO_POSTS_5: BlogPost[] = [
     "metaDescription": "O ensaio personalizado de formatura vai além das poses tradicionais. Veja como criar fotos com conceito, identidade e significado único.",
     "category": "Fotógrafo de Formatura",
     "date": "2025-12-27",
+    "dateModified": "2026-12-04",
     "excerpt": "Ensaio personalizado de formatura: como definir conceito, tema e estilo, e os elementos que tornam cada ensaio verdadeiramente único.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio personalizado de formatura com conceito criativo",
     "relatedService": "ensaio-personalizado",
@@ -986,7 +917,7 @@ export const SEO_POSTS_5: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas tem experiência em criar ensaio criativo formatura sp com conceito e direção de cena personalizada para cada turma."
+        "text": "A Pixi Formaturas cria ensaio criativo formatura sp com conceito e direção de cena personalizada para cada turma."
       },
       {
         "type": "h2",

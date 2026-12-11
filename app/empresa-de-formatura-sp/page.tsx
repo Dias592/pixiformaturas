@@ -7,7 +7,7 @@ import FAQSection from '@/components/FAQSection'
 import GuiasComissaoSection from '@/components/GuiasComissaoSection'
 import SchemaOrg from '@/components/SchemaOrg'
 import { whatsappLink } from '@/lib/constants'
-import { faqSchema } from '@/lib/schema'
+import { faqSchema, pageServiceSchema } from '@/lib/schema'
 import { pageMetadata } from '@/lib/metadata'
 
 export const metadata: Metadata = pageMetadata({
@@ -46,7 +46,7 @@ const FAQ_ITEMS = [
   {
     question: 'O álbum digital está incluso no pacote?',
     answer:
-      'Sim. Todos os pacotes da Pixi Formaturas incluem o álbum digital com galeria online. As fotos passam por curadoria profissional, tratamento de cor e são organizadas por reconhecimento facial. O prazo de entrega é combinado com a comissão no orçamento personalizado.',
+      'Sim. Todos os pacotes da Pixi Formaturas incluem o álbum digital com galeria online. As fotos passam por curadoria profissional, tratamento de cor e são organizadas por reconhecimento facial. A entrega acontece em até 30 dias corridos após o evento.',
   },
 ]
 
@@ -81,7 +81,7 @@ export default function EmpresaDeFormaturaSPPage() {
           </p>
 
           <p className="mt-4 text-textMuted">
-            Já atendemos <strong>mais de 500 turmas</strong> em escolas públicas e
+            Desde <strong>2015</strong>, atendemos turmas em escolas públicas e
             particulares na capital paulista, ABC Paulista e Grande SP. Oferecemos álbum
             digital em galeria online com reconhecimento facial e parcelamento em até 12x. Se você
             está procurando uma empresa de formatura em SP que priorize qualidade
@@ -123,8 +123,7 @@ export default function EmpresaDeFormaturaSPPage() {
             <p>
               Contratar uma empresa de formatura profissional garante que cada etapa seja
               conduzida por quem entende o protocolo das cerimônias, os prazos de entrega
-              e as expectativas das turmas. <strong>Desde 2015</strong>, já registramos{' '}
-              <strong>mais de 500 turmas</strong> em São Paulo e região, sempre com equipamento
+              e as expectativas das turmas. <strong>Desde 2015</strong>, registramos formaturas em São Paulo e região, sempre com equipamento
               profissional full-frame, <strong>equipe treinada</strong> e processos que garantem
               entrega dentro do prazo. Quando a
               comissão escolhe uma empresa de formatura especializada, reduz riscos e
@@ -158,7 +157,7 @@ export default function EmpresaDeFormaturaSPPage() {
               {
                 num: '02',
                 title: 'Álbum digital com reconhecimento facial',
-                text: 'Após o evento, as fotos passam por curadoria, tratamento de cor e são disponibilizadas na galeria online, com prazo combinado com a comissão.',
+                text: 'Após o evento, as fotos passam por curadoria, tratamento de cor e são disponibilizadas na galeria online em até 30 dias corridos.',
               },
               {
                 num: '03',
@@ -288,11 +287,6 @@ export default function EmpresaDeFormaturaSPPage() {
                 title: 'Ensaio Personalizado',
                 desc: 'Sessão de fotos externa em locações escolhidas pela turma — parques, campus ou pontos turísticos.',
               },
-              {
-                href: '/servicos/album-digital/',
-                title: 'Álbum Digital',
-                desc: 'Galeria online com todas as fotos tratadas, reconhecimento facial e download individual por aluno.',
-              },
             ].map((service) => (
               <Link
                 key={service.href}
@@ -334,7 +328,7 @@ export default function EmpresaDeFormaturaSPPage() {
               {
                 step: '04',
                 title: 'Entrega em galeria online',
-                text: 'Após o evento, as fotos passam por curadoria, tratamento de cor e são organizadas com reconhecimento facial. O álbum digital é disponibilizado na galeria online no prazo combinado com a comissão.',
+                text: 'Após o evento, as fotos passam por curadoria, tratamento de cor e são organizadas com reconhecimento facial. O álbum digital é disponibilizado na galeria online em até 30 dias corridos.',
               },
             ].map((item) => (
               <div key={item.step} className="flex items-start gap-4">
@@ -436,6 +430,9 @@ export default function EmpresaDeFormaturaSPPage() {
       <CTASection />
 
       <SchemaOrg schema={faqSchema(FAQ_ITEMS)} />
+      <SchemaOrg
+        schema={pageServiceSchema('/empresa-de-formatura-sp/', 'Empresa de Formatura em São Paulo', metadata.description as string, 'São Paulo')}
+      />
     </>
   )
 }

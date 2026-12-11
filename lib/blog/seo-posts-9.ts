@@ -8,6 +8,7 @@ export const SEO_POSTS_9: BlogPost[] = [
     "metaDescription": "Colação oficial e colação festiva são momentos distintos com exigências fotográficas diferentes. Entenda a diferença e como registrar cada uma.",
     "category": "Guia da Comissão",
     "date": "2026-01-27",
+    "dateModified": "2026-12-04",
     "excerpt": "Colação oficial vs colação festiva: entenda as diferenças de protocolo e ambiente, e como cada uma deve ser fotografada.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - diferença entre colação de grau oficial e colação festiva",
     "relatedService": "colacao-de-grau",
@@ -87,7 +88,7 @@ export const SEO_POSTS_9: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A colação oficial e a colação festiva são momentos com características muito diferentes, e cada uma exige uma abordagem fotográfica específica. A Pixi Formaturas tem experiência em cobrir ambas as etapas em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e organize a cobertura completa da formatura da sua turma."
+        "text": "A colação oficial e a colação festiva são momentos com características muito diferentes, e cada uma exige uma abordagem fotográfica específica. A Pixi Formaturas cobre ambas as etapas em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e organize a cobertura completa da formatura da sua turma."
       }
     ],
     "faq": [
@@ -116,7 +117,8 @@ export const SEO_POSTS_9: BlogPost[] = [
     "metaDescription": "Os preços de fotógrafo de formatura em SP para 2026 variam bastante. Este guia mostra faixas de preço reais, o que está incluso e como avaliar.",
     "category": "Orçamento",
     "date": "2026-01-28",
-    "excerpt": "Quanto custa um fotógrafo de formatura em SP em 2026: faixas de preço, o que influencia o valor e como comparar propostas.",
+    "dateModified": "2026-12-04",
+    "excerpt": "Quanto custa um fotógrafo de formatura em SP em 2026: faixas de preço, o que influencia o valor e como pedir orçamento.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - planilha de orçamento para fotografia de formatura em 2026",
     "relatedService": "fotos-de-turma",
     "content": [
@@ -138,7 +140,7 @@ export const SEO_POSTS_9: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Por isso, antes de comparar valores, é importante entender exatamente o que cada proposta inclui."
+        "text": "Por isso, é importante entender exatamente o que cada proposta inclui."
       },
       {
         "type": "h2",
@@ -172,14 +174,6 @@ export const SEO_POSTS_9: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Como comparar propostas de diferentes fotógrafos"
-      },
-      {
-        "type": "p",
-        "text": "Ao comparar propostas, é importante avaliar não apenas o valor final, mas o que está incluso em cada uma: número de fotos editadas, formato de entrega, prazo, presença de álbum digital com reconhecimento facial, e condições de parcelamento. Propostas com valores muito abaixo do mercado podem indicar serviços reduzidos ou prazos muito mais longos."
-      },
-      {
-        "type": "h2",
         "text": "O que a Pixi oferece para 2026 e por qual valor"
       },
       {
@@ -192,7 +186,7 @@ export const SEO_POSTS_9: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Entender o que influencia o preço de um fotógrafo de formatura em SP para 2026 ajuda a comissão a comparar propostas de forma justa e a planejar o orçamento com antecedência. [Solicite seu orçamento pelo WhatsApp](/contato/) e receba uma proposta personalizada da Pixi Formaturas."
+        "text": "Entender o que influencia o preço de um fotógrafo de formatura em SP para 2026 ajuda a comissão a planejar o orçamento com antecedência. [Solicite seu orçamento pelo WhatsApp](/contato/) e receba uma proposta personalizada da Pixi Formaturas."
       }
     ],
     "faq": [
@@ -252,7 +246,7 @@ export const SEO_POSTS_9: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas já realizou coberturas para turmas de diferentes instituições da Zona Sul, incluindo escolas particulares, colégios e faculdades. Cada cobertura é adaptada às particularidades da instituição, desde o ensaio de turma até a entrega do álbum digital."
+        "text": "A Pixi Formaturas realiza coberturas para turmas de diferentes instituições da Zona Sul, incluindo escolas particulares, colégios e faculdades. Cada cobertura é adaptada às particularidades da instituição, desde o ensaio de turma até a entrega do álbum digital."
       },
       {
         "type": "ul",
@@ -293,7 +287,7 @@ export const SEO_POSTS_9: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O deslocamento da equipe para a Zona Sul é considerado no planejamento de cada evento, sem custo adicional significativo dentro da região de São Paulo. Para eventos com múltiplas etapas em locais diferentes da Zona Sul, a equipe organiza a logística para garantir que todos os compromissos sejam cumpridos."
+        "text": "O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento. Para eventos com múltiplas etapas em locais diferentes da Zona Sul, a equipe organiza a logística para garantir que todos os compromissos sejam cumpridos."
       },
       {
         "type": "h2",
@@ -318,8 +312,8 @@ export const SEO_POSTS_9: BlogPost[] = [
         "answer": "Sim, a Pixi Formaturas atende turmas de instituições em diferentes bairros da Zona Sul, incluindo Santo Amaro e Campo Limpo."
       },
       {
-        "question": "Tem deslocamento incluso para Zona Sul?",
-        "answer": "Sim, o deslocamento da equipe para a Zona Sul de São Paulo está incluso no planejamento do orçamento."
+        "question": "Como funciona o deslocamento para a Zona Sul?",
+        "answer": "O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento."
       },
       {
         "question": "Pode fazer ensaio no Parque Guarapiranga?",
@@ -369,7 +363,7 @@ export const SEO_POSTS_9: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas já realizou coberturas para turmas de diferentes instituições da Zona Norte, incluindo escolas particulares, colégios e faculdades. Cada cobertura é adaptada às particularidades da instituição e ao perfil da turma."
+        "text": "A Pixi Formaturas realiza coberturas para turmas de diferentes instituições da Zona Norte, incluindo escolas particulares, colégios e faculdades. Cada cobertura é adaptada às particularidades da instituição e ao perfil da turma."
       },
       {
         "type": "ul",
@@ -427,8 +421,8 @@ export const SEO_POSTS_9: BlogPost[] = [
         "answer": "Sim, áreas próximas à Serra da Cantareira podem ser incluídas no roteiro do ensaio, conforme planejamento e eventuais autorizações."
       },
       {
-        "question": "Tem deslocamento incluso?",
-        "answer": "Sim, o deslocamento da equipe para a Zona Norte de São Paulo está incluso no planejamento do orçamento."
+        "question": "Como funciona o deslocamento?",
+        "answer": "O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento."
       },
       {
         "question": "Qual o prazo de entrega para eventos na Zona Norte?",
@@ -474,7 +468,7 @@ export const SEO_POSTS_9: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas já realizou coberturas para turmas de diferentes instituições da Zona Leste, incluindo escolas particulares, colégios e faculdades. Cada cobertura é adaptada às particularidades da instituição e ao perfil da turma, com [álbum digital](/servicos/album-digital/) organizado por reconhecimento facial."
+        "text": "A Pixi Formaturas realiza coberturas para turmas de diferentes instituições da Zona Leste, incluindo escolas particulares, colégios e faculdades. Cada cobertura é adaptada às particularidades da instituição e ao perfil da turma, com [álbum digital](/servicos/album-digital/) organizado por reconhecimento facial."
       },
       {
         "type": "ul",
@@ -532,8 +526,8 @@ export const SEO_POSTS_9: BlogPost[] = [
         "answer": "Sim, o Parque do Carmo é uma das opções de locação para ensaio externo na Zona Leste, conforme planejamento."
       },
       {
-        "question": "Tem deslocamento incluso para Zona Leste?",
-        "answer": "Sim, o deslocamento da equipe para a Zona Leste de São Paulo está incluso no planejamento do orçamento."
+        "question": "Como funciona o deslocamento para a Zona Leste?",
+        "answer": "O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento."
       },
       {
         "question": "Qual o prazo de entrega para eventos na Zona Leste?",
@@ -579,7 +573,7 @@ export const SEO_POSTS_9: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Zona Oeste concentra um número significativo de instituições de ensino superior, e a Pixi Formaturas tem experiência atendendo turmas dessa região, com [ensaio no campus](/blog/ensaio-formatura-campus/), cobertura de [colação de grau](/blog/colacao-de-grau/) e baile."
+        "text": "A Zona Oeste concentra um número significativo de instituições de ensino superior, e a Pixi Formaturas atende turmas dessa região, com [ensaio no campus](/blog/ensaio-formatura-campus/), cobertura de [colação de grau](/blog/colacao-de-grau/) e baile."
       },
       {
         "type": "ul",
@@ -637,8 +631,8 @@ export const SEO_POSTS_9: BlogPost[] = [
         "answer": "Sim, a Vila Madalena é uma das opções de locação para ensaios com conceito mais urbano e criativo."
       },
       {
-        "question": "O deslocamento está incluso?",
-        "answer": "Sim, o deslocamento da equipe para a Zona Oeste de São Paulo está incluso no planejamento do orçamento."
+        "question": "Como funciona o deslocamento?",
+        "answer": "O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento."
       },
       {
         "question": "Qual o prazo de entrega para eventos na Zona Oeste?",
@@ -684,7 +678,7 @@ export const SEO_POSTS_9: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A Pixi Formaturas já realizou coberturas para turmas de diferentes instituições do ABC Paulista, incluindo escolas particulares, colégios e faculdades. Cada cobertura é adaptada às particularidades da instituição e ao perfil da turma, com [álbum digital](/servicos/album-digital/) organizado por reconhecimento facial."
+        "text": "A Pixi Formaturas realiza coberturas para turmas de diferentes instituições do ABC Paulista, incluindo escolas particulares, colégios e faculdades. Cada cobertura é adaptada às particularidades da instituição e ao perfil da turma, com [álbum digital](/servicos/album-digital/) organizado por reconhecimento facial."
       },
       {
         "type": "ul",
@@ -734,8 +728,8 @@ export const SEO_POSTS_9: BlogPost[] = [
     ],
     "faq": [
       {
-        "question": "Tem deslocamento incluso para o ABC?",
-        "answer": "Sim, o deslocamento da equipe para as cidades do ABC Paulista está incluso no planejamento do orçamento."
+        "question": "Como funciona o deslocamento para o ABC?",
+        "answer": "O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento."
       },
       {
         "question": "Atende faculdades em São Bernardo?",

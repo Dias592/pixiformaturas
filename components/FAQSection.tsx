@@ -42,6 +42,7 @@ interface FAQSectionProps {
   eyebrow?: string
   title?: string
   highlight?: string
+  schemaId?: string
 }
 
 export default function FAQSection({
@@ -49,8 +50,9 @@ export default function FAQSection({
   eyebrow = 'Dúvidas Frequentes',
   title = 'Perguntas',
   highlight = 'frequentes',
+  schemaId,
 }: FAQSectionProps) {
-  const schema = faqSchema(items)
+  const schema = faqSchema(items, schemaId)
 
   return (
     <section className="bg-bg py-20">

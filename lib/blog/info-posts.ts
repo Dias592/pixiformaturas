@@ -8,6 +8,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Entenda o que influencia o orçamento de um fotógrafo de formatura escolar e como pedir uma proposta personalizada para sua turma.",
     "category": "Orçamento",
     "date": "2025-09-02",
+    "dateModified": "2026-12-04",
     "excerpt": "Entenda quais fatores influenciam o valor da fotografia de formatura escolar e como funciona o orçamento personalizado.",
     "coverAlt": "Orçamento de fotógrafo de formatura escolar - Pixi Formaturas",
     "content": [
@@ -17,7 +18,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Entender o que compõe esse valor é importante para a comissão de formatura porque evita comparações injustas entre propostas muito diferentes em escopo. Um orçamento que cobre apenas o ensaio de turma nunca vai ter o mesmo valor de um pacote completo com colação de grau, baile e álbum impresso — e a comissão precisa explicar isso aos formandos para alinhar expectativas."
+        "text": "Cada cobertura tem um escopo próprio, e o orçamento reflete o que a turma escolhe incluir. Um orçamento que cobre apenas o ensaio de turma nunca vai ter o mesmo valor de um pacote completo com colação de grau, baile e álbum impresso — e a comissão precisa explicar isso aos formandos para alinhar expectativas."
       },
       {
         "type": "h2",
@@ -88,11 +89,11 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Como pedir um orçamento sem perder tempo"
+        "text": "Como pedir um orçamento"
       },
       {
         "type": "p",
-        "text": "Para receber uma proposta precisa, a comissão precisa chegar até o fotógrafo com algumas informações já organizadas. Isso evita idas e vindas e permite comparar propostas de forma justa."
+        "text": "Para receber uma proposta precisa, a comissão precisa chegar até o fotógrafo com algumas informações já organizadas. Isso agiliza a montagem da proposta."
       },
       {
         "type": "ol",
@@ -108,24 +109,6 @@ export const INFO_POSTS: BlogPost[] = [
       {
         "type": "p",
         "text": "Com essas informações, o fotógrafo consegue montar uma proposta sob medida — e a comissão evita receber um valor genérico que depois precisa ser ajustado várias vezes. Quem quiser já adiantar esse processo pode [solicitar um orçamento personalizado](/contato/) e enviar essas respostas direto pelo formulário."
-      },
-      {
-        "type": "h2",
-        "text": "O que avaliar além do valor"
-      },
-      {
-        "type": "p",
-        "text": "Preço é só uma parte da decisão. Antes de fechar com qualquer fotógrafo, vale conferir alguns pontos que impactam diretamente a qualidade da experiência da turma e o resultado final das fotos."
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Portfólio com formaturas reais, não apenas ensaios isolados",
-          "Prazo de entrega das fotos após o evento",
-          "Como funciona a galeria online e o compartilhamento com a turma",
-          "Política de reposição em caso de imprevistos no dia",
-          "Experiência prévia em cerimônias de [colação de grau](/servicos/colacao-de-grau/) e protocolos formais"
-        ]
       },
       {
         "type": "h2",
@@ -153,7 +136,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Para entender melhor os critérios que diferenciam um bom fotógrafo de formatura, vale também conferir o artigo [Como Escolher o Fotógrafo de Formatura Ideal](/blog/como-escolher-fotografo-de-formatura/). E para iniciar o processo, basta [entrar em contato](/contato/) e solicitar um orçamento sem compromisso."
+        "text": "Conheça também como a Pixi trabalha na fotografia de formatura no artigo [Fotógrafo de Formatura Ideal: Como a Pixi Formaturas Trabalha](/blog/como-escolher-fotografo-de-formatura/). E para iniciar o processo, basta [entrar em contato](/contato/) e solicitar um orçamento sem compromisso."
       }
     ],
     "faq": [
@@ -178,21 +161,22 @@ export const INFO_POSTS: BlogPost[] = [
   },
   {
     "slug": "como-escolher-fotografo-de-formatura",
-    "title": "Como Escolher o Fotógrafo de Formatura Ideal",
-    "metaTitle": "Como Escolher o Fotógrafo de Formatura Ideal",
-    "metaDescription": "Veja os critérios que a comissão de formatura deve avaliar para escolher um fotógrafo confiável e experiente em São Paulo.",
+    "title": "Fotógrafo de Formatura Ideal: Como a Pixi Formaturas Trabalha",
+    "metaTitle": "Fotógrafo de Formatura Ideal: Como a Pixi Formaturas Trabalha",
+    "metaDescription": "Conheça como a Pixi Formaturas trabalha na fotografia de formatura: cobertura de cada evento, estrutura levada ao local e entrega das fotos.",
     "category": "Guia da Comissão",
     "date": "2025-09-04",
-    "excerpt": "Critérios essenciais para a comissão de formatura avaliar e escolher o fotógrafo certo para a turma.",
+    "dateModified": "2026-12-04",
+    "excerpt": "Como a Pixi Formaturas trabalha na fotografia de formatura em São Paulo: eventos, portfólio, estrutura e entrega.",
     "coverAlt": "Comissão de formatura escolhendo fotógrafo - Pixi Formaturas",
     "content": [
       {
         "type": "p",
-        "text": "Escolher o fotógrafo de formatura ideal passa por avaliar experiência comprovada com eventos escolares, portfólio de formaturas reais, clareza no que está incluso no pacote e capacidade de cobrir múltiplos eventos sem atropelo. Não existe um único 'melhor' fotógrafo — existe o mais adequado ao formato da formatura da sua turma."
+        "text": "O fotógrafo de formatura ideal é o que se adapta ao formato da formatura de cada turma. A Pixi Formaturas atua com fotos de turma, colação de grau, ensaio personalizado e festa, com equipe própria e entrega em álbum digital com reconhecimento facial."
       },
       {
         "type": "p",
-        "text": "Essa decisão importa porque o registro da formatura não tem segunda chance: se a colação de grau, o baile ou o ensaio de turma não forem bem cobertos, não há como refazer depois. A comissão que faz essa escolha com critério evita frustrações e retrabalho na hora de cobrar entregas."
+        "text": "O registro da formatura não tem segunda chance, por isso cada evento — colação de grau, baile ou ensaio de turma — recebe cobertura planejada."
       },
       {
         "type": "h2",
@@ -204,15 +188,15 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Por isso, vale perguntar diretamente se o fotógrafo já cobriu eventos parecidos com o que sua turma está planejando — seja uma colação universitária, um Photo Day de ensino médio ou uma festa de formatura do 9º ano."
+        "text": "A Pixi cobre colações universitárias, Photo Day de ensino médio e festas de formatura do 9º ano."
       },
       {
         "type": "h2",
-        "text": "Portfólio: o que olhar além das fotos bonitas"
+        "text": "Portfólio completo de cada evento"
       },
       {
         "type": "p",
-        "text": "Fotos isoladas e bem editadas não mostram como o fotógrafo trabalha durante um evento real, com tempo limitado e imprevistos. O ideal é pedir para ver galerias completas de formaturas anteriores."
+        "text": "O [portfólio](/portfolio/) da Pixi reúne galerias completas de formaturas, com os registros de cada etapa:"
       },
       {
         "type": "ul",
@@ -226,38 +210,38 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Clareza sobre o que está incluso no pacote"
+        "text": "O que está incluso no pacote"
       },
       {
         "type": "p",
-        "text": "Um dos maiores motivos de atrito entre comissão e fotógrafo é a falta de clareza sobre o que está incluso. Antes de fechar, vale confirmar por escrito cada um destes pontos."
+        "text": "Cada proposta da Pixi detalha por escrito os pontos abaixo."
       },
       {
         "type": "table",
         "headers": [
           "Item",
-          "Pergunta para fazer ao fotógrafo"
+          "O que a proposta informa"
         ],
         "rows": [
           [
             "Eventos cobertos",
-            "Quais eventos exatamente estão no pacote (turma, colação, festa, ensaio)?"
+            "Eventos do pacote: turma, colação, festa e ensaio"
           ],
           [
             "Equipe no dia",
-            "Quantos fotógrafos estarão presentes em cada evento?"
+            "Número de fotógrafos presentes em cada evento"
           ],
           [
             "Entrega",
-            "O formato é álbum digital, álbum impresso ou ambos?"
+            "Entrega em álbum digital, com opção de álbum impresso"
           ],
           [
             "Prazo",
-            "Em quanto tempo após o evento as fotos ficam disponíveis?"
+            "Prazo de disponibilização das fotos após o evento"
           ],
           [
             "Identificação",
-            "Existe identificação personalizada por aluno na galeria?"
+            "Identificação por aluno na galeria, com reconhecimento facial"
           ]
         ]
       },
@@ -271,11 +255,11 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Vale perguntar como funciona o [Photo Day](/servicos/photo-day/), por exemplo: quantos cenários são montados, quanto tempo leva por turma e como é organizada a fila de alunos para não atrapalhar o funcionamento da escola."
+        "text": "No [Photo Day](/servicos/photo-day/), a Pixi monta os cenários, define o tempo por turma e organiza a fila de alunos para não atrapalhar o funcionamento da escola."
       },
       {
         "type": "h2",
-        "text": "A experiência da Pixi Formaturas com escolas e faculdades"
+        "text": "A atuação da Pixi Formaturas com escolas e faculdades"
       },
       {
         "type": "p",
@@ -283,7 +267,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A equipe leva toda a estrutura até a escola ou local do evento, o que evita deslocamentos extras para a comissão. Em cerimônias formais, a cobertura é discreta e posicionada para não interferir no protocolo — algo que comissões que já passaram por experiências ruins costumam valorizar especialmente."
+        "text": "A equipe leva toda a estrutura até a escola ou local do evento, o que evita deslocamentos extras para a comissão. Em cerimônias formais, a cobertura é discreta e posicionada para não interferir no protocolo."
       },
       {
         "type": "h2",
@@ -291,7 +275,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Se a comissão ainda está reunindo propostas, o próximo passo é conversar com a equipe sobre o formato específico da formatura — número de formandos, eventos previstos e expectativas de entrega. Para complementar essa pesquisa, vale ler também o artigo [O Que Perguntar Antes de Contratar um Fotógrafo de Formatura](/blog/o-que-perguntar-antes-de-contratar-fotografo-de-formatura/), com uma lista pronta de perguntas."
+        "text": "O próximo passo é conversar com a equipe sobre o formato específico da formatura — número de formandos, eventos previstos e expectativas de entrega."
       },
       {
         "type": "p",
@@ -305,11 +289,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "question": "Vale a pena contratar fotógrafos diferentes para cada evento da formatura?",
-        "answer": "Geralmente não compensa, pois dificulta a padronização visual e a organização da entrega final. Contratar uma equipe que cubra todos os eventos costuma facilitar o processo e manter a identidade visual do álbum."
-      },
-      {
-        "question": "Como saber se o fotógrafo tem experiência com cerimônias de colação de grau?",
-        "answer": "Peça para ver registros de colações anteriores e pergunte como a equipe se posiciona durante a cerimônia para não interferir no protocolo. Fotógrafos experientes sabem explicar esse processo com detalhes."
+        "answer": "A Pixi cobre todos os eventos da formatura com a mesma equipe, o que mantém a padronização visual e a organização da entrega final."
       },
       {
         "question": "É possível visitar a escola antes do evento com o fotógrafo?",
@@ -325,6 +305,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Confira dicas práticas para a turma se preparar e garantir fotos de formatura mais bonitas, naturais e marcantes.",
     "category": "Dicas",
     "date": "2025-09-06",
+    "dateModified": "2026-12-04",
     "excerpt": "Dicas práticas para a turma se preparar e garantir fotos de formatura ainda mais bonitas e espontâneas.",
     "coverAlt": "Dicas de fotos de formatura escolar - Pixi Formaturas",
     "content": [
@@ -350,7 +331,7 @@ export const INFO_POSTS: BlogPost[] = [
           "Defina com antecedência o estilo das fotos: mais clássico, mais descontraído ou misto",
           "Combine com a turma um padrão de cores ou peças, sem precisar ser uniforme",
           "Reserve um horário com boa luz natural, se houver [ensaio externo](/servicos/ensaio-personalizado/)",
-          "Avise os alunos sobre o cronograma do dia para reduzir atrasos",
+          "Avise os alunos sobre o cronograma do dia",
           "Separe acessórios que tenham significado para a turma (faixas, broches, itens da escola)",
           "Confirme com a escola os espaços liberados para fotos no dia do evento"
         ]
@@ -452,7 +433,7 @@ export const INFO_POSTS: BlogPost[] = [
     "faq": [
       {
         "question": "É preciso contratar maquiagem e cabelo para as fotos de formatura?",
-        "answer": "Não é obrigatório, mas pode ajudar a deixar a turma mais confiante nas fotos individuais. Caso a turma opte por isso, o ideal é organizar os horários com antecedência para não atrasar a sessão."
+        "answer": "Não é obrigatório, mas pode ajudar a deixar a turma mais confiante nas fotos individuais. Caso a turma opte por isso, os horários são organizados com antecedência."
       },
       {
         "question": "Quanto tempo dura uma sessão de fotos de turma?",
@@ -476,6 +457,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Veja critérios objetivos para identificar bons fotógrafos de formatura em São Paulo, sem depender só de opiniões.",
     "category": "Guia da Comissão",
     "date": "2025-09-09",
+    "dateModified": "2026-12-04",
     "excerpt": "Como identificar os melhores fotógrafos de formatura em São Paulo a partir de critérios objetivos.",
     "coverAlt": "Melhores fotógrafos de formatura em São Paulo - Pixi Formaturas",
     "content": [
@@ -558,14 +540,6 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Como pesquisar referências de forma eficiente"
-      },
-      {
-        "type": "p",
-        "text": "Além de pedir indicações para outras comissões, vale buscar ativamente por exemplos de trabalhos recentes e conversar com escolas que já contrataram o fotógrafo para formaturas anteriores. Para um roteiro mais completo de pesquisa, o artigo [Avaliações de Fotógrafos de Formatura: Como Pesquisar](/blog/avaliacoes-de-fotografos-de-formatura-como-pesquisar/) traz outras fontes úteis."
-      },
-      {
-        "type": "h2",
         "text": "A atuação da Pixi Formaturas em São Paulo e Grande SP"
       },
       {
@@ -599,165 +573,8 @@ export const INFO_POSTS: BlogPost[] = [
         "answer": "A proximidade pode ajudar, mas não é o fator mais importante. O essencial é que o fotógrafo tenha estrutura para se deslocar e experiência com o tipo de evento da sua formatura."
       },
       {
-        "question": "Como saber se um fotógrafo tem experiência real com formaturas em São Paulo?",
-        "answer": "Peça para ver portfólios de eventos recentes realizados na cidade e pergunte sobre escolas ou faculdades já atendidas. Isso ajuda a confirmar familiaridade com a logística local."
-      },
-      {
         "question": "O que muda no atendimento entre escolas públicas e particulares?",
         "answer": "A estrutura disponível na escola pode variar, mas o nível de atenção e organização da cobertura fotográfica deve ser o mesmo. A Pixi Formaturas atende ambos os tipos de instituição com o mesmo padrão de serviço."
-      }
-    ],
-    "relatedService": "colacao-de-grau"
-  },
-  {
-    "slug": "o-que-perguntar-antes-de-contratar-fotografo-de-formatura",
-    "title": "O Que Perguntar Antes de Contratar um Fotógrafo de Formatura",
-    "metaTitle": "O Que Perguntar Antes de Contratar Fotógrafo de Formatura",
-    "metaDescription": "Lista de perguntas essenciais para a comissão de formatura fazer antes de fechar com um fotógrafo. Confira o guia completo da Pixi Formaturas.",
-    "category": "Guia da Comissão",
-    "date": "2025-09-11",
-    "excerpt": "Lista de perguntas essenciais para a comissão fazer antes de fechar com um fotógrafo de formatura.",
-    "coverAlt": "Comissão de formatura entrevistando fotógrafo - Pixi Formaturas",
-    "content": [
-      {
-        "type": "p",
-        "text": "Antes de fechar com um fotógrafo de formatura, a comissão deve perguntar sobre escopo exato do pacote, equipe disponível no dia, prazo de entrega, formato dos arquivos, política para imprevistos e experiência com o tipo específico de evento da turma. Essas perguntas evitam surpresas depois do contrato assinado."
-      },
-      {
-        "type": "p",
-        "text": "Esse cuidado é importante porque a formatura envolve vários eventos em datas diferentes, muitas vezes com meses de intervalo entre eles. Sem alinhamento claro desde o início, é comum a comissão descobrir só na hora que algo combinado verbalmente não estava, de fato, incluso no contrato."
-      },
-      {
-        "type": "h2",
-        "text": "Perguntas sobre o escopo do pacote"
-      },
-      {
-        "type": "p",
-        "text": "O primeiro bloco de perguntas deve deixar claro exatamente o que está contratado — evento por evento."
-      },
-      {
-        "type": "ol",
-        "items": [
-          "Quais eventos estão incluídos: [fotos de turma](/servicos/fotos-de-turma/), [colação de grau](/servicos/colacao-de-grau/), [colação festiva](/servicos/colacao-festiva/), [jantar de gala](/servicos/jantar-baile-de-gala/)?",
-          "O [ensaio personalizado](/servicos/ensaio-personalizado/) está incluso ou é um adicional?",
-          "Existe a opção de [Photo Day](/servicos/photo-day/) com múltiplos cenários no mesmo dia?",
-          "O pacote inclui cobertura de [pré-eventos](/servicos/pre-eventos/), como chá de formatura ou despedidas?",
-          "Quantas horas de cobertura estão previstas para cada evento?"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Perguntas sobre equipe e estrutura no dia"
-      },
-      {
-        "type": "p",
-        "text": "Saber quem estará presente e com que equipamento ajuda a comissão a entender o nível de produção contratado, especialmente em eventos grandes."
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Quantos fotógrafos estarão presentes em cada evento?",
-          "A equipe leva equipamento de iluminação próprio?",
-          "Existem cenários montados especificamente para a escola?",
-          "Há um responsável de contato direto durante o evento, caso surja algum imprevisto?",
-          "Como funciona a cobertura em cerimônias formais, sem interferir no protocolo?"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Perguntas sobre entrega e formato final"
-      },
-      {
-        "type": "p",
-        "text": "Esse é o ponto que mais gera ansiedade na turma depois do evento — todo mundo quer saber quando e como vai receber as fotos."
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Pergunta",
-          "Por que importa"
-        ],
-        "rows": [
-          [
-            "Qual o prazo de entrega após o evento?",
-            "Define a expectativa da turma e evita cobranças sem fundamento"
-          ],
-          [
-            "A entrega é feita por [álbum digital](/servicos/album-digital/), [álbum impresso](/servicos/album-impresso/) ou ambos?",
-            "Impacta o formato final que cada formando vai receber"
-          ],
-          [
-            "A galeria online tem [identificação personalizada](/servicos/identificacao-personalizada/) por aluno?",
-            "Facilita que cada formando encontre suas próprias fotos"
-          ],
-          [
-            "É possível compartilhar a galeria com familiares?",
-            "Importante para quem não pôde estar presente no evento"
-          ],
-          [
-            "Existem [soluções digitais](/servicos/solucoes-digitais/) extras, como vídeos ou recortes para redes sociais?",
-            "Agrega valor ao pacote para quem usa redes sociais"
-          ]
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Perguntas sobre imprevistos e contrato"
-      },
-      {
-        "type": "p",
-        "text": "Eventos ao ar livre, cerimônias com horários apertados e datas que podem mudar fazem parte da realidade de qualquer formatura. Vale entender como o fotógrafo lida com isso."
-      },
-      {
-        "type": "ul",
-        "items": [
-          "O que acontece se o evento for remarcado por motivo de força maior?",
-          "Existe equipamento reserva caso algo falhe durante a cobertura?",
-          "Como funciona o parcelamento para a comissão de formatura?",
-          "O contrato detalha por escrito tudo o que foi conversado verbalmente?"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Como a Pixi Formaturas responde a essas perguntas na prática"
-      },
-      {
-        "type": "p",
-        "text": "Na experiência da Pixi Formaturas, a maioria dessas dúvidas surge logo na primeira conversa com a comissão — e é justamente para isso que o orçamento é sempre personalizado. Cada proposta detalha quais eventos estão cobertos, quantos profissionais estarão presentes e qual o prazo de entrega do [álbum digital](/servicos/album-digital/), normalmente em até 30 dias após o evento."
-      },
-      {
-        "type": "p",
-        "text": "Para cerimônias de [colação de grau](/servicos/colacao-de-grau/), por exemplo, a equipe já está acostumada a se posicionar de forma discreta, sem interferir no protocolo da faculdade ou da escola — um ponto que costuma ser uma das primeiras perguntas das comissões mais experientes."
-      },
-      {
-        "type": "h2",
-        "text": "Como a Pixi Formaturas pode ajudar"
-      },
-      {
-        "type": "p",
-        "text": "Se a comissão está organizando essa lista de perguntas, vale também revisar o checklist completo do artigo [Checklist da Comissão de Formatura para Fotografia](/blog/checklist-da-comissao-de-formatura-para-fotografia/), que reúne outros pontos de planejamento além da contratação do fotógrafo."
-      },
-      {
-        "type": "p",
-        "text": "Para fazer essas perguntas diretamente e já receber uma proposta personalizada, [entre em contato com a Pixi Formaturas](/contato/)."
-      }
-    ],
-    "faq": [
-      {
-        "question": "É necessário ter contrato por escrito com o fotógrafo de formatura?",
-        "answer": "Sim, é recomendável formalizar por escrito tudo o que foi combinado, incluindo eventos cobertos, prazos de entrega e condições de pagamento, para evitar mal-entendidos entre a comissão e o fotógrafo."
-      },
-      {
-        "question": "O que fazer se a data da formatura mudar depois de contratado o fotógrafo?",
-        "answer": "O ideal é avisar a equipe com a maior antecedência possível para verificar disponibilidade na nova data. Esse tipo de situação deve ser tratado com transparência entre as partes."
-      },
-      {
-        "question": "A comissão pode pedir para ver exemplos de entregas anteriores?",
-        "answer": "Sim, e é recomendável fazer isso. Ver galerias e álbuns de formaturas anteriores ajuda a entender o padrão de qualidade e o formato real da entrega."
-      },
-      {
-        "question": "É possível incluir cobertura de pré-eventos, como chá revelação ou despedida de turma?",
-        "answer": "Sim, esse tipo de cobertura pode ser incluído como parte do pacote, dependendo do que a comissão definir junto com o fotógrafo durante o orçamento."
       }
     ],
     "relatedService": "colacao-de-grau"
@@ -769,6 +586,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Saiba qual o melhor momento para a comissão de formatura fechar com o fotógrafo e evitar correria de última hora.",
     "category": "Guia da Comissão",
     "date": "2025-09-13",
+    "dateModified": "2026-12-04",
     "excerpt": "Entenda qual o melhor momento para a comissão de formatura fechar a contratação do fotógrafo.",
     "coverAlt": "Planejamento de formatura com calendário - Pixi Formaturas",
     "content": [
@@ -778,7 +596,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Esse cuidado importa porque a formatura não é um evento único: são vários momentos ao longo do ano, da sessão de fotos de turma até a colação de grau e o baile. Contratar cedo permite que o fotógrafo seja parte do planejamento desde o início, e não apenas um fornecedor chamado em cima da hora."
+        "text": "Esse cuidado importa porque a formatura não é um evento único: são vários momentos ao longo do ano, da sessão de fotos de turma até a colação de grau e o baile. Contratar cedo permite que o fotógrafo participe do planejamento desde o início."
       },
       {
         "type": "h2",
@@ -786,71 +604,16 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Fotógrafos que atendem formaturas costumam ter agendas concentradas em determinados períodos do ano, especialmente no fim do ano letivo e em datas de colação de grau das faculdades. Deixar para o último mês reduz as opções de data e de fornecedores disponíveis."
+        "text": "Fotógrafos que atendem formaturas costumam ter agendas concentradas em determinados períodos do ano, especialmente no fim do ano letivo e em datas de colação de grau das faculdades. Reservar com antecedência amplia as opções de data."
       },
       {
         "type": "ul",
         "items": [
           "Mais opções de datas disponíveis na agenda do fotógrafo",
           "Tempo para planejar [ensaio personalizado](/servicos/ensaio-personalizado/) em locações externas",
-          "Possibilidade de negociar parcelamento facilitado com mais tranquilidade",
+          "Parcelamento facilitado com mais tranquilidade",
           "Tempo para a comissão arrecadar recursos antes da data do evento",
           "Margem para ajustes de cronograma sem pressa de última hora"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Linha do tempo sugerida para a comissão"
-      },
-      {
-        "type": "p",
-        "text": "Não existe uma regra única, mas uma linha do tempo aproximada ajuda a comissão a se organizar ao longo do ano letivo."
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Quando",
-          "O que fazer"
-        ],
-        "rows": [
-          [
-            "6 a 12 meses antes",
-            "Pesquisar fotógrafos, pedir orçamentos e visitar portfólios"
-          ],
-          [
-            "4 a 6 meses antes",
-            "Fechar contrato e definir o escopo (turma, colação, festa, ensaio)"
-          ],
-          [
-            "2 a 3 meses antes",
-            "Definir detalhes do [ensaio personalizado](/servicos/ensaio-personalizado/) ou [Photo Day](/servicos/photo-day/), incluindo locação e cronograma"
-          ],
-          [
-            "1 mês antes",
-            "Confirmar datas, horários e logística com a escola e o fotógrafo"
-          ],
-          [
-            "Semana do evento",
-            "Alinhar últimos detalhes, como roupas, ponto de encontro e horários"
-          ]
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "O que pode dar errado ao deixar para a última hora"
-      },
-      {
-        "type": "p",
-        "text": "Contratar o fotógrafo muito perto da data do evento traz riscos que vão além da disponibilidade de agenda."
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Menos tempo para planejar locações de [ensaio externo](/servicos/ensaio-personalizado/)",
-          "Dificuldade para encaixar todos os eventos da formatura (turma, colação, festa) com o mesmo fotógrafo",
-          "Pressão financeira maior, sem tempo para parcelar com folga",
-          "Risco de não conseguir a data desejada para o [Photo Day](/servicos/photo-day/)",
-          "Menos tempo para a comissão revisar contratos com calma"
         ]
       },
       {
@@ -871,11 +634,37 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Se a sua turma ainda está no início do planejamento, vale também revisar o artigo [Checklist da Comissão de Formatura para Fotografia](/blog/checklist-da-comissao-de-formatura-para-fotografia/), que ajuda a organizar todas as etapas, não só a contratação do fotógrafo."
+        "text": "Conheça também os [serviços de fotografia de formatura para a comissão](/blog/checklist-da-comissao-de-formatura-para-fotografia/)."
       },
       {
         "type": "p",
         "text": "Para garantir a data ideal e começar o planejamento com antecedência, [entre em contato com a Pixi Formaturas](/contato/) e conte em que fase do planejamento a turma está."
+      },
+      {
+        "type": "h2",
+        "text": "Serviços da Pixi Formaturas para a sua turma"
+      },
+      {
+        "type": "p",
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, em São Paulo, ABC e Grande SP. Conheça os serviços:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "[Fotos de Turma](/servicos/fotos-de-turma/): ensaio fotográfico da turma em locações internas ou externas.",
+          "[Photo Day](/servicos/photo-day/): um dia dedicado à turma, com diferentes cenários, looks e poses.",
+          "[Ensaio Personalizado](/servicos/ensaio-personalizado/): conceito e locação definidos junto à comissão.",
+          "[Pré-Eventos](/servicos/pre-eventos/): cobertura de chá de turma, encontros da comissão e celebrações.",
+          "[Colação de Grau](/servicos/colacao-de-grau/): cobertura fotográfica da cerimônia oficial.",
+          "[Colação Festiva](/servicos/colacao-festiva/) e [Jantar e Baile de Gala](/servicos/jantar-baile-de-gala/): registro da festa de formatura.",
+          "[Filmagem de Formatura](/servicos/filmagem-formatura/): complemento da fotografia, com vídeo de melhores momentos.",
+          "[Identificação Personalizada](/servicos/identificacao-personalizada/): reconhecimento facial para cada aluno encontrar suas fotos.",
+          "[Álbum Impresso](/servicos/album-impresso/): álbum físico personalizado por turma."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento. [Solicite seu orçamento](/contato/)."
       }
     ],
     "faq": [
@@ -885,7 +674,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "question": "O que fazer se a comissão só se organizou poucos meses antes do evento?",
-        "answer": "Ainda é possível conseguir um bom atendimento, mas as opções de data podem ser mais limitadas. O ideal é entrar em contato o quanto antes para verificar disponibilidade."
+        "answer": "Ainda é possível conseguir atendimento, mas as opções de data podem ser mais limitadas. Entre em contato o quanto antes para verificar disponibilidade."
       },
       {
         "question": "A data da colação de grau pode mudar depois de contratado o fotógrafo?",
@@ -1059,6 +848,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Passo a passo para a comissão organizar um Photo Day de sucesso, com múltiplos cenários e estilos de fotos. Confira o guia completo da Pixi Formaturas.",
     "category": "Dicas",
     "date": "2025-09-18",
+    "dateModified": "2026-12-04",
     "excerpt": "Passo a passo para a comissão organizar um Photo Day de sucesso, com múltiplos cenários e estilos.",
     "coverAlt": "Organização de Photo Day de formatura - Pixi Formaturas",
     "content": [
@@ -1112,15 +902,15 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A escola precisa estar ciente de quais espaços serão usados, em que horários, e se haverá necessidade de liberar salas, pátios ou quadras durante parte do dia. Esse alinhamento prévio evita conflitos com aulas e outras atividades programadas."
+        "text": "A escola precisa estar ciente de quais espaços serão usados, em que horários, e se haverá necessidade de liberar salas, pátios ou quadras durante parte do dia. Esse alinhamento prévio organiza o dia junto às aulas e outras atividades programadas."
       },
       {
         "type": "h2",
-        "text": "Passo 4: comparar Photo Day com outros formatos"
+        "text": "Passo 4: conhecer os formatos de cobertura"
       },
       {
         "type": "p",
-        "text": "Antes de decidir pelo Photo Day, vale comparar esse formato com outras opções de cobertura, já que cada uma atende a um objetivo diferente."
+        "text": "O Photo Day é um entre vários formatos de cobertura, e cada um atende a um objetivo diferente."
       },
       {
         "type": "table",
@@ -1153,7 +943,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Com tudo definido, falta avisar a turma sobre o que esperar do dia: horários, sugestões de roupa por cenário e pontos de encontro. Uma comunicação clara evita atrasos e garante que todos cheguem preparados."
+        "text": "Com tudo definido, falta avisar a turma sobre o que esperar do dia: horários, sugestões de roupa por cenário e pontos de encontro. Uma comunicação clara garante que todos cheguem preparados."
       },
       {
         "type": "ul",
@@ -1162,7 +952,7 @@ export const INFO_POSTS: BlogPost[] = [
           "Sugira looks adequados para cada cenário",
           "Informe o ponto de encontro e horário de chegada de cada turma",
           "Avise sobre a possibilidade de fotos espontâneas ao longo do dia",
-          "Reforce a importância da pontualidade para não atrasar as turmas seguintes"
+          "Reforce a importância da pontualidade com as turmas seguintes"
         ]
       },
       {
@@ -1183,7 +973,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Para complementar o planejamento, vale conferir o artigo [Checklist da Comissão de Formatura para Fotografia](/blog/checklist-da-comissao-de-formatura-para-fotografia/), que ajuda a organizar todas as etapas antes do grande dia."
+        "text": "Conheça também os [serviços de fotografia de formatura para a comissão](/blog/checklist-da-comissao-de-formatura-para-fotografia/)."
       },
       {
         "type": "p",
@@ -1235,7 +1025,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Esse cuidado importa porque as roupas aparecem em praticamente todas as fotos do álbum — e combinações malfeitas ou fora de contexto chamam atenção nas imagens para sempre. Um planejamento simples de looks por evento já resolve a maior parte dos problemas."
+        "text": "Esse cuidado importa porque as roupas aparecem em praticamente todas as fotos do álbum — e combinações malfeitas ou fora de contexto chamam atenção nas imagens para sempre. Um planejamento simples de looks por evento já resolve a maior parte das dúvidas."
       },
       {
         "type": "h2",
@@ -1376,6 +1166,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Entenda como funciona a entrega do álbum digital de formatura, da organização das fotos à galeria online. Confira o guia completo da Pixi Formaturas.",
     "category": "Entrega e Tecnologia",
     "date": "2025-09-23",
+    "dateModified": "2026-12-04",
     "excerpt": "Entenda como funciona a entrega do álbum digital de formatura, da organização à galeria online.",
     "coverAlt": "Álbum digital de formatura explicado - Pixi Formaturas",
     "content": [
@@ -1385,7 +1176,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Esse formato resolve um problema antigo das formaturas: a dificuldade de distribuir centenas ou milhares de fotos para dezenas de formandos. Com a galeria online, cada pessoa acessa diretamente as fotos em que aparece, e a comissão não precisa fazer esse trabalho manualmente."
+        "text": "Esse formato facilita a distribuição de centenas ou milhares de fotos para dezenas de formandos. Com a galeria online, cada pessoa acessa diretamente as fotos em que aparece, e a comissão não precisa fazer esse trabalho manualmente."
       },
       {
         "type": "h2",
@@ -1496,7 +1287,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Se a sua comissão quer entender melhor como funcionaria a entrega digital para a sua turma, [entre em contato com a Pixi Formaturas](/contato/) e tire suas dúvidas sobre prazos e formatos."
+        "text": "O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. Se a sua comissão quer entender melhor como funcionaria a entrega digital para a sua turma, [entre em contato com a Pixi Formaturas](/contato/) e tire suas dúvidas sobre prazos e formatos."
       }
     ],
     "faq": [
@@ -1526,6 +1317,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Veja como o reconhecimento facial facilita o acesso de cada aluno às suas fotos de formatura na galeria online. Confira o guia completo da Pixi Formaturas.",
     "category": "Entrega e Tecnologia",
     "date": "2025-09-25",
+    "dateModified": "2026-12-04",
     "excerpt": "Veja como o reconhecimento facial facilita o acesso de cada aluno às suas fotos de formatura.",
     "coverAlt": "Reconhecimento facial em fotos de formatura - Pixi Formaturas",
     "content": [
@@ -1535,7 +1327,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Para a comissão de formatura, isso resolve um problema real: turmas grandes geram acervos enormes, e sem essa filtragem cada família perderia horas garimpando fotos em pastas compartilhadas. Com o reconhecimento facial, a entrega fica mais rápida, mais organizada e cada formando se sente realmente contemplado pelo material."
+        "text": "Para a comissão de formatura, isso simplifica o acesso: turmas grandes geram acervos enormes, e a filtragem entrega a cada família as próprias fotos, sem busca manual. Com o reconhecimento facial, a entrega fica mais rápida, mais organizada e cada formando se sente realmente contemplado pelo material."
       },
       {
         "type": "h2",
@@ -1558,7 +1350,7 @@ export const INFO_POSTS: BlogPost[] = [
         "items": [
           "Cada aluno encontra suas fotos em segundos, sem rolar centenas de imagens.",
           "Pais e familiares conseguem acessar o material com o mesmo link, facilitando a compra de álbuns.",
-          "Reduz reclamações de \"não encontrei minhas fotos\" para a comissão.",
+          "Facilita para cada aluno encontrar as próprias fotos.",
           "Funciona em celular, tablet ou computador, sem necessidade de aplicativo.",
           "Aumenta o engajamento da turma com a galeria, já que o acesso é simples e rápido.",
           "Ajuda a identificar fotos de momentos espontâneos que o próprio aluno nem percebeu que foram registrados."
@@ -1574,7 +1366,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Vale sempre confirmar com o fornecedor contratado como esses dados são tratados e por quanto tempo a galeria fica disponível. Esse é um dos pontos que devem constar no [checklist da comissão de formatura](/blog/checklist-da-comissao-de-formatura-para-fotografia/) antes de fechar o serviço."
+        "text": "Vale sempre confirmar com o fornecedor contratado como esses dados são tratados e por quanto tempo a galeria fica disponível. Conheça também os [serviços de fotografia de formatura para a comissão](/blog/checklist-da-comissao-de-formatura-para-fotografia/)."
       },
       {
         "type": "h2",
@@ -1592,11 +1384,6 @@ export const INFO_POSTS: BlogPost[] = [
             "Tempo para encontrar fotos",
             "Pode levar horas em turmas grandes",
             "Segundos por aluno"
-          ],
-          [
-            "Risco de fotos \"perdidas\"",
-            "Alto, depende de quem organiza pastas",
-            "Baixo, sistema varre todo o acervo"
           ],
           [
             "Engajamento da turma com a galeria",
@@ -1633,7 +1420,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Se a comissão da sua turma está avaliando fornecedores e quer entender como o reconhecimento facial se encaixa no pacote de fotos da formatura, fale com a equipe da Pixi Formaturas. Vamos explicar como a galeria funciona, os prazos de entrega e montar uma proposta sob medida — [solicite seu orçamento personalizado](/contato/) e tire todas as dúvidas com quem já implementou essa tecnologia em centenas de formaturas em São Paulo."
+        "text": "Se a comissão da sua turma está avaliando fornecedores e quer entender como o reconhecimento facial se encaixa no pacote de fotos da formatura, fale com a equipe da Pixi Formaturas. Vamos explicar como a galeria funciona, os prazos de entrega e montar uma proposta sob medida — [solicite seu orçamento personalizado](/contato/) e tire todas as dúvidas com quem atua com formaturas em São Paulo desde 2015."
       }
     ],
     "faq": [
@@ -1658,169 +1445,58 @@ export const INFO_POSTS: BlogPost[] = [
   },
   {
     "slug": "checklist-da-comissao-de-formatura-para-fotografia",
-    "title": "Checklist da Comissão de Formatura para a Fotografia",
-    "metaTitle": "Checklist da Comissão de Formatura para a Fotografia",
-    "metaDescription": "Checklist completo para a comissão organizar a cobertura fotográfica da formatura do início ao fim. Confira o guia completo da Pixi Formaturas.",
+    "title": "Fotografia de Formatura: Serviços para a Comissão",
+    "metaTitle": "Fotografia de Formatura: Serviços para a Comissão",
+    "metaDescription": "Conheça os serviços de fotografia de formatura da Pixi para a turma: fotos de turma, colação de grau, baile, ensaios e Photo Day em São Paulo.",
     "category": "Guia da Comissão",
     "date": "2025-09-27",
-    "excerpt": "Um checklist completo para a comissão organizar tudo relacionado à cobertura fotográfica da formatura.",
-    "coverAlt": "Checklist da comissão de formatura - Pixi Formaturas",
+    "dateModified": "2026-12-04",
+    "excerpt": "Os serviços de fotografia da Pixi Formaturas para cada momento da formatura.",
+    "coverAlt": "Fotografia de formatura para a comissão - Pixi Formaturas",
     "content": [
       {
         "type": "p",
-        "text": "Para organizar a fotografia da formatura sem sustos, a comissão precisa cuidar de cinco frentes: definir os momentos que serão registrados, fechar o fornecedor com antecedência, alinhar horários com a escola ou buffet, preparar a lista de fotos especiais e combinar como será a entrega do material para a turma."
-      },
-      {
-        "type": "p",
-        "text": "Esse planejamento evita o cenário mais comum de frustração: lembrar da fotografia faltando poucas semanas para o evento, quando os bons fornecedores já têm a agenda cheia e não sobra tempo para alinhar detalhes como ensaio externo, photo day ou cobertura da cerimônia oficial."
+        "text": "A Pixi Formaturas registra os momentos da formatura da turma, dos ensaios à festa. Cada orçamento é montado de forma personalizada, conforme a escola, a turma e os eventos escolhidos."
       },
       {
         "type": "h2",
-        "text": "1. Defina o que precisa ser fotografado"
+        "text": "Serviços da Pixi Formaturas para a sua turma"
       },
       {
         "type": "p",
-        "text": "Antes de procurar fornecedores, a comissão deve mapear todos os momentos da formatura que terão registro fotográfico. Isso muda completamente o orçamento e o tipo de equipe necessária."
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, em São Paulo, ABC e Grande SP. Conheça os serviços:"
       },
       {
         "type": "ul",
         "items": [
-          "Fotos de turma no ambiente escolar",
-          "Colação de grau oficial (auditório, igreja ou espaço da faculdade)",
-          "Colação festiva ou baile de gala",
-          "Jantar de gala com os formandos e familiares",
-          "Ensaio externo ou personalizado em locação",
-          "Pré-eventos (chá de formatura, day use, confraternizações)",
-          "Photo Day exclusivo para retratos individuais e de grupo"
+          "[Fotos de Turma](/servicos/fotos-de-turma/): ensaio fotográfico da turma em locações internas ou externas.",
+          "[Photo Day](/servicos/photo-day/): um dia dedicado à turma, com diferentes cenários, looks e poses.",
+          "[Ensaio Personalizado](/servicos/ensaio-personalizado/): conceito e locação definidos junto à comissão.",
+          "[Pré-Eventos](/servicos/pre-eventos/): cobertura de chá de turma, encontros da comissão e celebrações.",
+          "[Colação de Grau](/servicos/colacao-de-grau/): cobertura fotográfica da cerimônia oficial.",
+          "[Colação Festiva](/servicos/colacao-festiva/) e [Jantar e Baile de Gala](/servicos/jantar-baile-de-gala/): registro da festa de formatura.",
+          "[Filmagem de Formatura](/servicos/filmagem-formatura/): complemento da fotografia, com vídeo de melhores momentos.",
+          "[Identificação Personalizada](/servicos/identificacao-personalizada/): reconhecimento facial para cada aluno encontrar suas fotos.",
+          "[Álbum Impresso](/servicos/album-impresso/): álbum físico personalizado por turma."
         ]
       },
       {
-        "type": "h2",
-        "text": "2. Cronograma: quando contratar cada serviço"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Momento da formatura",
-          "Quando contratar",
-          "Serviço relacionado"
-        ],
-        "rows": [
-          [
-            "Fotos de turma",
-            "3 a 6 meses antes",
-            "/servicos/fotos-de-turma/"
-          ],
-          [
-            "Ensaio externo/personalizado",
-            "2 a 4 meses antes",
-            "/servicos/ensaio-personalizado/"
-          ],
-          [
-            "Pré-eventos",
-            "1 a 2 meses antes",
-            "/servicos/pre-eventos/"
-          ],
-          [
-            "Colação de grau",
-            "3 a 6 meses antes",
-            "/servicos/colacao-de-grau/"
-          ],
-          [
-            "Colação festiva / baile",
-            "2 a 4 meses antes",
-            "/servicos/colacao-festiva/"
-          ],
-          [
-            "Jantar de gala",
-            "1 a 3 meses antes",
-            "/servicos/jantar-baile-de-gala/"
-          ]
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "3. Alinhamento com a escola, faculdade ou buffet"
-      },
-      {
         "type": "p",
-        "text": "Cerimônias oficiais, como a colação de grau, costumam ter protocolo rígido: posições demarcadas para fotógrafos, horários de entrada e saída, e regras sobre flash ou deslocamento durante a entrega de diplomas. A comissão deve confirmar esses pontos com a instituição e repassar ao fotógrafo antes do evento."
-      },
-      {
-        "type": "p",
-        "text": "Em locais como buffets e espaços de festa, vale verificar também se existe restrição de horário para montagem de equipamentos, já que coberturas de jantar de gala costumam exigir iluminação adicional."
-      },
-      {
-        "type": "h2",
-        "text": "4. Lista de fotos especiais (não deixe para depois)"
-      },
-      {
-        "type": "p",
-        "text": "Toda turma tem pedidos específicos: foto com o paraninfo, foto com professores homenageados, foto da mesa diretora, foto com os pais no momento da entrega do diploma. Esses pedidos precisam ser organizados em uma lista entregue ao fotógrafo com antecedência, porque durante o evento não há tempo de improvisar."
-      },
-      {
-        "type": "ol",
-        "items": [
-          "Fotos com paraninfo, patronos e professores homenageados",
-          "Foto oficial de cada formando recebendo o diploma",
-          "Foto em grupo de toda a turma",
-          "Fotos com familiares no momento da colação",
-          "Registros de bastidores (preparação, making of)",
-          "Fotos espontâneas da festa/baile"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "5. Como funciona a experiência com a Pixi Formaturas"
-      },
-      {
-        "type": "p",
-        "text": "Atuando desde 2015 com formaturas em São Paulo e Grande SP, a Pixi Formaturas costuma sugerir uma reunião de alinhamento entre a comissão e a equipe de produção pelo menos um mês antes do evento. Nessa conversa são definidos os horários, a lista de fotos especiais e o roteiro da cerimônia."
-      },
-      {
-        "type": "p",
-        "text": "A equipe leva toda a estrutura de equipamentos até a escola ou locação, seja para [Fotos de Turma](/servicos/fotos-de-turma/), para a [Colação de Grau](/servicos/colacao-de-grau/) com cobertura discreta do protocolo, ou para o [Photo Day Exclusivo](/servicos/photo-day/) com retratos individuais organizados por horário marcado, evitando filas e correria no dia."
-      },
-      {
-        "type": "h2",
-        "text": "Itens finais do checklist antes do grande dia"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Confirmar contrato e horários com o fornecedor de fotografia uma semana antes",
-          "Repassar a lista de fotos especiais e nomes de homenageados",
-          "Definir quem será o ponto de contato da comissão no dia do evento",
-          "Confirmar local de chegada e estacionamento da equipe técnica",
-          "Combinar prazo e formato de entrega do [Álbum Digital](/servicos/album-digital/)",
-          "Avisar a turma sobre como acessar a galeria de fotos depois do evento"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Como a Pixi Formaturas pode ajudar"
-      },
-      {
-        "type": "p",
-        "text": "Se a sua comissão está montando esse planejamento agora, vale conferir também o [checklist do que perguntar antes de contratar um fotógrafo de formatura](/blog/o-que-perguntar-antes-de-contratar-fotografo-de-formatura/), que complementa este guia. A equipe da Pixi Formaturas pode ajudar a montar o cronograma completo da sua turma — [entre em contato e solicite uma proposta personalizada](/contato/) para alinhar todas as etapas da formatura."
+        "text": "O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento. [Solicite seu orçamento](/contato/)."
       }
     ],
     "faq": [
       {
-        "question": "Com quanto tempo de antecedência a comissão deve contratar o fotógrafo?",
-        "answer": "O ideal é fechar o serviço de 3 a 6 meses antes do evento, principalmente para datas de colação de grau, que costumam ser concentradas em determinados meses do ano e lotam a agenda dos fornecedores mais cedo."
+        "question": "Quais regiões a Pixi Formaturas atende?",
+        "answer": "São Paulo, ABC Paulista e Grande SP. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento."
       },
       {
-        "question": "Quem deve fazer a lista de fotos especiais?",
-        "answer": "A comissão de formatura, em conjunto com a coordenação da escola ou faculdade, já que são eles que sabem quem são os homenageados, paraninfos e momentos protocolares que precisam de registro garantido."
+        "question": "Posso contratar só o álbum digital?",
+        "answer": "Não. O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente."
       },
       {
-        "question": "É possível contratar apenas parte dos serviços, como só o ensaio externo?",
-        "answer": "Sim. Cada serviço pode ser contratado separadamente conforme a necessidade da turma, e o orçamento é sempre montado de forma personalizada considerando os momentos escolhidos."
-      },
-      {
-        "question": "O que fazer se a escola tiver restrições durante a cerimônia oficial?",
-        "answer": "Repasse essas regras ao fotógrafo com antecedência. Fotógrafos experientes em colação de grau sabem se posicionar de forma discreta, sem interferir no protocolo da cerimônia."
+        "question": "Como solicitar um orçamento?",
+        "answer": "Pelo WhatsApp ou pelo formulário do site, informando a turma, os eventos e a data prevista."
       }
     ],
     "relatedService": "pre-eventos"
@@ -1973,6 +1649,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Como funciona a cobertura fotográfica para formaturas do 3º ano do Ensino Médio em São Paulo. Confira o guia completo da Pixi Formaturas.",
     "category": "Segmentos",
     "date": "2025-10-02",
+    "dateModified": "2026-12-04",
     "excerpt": "Como funciona a cobertura fotográfica para formaturas do 3º ano do Ensino Médio.",
     "coverAlt": "Fotografia de formatura do Ensino Médio - Pixi Formaturas",
     "content": [
@@ -2088,7 +1765,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Se a comissão da sua turma está organizando o calendário de eventos do ano de formatura, vale revisar também o [checklist da comissão de formatura para a fotografia](/blog/checklist-da-comissao-de-formatura-para-fotografia/). A equipe da Pixi Formaturas pode montar uma proposta que cubra todas as etapas do ano — [entre em contato para solicitar um orçamento personalizado](/contato/) e planeje com antecedência."
+        "text": "Conheça também os [serviços de fotografia de formatura para a comissão](/blog/checklist-da-comissao-de-formatura-para-fotografia/). A equipe da Pixi Formaturas pode montar uma proposta que cubra todas as etapas do ano — [entre em contato para solicitar um orçamento personalizado](/contato/) e planeje com antecedência."
       }
     ],
     "faq": [
@@ -2098,7 +1775,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "question": "É possível contratar só a cobertura do baile, sem as fotos de turma?",
-        "answer": "Sim, cada serviço pode ser contratado separadamente. Mas muitas comissões preferem um pacote completo porque garante consistência visual e facilita a negociação de um orçamento personalizado para todo o ano."
+        "answer": "Sim, cada serviço pode ser contratado separadamente. Mas muitas comissões preferem um pacote completo porque garante consistência visual e reúne todo o ano em um orçamento personalizado."
       },
       {
         "question": "Como funciona a cobertura durante a cerimônia de colação de grau?",
@@ -2118,6 +1795,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Como funciona a fotografia de formatura para turmas de faculdade e universidade em São Paulo. Confira o guia completo da Pixi Formaturas.",
     "category": "Segmentos",
     "date": "2025-10-04",
+    "dateModified": "2026-12-04",
     "excerpt": "Como funciona a fotografia de formatura para turmas de faculdade e universidade.",
     "coverAlt": "Fotografia de formatura universitária - Pixi Formaturas",
     "content": [
@@ -2239,11 +1917,11 @@ export const INFO_POSTS: BlogPost[] = [
     "faq": [
       {
         "question": "O fotógrafo precisa de autorização da faculdade para cobrir a colação de grau?",
-        "answer": "Em muitos casos sim, principalmente em auditórios com normas de acesso restritas. A comissão de formandos costuma ser responsável por verificar essa autorização junto à instituição e repassar as regras ao fotógrafo."
+        "answer": "Em muitos casos sim, principalmente em auditórios com normas de acesso restritas. A autorização junto à instituição costuma ser solicitada pela comissão de formandos, que repassa as regras à equipe de fotografia."
       },
       {
         "question": "Vale a pena contratar fotógrafo separado para a colação de grau e para a festa?",
-        "answer": "É possível contratar separadamente, mas muitas turmas preferem um pacote único, já que garante uma narrativa visual coesa entre a cerimônia oficial e a festa, além de facilitar a negociação do orçamento."
+        "answer": "É possível contratar separadamente, mas muitas turmas preferem um pacote único, já que garante uma narrativa visual coesa entre a cerimônia oficial e a festa, além de reunir tudo em um só orçamento."
       },
       {
         "question": "Posso usar fotos do ensaio com beca antes da formatura para convites?",
@@ -2407,12 +2085,13 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Entenda o prazo de entrega das fotos de formatura e como funciona o processo até a galeria digital. Confira o guia completo da Pixi Formaturas.",
     "category": "Entrega e Tecnologia",
     "date": "2025-10-09",
+    "dateModified": "2026-12-04",
     "excerpt": "Entenda o prazo de entrega das fotos de formatura e como funciona o processo até a galeria digital.",
     "coverAlt": "Prazo de entrega de fotos de formatura - Pixi Formaturas",
     "content": [
       {
         "type": "p",
-        "text": "O prazo de entrega das fotos de formatura costuma variar entre 15 e 30 dias após o evento, dependendo do volume de fotos capturadas, do número de fotógrafos envolvidos e da complexidade da edição. Eventos maiores, com cobertura de vários momentos (colação, baile, jantar), naturalmente levam mais tempo de processamento do que uma sessão simples de fotos de turma."
+        "text": "Na Pixi Formaturas, as fotos tratadas são entregues em até 30 dias corridos após o evento."
       },
       {
         "type": "p",
@@ -2424,7 +2103,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Depois do clique, as fotos passam por um processo de seleção, edição e organização antes de chegarem à turma. Esse trabalho é o que garante qualidade no resultado final — cores ajustadas, enquadramentos selecionados e remoção de fotos repetidas ou com problemas técnicos."
+        "text": "Depois do clique, as fotos passam por um processo de seleção, edição e organização antes de chegarem à turma. Esse trabalho é o que garante qualidade no resultado final — cores ajustadas, enquadramentos selecionados e curadoria das melhores fotos."
       },
       {
         "type": "ol",
@@ -2502,7 +2181,7 @@ export const INFO_POSTS: BlogPost[] = [
         "type": "ul",
         "items": [
           "Mantenha um canal de contato direto com o fotógrafo ou produtora",
-          "Confirme no contrato qual é o prazo previsto de entrega",
+          "Confirme qual é o prazo previsto de entrega",
           "Pergunte se a entrega será feita em lote único ou por etapas",
           "Combine quem da comissão será o responsável por divulgar o link da galeria",
           "Verifique por quanto tempo a galeria ficará disponível para acesso"
@@ -2538,299 +2217,13 @@ export const INFO_POSTS: BlogPost[] = [
     "relatedService": "album-digital"
   },
   {
-    "slug": "avaliacoes-de-fotografos-de-formatura-como-pesquisar",
-    "title": "Avaliações de Fotógrafos de Formatura: Como Pesquisar",
-    "metaTitle": "Avaliações de Fotógrafos de Formatura: Como Pesquisar",
-    "metaDescription": "Dicas para pesquisar avaliações e recomendações de fotógrafos de formatura antes de contratar. Confira o guia completo da Pixi Formaturas.",
-    "category": "Guia da Comissão",
-    "date": "2025-10-11",
-    "excerpt": "Dicas para pesquisar avaliações e recomendações de fotógrafos de formatura antes de contratar.",
-    "coverAlt": "Avaliações de fotógrafos de formatura - Pixi Formaturas",
-    "content": [
-      {
-        "type": "p",
-        "text": "Para pesquisar avaliações de fotógrafos de formatura de forma eficiente, vale combinar três fontes: avaliações online (Google, redes sociais), portfólio de trabalhos anteriores em formaturas semelhantes à sua, e indicações de outras comissões que já contrataram o serviço. Nenhuma fonte sozinha conta a história completa."
-      },
-      {
-        "type": "p",
-        "text": "Esse cuidado é importante porque a fotografia de formatura é um serviço que não tem \"segunda chance\": se o fornecedor não entregar o esperado no dia do evento, não há como refazer a colação de grau ou o baile. Por isso, pesquisar avaliações antes de fechar contrato reduz bastante o risco de frustração."
-      },
-      {
-        "type": "h2",
-        "text": "Onde procurar avaliações confiáveis"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Avaliações no Google Meu Negócio do fornecedor",
-          "Comentários e marcações em posts de redes sociais",
-          "Grupos de WhatsApp ou Facebook de comissões de formatura",
-          "Indicações diretas de escolas que já trabalharam com o fornecedor",
-          "Portfólio com trabalhos de formaturas similares (mesmo segmento: infantil, médio, faculdade)",
-          "Depoimentos em vídeo de turmas anteriores, quando disponíveis"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "O que observar além da nota (estrelas)"
-      },
-      {
-        "type": "p",
-        "text": "Uma avaliação com nota alta não conta toda a história. É importante ler o conteúdo dos comentários, prestando atenção em pontos recorrentes — tanto positivos quanto negativos."
-      },
-      {
-        "type": "table",
-        "headers": [
-          "O que observar",
-          "Por que importa"
-        ],
-        "rows": [
-          [
-            "Comentários sobre prazo de entrega",
-            "Indica se o fornecedor cumpre o que promete em relação ao álbum digital"
-          ],
-          [
-            "Comentários sobre o dia do evento",
-            "Mostra como a equipe se comporta durante a cerimônia"
-          ],
-          [
-            "Menções a comunicação/atendimento",
-            "Reflete como será o relacionamento durante o planejamento"
-          ],
-          [
-            "Avaliações de escolas (não só de famílias)",
-            "Escolas costumam ter visão mais ampla da organização do fornecedor"
-          ],
-          [
-            "Respostas do fornecedor às avaliações",
-            "Mostra como ele lida com feedbacks, inclusive críticas"
-          ]
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Perguntas para fazer a quem já contratou"
-      },
-      {
-        "type": "p",
-        "text": "Se a comissão conseguir falar com alguém de uma turma anterior que já usou o serviço, algumas perguntas ajudam a entender a experiência real, além do que está escrito nas avaliações:"
-      },
-      {
-        "type": "ol",
-        "items": [
-          "O fornecedor chegou no horário combinado?",
-          "A equipe seguiu o roteiro combinado com a comissão?",
-          "As fotos chegaram no prazo prometido?",
-          "Como foi o atendimento em caso de imprevistos?",
-          "A qualidade das fotos correspondeu às expectativas?",
-          "Vocês recontratariam para outro evento?"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Como avaliar o histórico da Pixi Formaturas"
-      },
-      {
-        "type": "p",
-        "text": "A Pixi Formaturas atua desde 2015 cobrindo formaturas em São Paulo e Grande SP, atendendo escolas públicas e particulares, faculdades e universidades. Esse histórico permite que a comissão converse com escolas de diferentes regiões — Zona Sul, Zona Norte, Zona Leste, Zona Oeste, ABC Paulista, Guarulhos, Osasco — sobre experiências anteriores."
-      },
-      {
-        "type": "p",
-        "text": "Ao pesquisar, a comissão pode pedir exemplos de trabalhos recentes em [Fotos de Turma](/servicos/fotos-de-turma/), [Colação de Grau](/servicos/colacao-de-grau/) e [Colação Festiva](/servicos/colacao-festiva/) — assim é possível avaliar não só a qualidade técnica, mas também como a equipe se posiciona durante cerimônias com protocolo."
-      },
-      {
-        "type": "h2",
-        "text": "Sinais de alerta na hora de avaliar um fornecedor"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Ausência total de avaliações ou portfólio público",
-          "Promessas de prazo muito mais curtas que a média do mercado, sem explicação",
-          "Falta de clareza sobre como funciona a entrega das fotos",
-          "Resistência em mostrar trabalhos anteriores de eventos parecidos",
-          "Comunicação lenta ou confusa já durante o orçamento"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Como a Pixi Formaturas pode ajudar"
-      },
-      {
-        "type": "p",
-        "text": "Para complementar essa pesquisa, vale também ler o artigo sobre [erros comuns ao contratar um fotógrafo de formatura](/blog/erros-comuns-ao-contratar-fotografo-de-formatura/), que ajuda a comissão a identificar pontos de atenção além das avaliações. Se quiser conhecer o trabalho da Pixi Formaturas e tirar dúvidas diretamente com a equipe, [entre em contato e solicite um orçamento personalizado](/contato/)."
-      }
-    ],
-    "faq": [
-      {
-        "question": "Onde encontrar avaliações reais de fotógrafos de formatura?",
-        "answer": "As principais fontes são o Google Meu Negócio do fornecedor, redes sociais com marcações de turmas anteriores e indicações diretas de escolas ou comissões que já contrataram o serviço."
-      },
-      {
-        "question": "Vale a pena confiar apenas na nota de avaliação (estrelas)?",
-        "answer": "Não. É mais importante ler o conteúdo dos comentários, observando pontos recorrentes sobre prazo de entrega, comunicação e comportamento da equipe no dia do evento."
-      },
-      {
-        "question": "Como saber se o portfólio do fotógrafo é compatível com a minha formatura?",
-        "answer": "Peça exemplos de trabalhos em formaturas do mesmo segmento (infantil, ensino médio ou faculdade) e do mesmo tipo de evento (colação de grau, baile, ensaio externo) que a sua turma planeja realizar."
-      },
-      {
-        "question": "É um problema o fornecedor não ter avaliações de quem morou longe da escola?",
-        "answer": "Não necessariamente. O mais relevante é que o fornecedor tenha experiência com o tipo de evento e protocolo da sua formatura, independentemente da localização exata das avaliações disponíveis."
-      }
-    ],
-    "relatedService": "fotos-de-turma"
-  },
-  {
-    "slug": "erros-comuns-ao-contratar-fotografo-de-formatura",
-    "title": "Erros Comuns ao Contratar um Fotógrafo de Formatura",
-    "metaTitle": "Erros Comuns ao Contratar um Fotógrafo de Formatura",
-    "metaDescription": "Conheça os erros mais comuns das comissões na contratação do fotógrafo de formatura e como evitá-los. Confira o guia completo da Pixi Formaturas.",
-    "category": "Guia da Comissão",
-    "date": "2025-10-14",
-    "excerpt": "Conheça os erros mais comuns das comissões de formatura na hora de contratar o fotógrafo e como evitá-los.",
-    "coverAlt": "Erros ao contratar fotógrafo de formatura - Pixi Formaturas",
-    "content": [
-      {
-        "type": "p",
-        "text": "Os erros mais comuns ao contratar um fotógrafo de formatura são: deixar a contratação para a última hora, não alinhar o roteiro do evento com antecedência, não confirmar como funciona a entrega das fotos, e escolher o fornecedor olhando apenas para o valor, sem avaliar experiência com o tipo de cerimônia da turma."
-      },
-      {
-        "type": "p",
-        "text": "Esses erros geram problemas que não têm conserto depois: fotógrafo despreparado para o protocolo da colação de grau, fotos que demoram meses para chegar, ou cobertura incompleta porque ninguém combinou os momentos importantes. Identificar esses pontos antes de fechar contrato evita decepção no dia mais aguardado da turma."
-      },
-      {
-        "type": "h2",
-        "text": "Erro 1: deixar para contratar em cima da hora"
-      },
-      {
-        "type": "p",
-        "text": "Datas de colação de grau e baile costumam se concentrar em determinados períodos do ano, e os fornecedores mais procurados fecham a agenda com meses de antecedência. Comissões que deixam para contratar faltando poucas semanas acabam com opções limitadas e menos espaço para negociar detalhes do roteiro."
-      },
-      {
-        "type": "h2",
-        "text": "Erro 2: não alinhar o roteiro do evento com o fotógrafo"
-      },
-      {
-        "type": "p",
-        "text": "Cada formatura tem seus próprios momentos especiais: homenagem a um professor, entrada simbólica da turma, fotos com o paraninfo. Se esses momentos não forem informados ao fotógrafo com antecedência, é provável que fiquem sem registro — não há como \"refazer\" depois."
-      },
-      {
-        "type": "h2",
-        "text": "Erro 3: focar só no preço, sem olhar experiência"
-      },
-      {
-        "type": "p",
-        "text": "Embora o orçamento seja sempre um fator importante, escolher o fornecedor exclusivamente pelo valor, sem considerar experiência com o tipo específico de evento (colação de grau universitária, formatura infantil, baile de ensino médio), é um erro recorrente."
-      },
-      {
-        "type": "table",
-        "headers": [
-          "O que avaliar",
-          "Por que é mais importante que só o preço"
-        ],
-        "rows": [
-          [
-            "Experiência com o tipo de cerimônia",
-            "Cada nível de ensino tem dinâmica própria (infantil, médio, faculdade)"
-          ],
-          [
-            "Conhecimento de protocolo de colação de grau",
-            "Evita erros durante momentos solenes"
-          ],
-          [
-            "Estrutura de equipe e equipamentos",
-            "Garante cobertura sem falhas técnicas em momentos únicos"
-          ],
-          [
-            "Processo de entrega organizado",
-            "Evita atrasos e fotos desorganizadas"
-          ],
-          [
-            "Comunicação durante o planejamento",
-            "Reflete como será a parceria até o dia do evento"
-          ]
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Erro 4: não confirmar como será a entrega das fotos"
-      },
-      {
-        "type": "p",
-        "text": "Muitas comissões fecham contrato sem perguntar como e quando as fotos serão entregues, e depois enfrentam dificuldade para acessar o material ou organizá-lo entre os formandos. Confirmar previamente se a entrega será por galeria digital, com reconhecimento facial e link de compartilhamento, evita esse problema."
-      },
-      {
-        "type": "h2",
-        "text": "Erro 5: não visitar/conhecer o local com o fotógrafo"
-      },
-      {
-        "type": "p",
-        "text": "Em locais com protocolo específico — auditórios de faculdade, igrejas, espaços de eventos com restrição de horário — não alinhar previamente com o fotógrafo pode gerar atrasos no início da cobertura ou posicionamento inadequado durante a cerimônia."
-      },
-      {
-        "type": "h2",
-        "text": "Lista de verificação para não cometer esses erros"
-      },
-      {
-        "type": "ol",
-        "items": [
-          "Comece a pesquisa de fornecedores com pelo menos 3 meses de antecedência",
-          "Monte uma lista de momentos especiais para repassar ao fotógrafo",
-          "Peça exemplos de trabalhos anteriores em eventos parecidos com o seu",
-          "Confirme o prazo e o formato de entrega das fotos por escrito",
-          "Alinhe o protocolo do local com a equipe de fotografia",
-          "Defina um responsável da comissão para ser o ponto de contato no dia"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Como a Pixi Formaturas evita esses erros junto com a comissão"
-      },
-      {
-        "type": "p",
-        "text": "Desde 2015 atendendo formaturas em São Paulo e Grande SP, a Pixi Formaturas costuma conduzir uma reunião de planejamento antes do evento justamente para evitar esses problemas: alinhamento do roteiro, definição da lista de momentos especiais e confirmação do formato de entrega via [Álbum Digital](/servicos/album-digital/)."
-      },
-      {
-        "type": "p",
-        "text": "Para cerimônias com protocolo, como [Colação de Grau](/servicos/colacao-de-grau/), a equipe se antecipa conhecendo o espaço e as regras do local, e para eventos festivos, como o [Jantar de Gala](/servicos/jantar-baile-de-gala/), o roteiro é combinado com a comissão para garantir que nenhum momento importante fique sem registro."
-      },
-      {
-        "type": "h2",
-        "text": "Como a Pixi Formaturas pode ajudar"
-      },
-      {
-        "type": "p",
-        "text": "Para complementar esse guia, veja também [como funciona o orçamento personalizado de fotógrafo de formatura](/blog/como-funciona-orcamento-personalizado-fotografo-formatura/), que explica o processo de contratação em detalhes. Se a sua comissão quer evitar esses erros desde o início, [entre em contato com a Pixi Formaturas e solicite uma proposta personalizada](/contato/)."
-      }
-    ],
-    "faq": [
-      {
-        "question": "Qual o erro mais grave ao contratar um fotógrafo de formatura?",
-        "answer": "Deixar a contratação para muito perto da data do evento, o que limita as opções disponíveis e reduz o tempo para alinhar detalhes importantes do roteiro com o fornecedor escolhido."
-      },
-      {
-        "question": "É errado escolher o fotógrafo só pelo valor do orçamento?",
-        "answer": "Considerar o orçamento é normal e importante, mas escolher exclusivamente por esse critério, sem avaliar experiência com o tipo de evento da turma, pode resultar em uma cobertura abaixo do esperado."
-      },
-      {
-        "question": "O que fazer se a comissão esquecer de alinhar um momento importante com o fotógrafo?",
-        "answer": "O ideal é evitar esse problema enviando uma lista de momentos especiais com antecedência. Caso algo seja lembrado de última hora, vale comunicar a equipe assim que possível para tentar incluir no roteiro do dia."
-      },
-      {
-        "question": "Como evitar problemas na entrega das fotos depois do evento?",
-        "answer": "Confirme por escrito, antes do evento, como e em quanto tempo as fotos serão entregues, e se a entrega será feita por galeria digital com acesso compartilhado para toda a turma."
-      }
-    ],
-    "relatedService": "colacao-de-grau"
-  },
-  {
     "slug": "como-funciona-orcamento-personalizado-fotografo-formatura",
     "title": "Como Funciona o Orçamento Personalizado de Fotógrafo de Formatura",
     "metaTitle": "Como Funciona o Orçamento Personalizado de Fotógrafo de For…",
     "metaDescription": "Entenda passo a passo como funciona o orçamento personalizado para fotografia de formatura em SP. Confira o guia completo da Pixi Formaturas.",
     "category": "Orçamento",
     "date": "2025-10-16",
+    "dateModified": "2026-12-04",
     "excerpt": "Entenda passo a passo como funciona o processo de orçamento personalizado para fotografia de formatura.",
     "coverAlt": "Orçamento personalizado de fotógrafo de formatura - Pixi Formaturas",
     "content": [
@@ -2872,7 +2265,7 @@ export const INFO_POSTS: BlogPost[] = [
           "O fornecedor faz perguntas complementares para entender o escopo",
           "É montada uma proposta personalizada com os serviços sugeridos",
           "A comissão revisa e pode ajustar (adicionar ou remover serviços)",
-          "Após aprovação, são definidos contrato e cronograma de planejamento",
+          "Após aprovação, é definido o cronograma de planejamento",
           "Reunião de alinhamento de roteiro antes do evento"
         ]
       },
@@ -2939,7 +2332,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Antes de pedir o orçamento, vale revisar também o [checklist da comissão de formatura para a fotografia](/blog/checklist-da-comissao-de-formatura-para-fotografia/), para chegar à conversa com todas as informações organizadas. Para receber uma proposta sob medida para a sua turma, [entre em contato com a Pixi Formaturas e solicite seu orçamento personalizado](/contato/)."
+        "text": "Conheça também os [serviços de fotografia de formatura para a comissão](/blog/checklist-da-comissao-de-formatura-para-fotografia/). Para receber uma proposta sob medida para a sua turma, [entre em contato com a Pixi Formaturas e solicite seu orçamento personalizado](/contato/)."
       }
     ],
     "faq": [
@@ -3108,6 +2501,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Fotógrafo especializado em formatura do 3º ano do Ensino Médio em SP, com cobertura de cerimônia, baile e álbum digital.",
     "category": "Segmentos",
     "date": "2025-10-20",
+    "dateModified": "2026-12-04",
     "excerpt": "Cobertura fotográfica completa para formaturas do 3º ano do Ensino Médio em São Paulo.",
     "coverAlt": "Fotógrafo de formatura do Ensino Médio em São Paulo - Pixi Formaturas",
     "relatedService": "colacao-de-grau",
@@ -3169,7 +2563,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "No Ensino Médio, é comum que a comissão de formatura — formada por pais e/ou alunos — seja responsável por fechar o contrato com o fotógrafo, separadamente da escola. Isso dá mais liberdade para escolher o formato de cobertura, mas também exige organização. Os passos básicos são:"
+        "text": "No Ensino Médio, é comum que a comissão de formatura — formada por pais e/ou alunos — seja responsável por contratar o fotógrafo, separadamente da escola. Isso dá mais liberdade para escolher o formato de cobertura, mas também exige organização. Os passos básicos são:"
       },
       {
         "type": "ol",
@@ -3221,6 +2615,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Fotógrafo especializado em formaturas de faculdade e cursos técnicos em São Paulo, com cobertura de colação e festa.",
     "category": "Segmentos",
     "date": "2025-10-21",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo especializado em formaturas de faculdades e cursos técnicos em São Paulo.",
     "coverAlt": "Fotógrafo de formatura para faculdade em São Paulo - Pixi Formaturas",
     "relatedService": "colacao-de-grau",
@@ -3296,29 +2691,6 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Passo a passo para a comissão de formandos contratar o fotógrafo"
-      },
-      {
-        "type": "p",
-        "text": "Em faculdades, a contratação geralmente parte da comissão de formandos de cada turma, e não da instituição. Os passos básicos para organizar isso são:"
-      },
-      {
-        "type": "ol",
-        "items": [
-          "Confirmar com a faculdade a data, horário e local da colação oficial",
-          "Verificar se a instituição permite acesso de fotógrafos externos e quais as regras do espaço",
-          "Definir se haverá festa separada e em qual local",
-          "Levantar o número de formandos e convidados esperados",
-          "Solicitar [orçamento personalizado](/contato/) detalhando cerimônia + festa, se for o caso",
-          "Combinar formato de entrega (álbum digital, impresso) e prazo"
-        ]
-      },
-      {
-        "type": "p",
-        "text": "Para entender melhor cada etapa dessa contratação, recomendamos a leitura de [como contratar um fotógrafo para colação de grau: passo a passo](/blog/contratar-fotografo-colacao-de-grau-passo-a-passo/), que detalha prazos ideais e pontos de atenção."
-      },
-      {
-        "type": "h2",
         "text": "Por que escolher a Pixi Formaturas para a formatura de faculdade"
       },
       {
@@ -3328,6 +2700,32 @@ export const INFO_POSTS: BlogPost[] = [
       {
         "type": "p",
         "text": "As fotos são entregues via [álbum digital](/servicos/album-digital/) em até 30 dias, organizadas por reconhecimento facial — essencial em formaturas com centenas de formandos, já que cada um encontra rapidamente seus registros e pode compartilhar com a família. Também oferecemos [identificação personalizada](/servicos/identificacao-personalizada/) e parcelamento facilitado para a comissão. [Solicite seu orçamento](/contato/) e receba uma proposta sob medida para a sua turma."
+      },
+      {
+        "type": "h2",
+        "text": "Serviços da Pixi Formaturas para a sua turma"
+      },
+      {
+        "type": "p",
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, em São Paulo, ABC e Grande SP. Conheça os serviços:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "[Fotos de Turma](/servicos/fotos-de-turma/): ensaio fotográfico da turma em locações internas ou externas.",
+          "[Photo Day](/servicos/photo-day/): um dia dedicado à turma, com diferentes cenários, looks e poses.",
+          "[Ensaio Personalizado](/servicos/ensaio-personalizado/): conceito e locação definidos junto à comissão.",
+          "[Pré-Eventos](/servicos/pre-eventos/): cobertura de chá de turma, encontros da comissão e celebrações.",
+          "[Colação de Grau](/servicos/colacao-de-grau/): cobertura fotográfica da cerimônia oficial.",
+          "[Colação Festiva](/servicos/colacao-festiva/) e [Jantar e Baile de Gala](/servicos/jantar-baile-de-gala/): registro da festa de formatura.",
+          "[Filmagem de Formatura](/servicos/filmagem-formatura/): complemento da fotografia, com vídeo de melhores momentos.",
+          "[Identificação Personalizada](/servicos/identificacao-personalizada/): reconhecimento facial para cada aluno encontrar suas fotos.",
+          "[Álbum Impresso](/servicos/album-impresso/): álbum físico personalizado por turma."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento. [Solicite seu orçamento](/contato/)."
       }
     ],
     "faq": [
@@ -3352,6 +2750,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Cobertura fotográfica completa para colações de grau universitárias em São Paulo, com álbum digital e identificação facial.",
     "category": "Segmentos",
     "date": "2025-10-23",
+    "dateModified": "2026-12-04",
     "excerpt": "Cobertura fotográfica para colações de grau universitárias em São Paulo.",
     "coverAlt": "Fotógrafo de formatura universitária em São Paulo - Pixi Formaturas",
     "relatedService": "colacao-de-grau",
@@ -3425,7 +2824,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Um erro comum é subestimar o tempo necessário entre a colação oficial e a festa. Recomendamos o seguinte cronograma básico para turmas universitárias:"
+        "text": "O intervalo entre a colação oficial e a festa entra no planejamento. Recomendamos o seguinte cronograma básico para turmas universitárias:"
       },
       {
         "type": "ol",
@@ -3473,6 +2872,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Fotógrafo de formatura para escola pública em São Paulo, com orçamento acessível e parcelamento facilitado para a comissão.",
     "category": "Segmentos",
     "date": "2025-10-25",
+    "dateModified": "2026-12-04",
     "excerpt": "Cobertura fotográfica de formatura para escolas públicas de São Paulo.",
     "coverAlt": "Fotógrafo de formatura para escola pública em São Paulo - Pixi Formaturas",
     "relatedService": "fotos-de-turma",
@@ -3552,29 +2952,6 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Dicas para a comissão de formatura economizar sem perder qualidade"
-      },
-      {
-        "type": "p",
-        "text": "Algumas decisões simples ajudam a otimizar o investimento da turma sem abrir mão de um bom registro:"
-      },
-      {
-        "type": "ol",
-        "items": [
-          "Definir com antecedência o número real de formandos para o orçamento ser preciso",
-          "Concentrar a cerimônia e a festa no mesmo dia e local, reduzindo deslocamentos",
-          "Optar pela [galeria digital](/servicos/album-digital/) como entrega principal, com impressão sob demanda",
-          "Negociar pacotes que incluam reconhecimento facial para facilitar a divisão entre famílias",
-          "Solicitar [orçamento personalizado](/contato/) com pelo menos 1-2 meses de antecedência",
-          "Verificar se a escola permite acesso da equipe com antecedência para reconhecimento do espaço"
-        ]
-      },
-      {
-        "type": "p",
-        "text": "Para mais dicas de planejamento, veja também o [checklist da comissão de formatura para fotografia](/blog/checklist-da-comissao-de-formatura-para-fotografia/), que ajuda a organizar tudo com antecedência."
-      },
-      {
-        "type": "h2",
         "text": "Por que escolher a Pixi Formaturas para a formatura da escola pública"
       },
       {
@@ -3584,6 +2961,32 @@ export const INFO_POSTS: BlogPost[] = [
       {
         "type": "p",
         "text": "Entregamos o [álbum digital](/servicos/album-digital/) em até 30 dias, com galeria online em alta resolução e identificação por reconhecimento facial. E, para facilitar a vida da comissão, oferecemos parcelamento facilitado adaptado à realidade de cada turma. [Solicite seu orçamento](/contato/) e conte os detalhes da sua formatura — montamos uma proposta sob medida."
+      },
+      {
+        "type": "h2",
+        "text": "Serviços da Pixi Formaturas para a sua turma"
+      },
+      {
+        "type": "p",
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, em São Paulo, ABC e Grande SP. Conheça os serviços:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "[Fotos de Turma](/servicos/fotos-de-turma/): ensaio fotográfico da turma em locações internas ou externas.",
+          "[Photo Day](/servicos/photo-day/): um dia dedicado à turma, com diferentes cenários, looks e poses.",
+          "[Ensaio Personalizado](/servicos/ensaio-personalizado/): conceito e locação definidos junto à comissão.",
+          "[Pré-Eventos](/servicos/pre-eventos/): cobertura de chá de turma, encontros da comissão e celebrações.",
+          "[Colação de Grau](/servicos/colacao-de-grau/): cobertura fotográfica da cerimônia oficial.",
+          "[Colação Festiva](/servicos/colacao-festiva/) e [Jantar e Baile de Gala](/servicos/jantar-baile-de-gala/): registro da festa de formatura.",
+          "[Filmagem de Formatura](/servicos/filmagem-formatura/): complemento da fotografia, com vídeo de melhores momentos.",
+          "[Identificação Personalizada](/servicos/identificacao-personalizada/): reconhecimento facial para cada aluno encontrar suas fotos.",
+          "[Álbum Impresso](/servicos/album-impresso/): álbum físico personalizado por turma."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento. [Solicite seu orçamento](/contato/)."
       }
     ],
     "faq": [
@@ -3747,6 +3150,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Dicas práticas para encontrar um fotógrafo de formatura com bom custo-benefício em São Paulo, sem abrir mão da qualidade.",
     "category": "Orçamento",
     "date": "2025-10-28",
+    "dateModified": "2026-12-04",
     "excerpt": "Dicas para encontrar um fotógrafo de formatura com bom custo-benefício em São Paulo, sem abrir mão da qualidade.",
     "coverAlt": "Fotógrafo de formatura com bom custo-benefício em São Paulo - Pixi Formaturas",
     "relatedService": "fotos-de-turma",
@@ -3757,7 +3161,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O resultado financeiro de uma contratação depende de três fatores: o tamanho real da turma (pacotes são frequentemente dimensionados por número de formandos), o formato escolhido (cobertura simples vs. cerimônia + festa + ensaio externo), e a antecedência da contratação — fechar com muita pressa, em cima da data, costuma reduzir as opções de negociação."
+        "text": "O resultado financeiro de uma contratação depende de três fatores: o tamanho real da turma (pacotes são frequentemente dimensionados por número de formandos), o formato escolhido (cobertura simples vs. cerimônia + festa + ensaio externo), e a antecedência da contratação (a reserva antecipada amplia as opções de data e de condições)."
       },
       {
         "type": "h2",
@@ -3765,7 +3169,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Antes de comparar propostas, é importante entender quais variáveis fazem o orçamento de um fotógrafo de formatura mudar de uma turma para outra. As principais são:"
+        "text": "Veja quais variáveis fazem o orçamento de um fotógrafo de formatura mudar de uma turma para outra. As principais são:"
       },
       {
         "type": "table",
@@ -3810,61 +3214,6 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Erros comuns que encarecem (ou frustram) a contratação"
-      },
-      {
-        "type": "p",
-        "text": "Alguns erros são recorrentes entre comissões de formatura e podem gerar tanto gastos desnecessários quanto frustração com o resultado final:"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Deixar a contratação para a última hora, perdendo poder de negociação",
-          "Não informar o número real de formandos, gerando orçamento desalinhado",
-          "Escolher apenas pelo valor, sem ver portfólio de formaturas similares",
-          "Não perguntar sobre prazo de entrega das fotos",
-          "Ignorar a importância do reconhecimento facial em turmas grandes",
-          "Não alinhar o que está incluso (still individual, foto de turma, ensaio externo)"
-        ]
-      },
-      {
-        "type": "p",
-        "text": "Para mais detalhes sobre erros que costumam comprometer a experiência da turma, veja [erros comuns ao contratar fotógrafo de formatura](/blog/erros-comuns-ao-contratar-fotografo-de-formatura/)."
-      },
-      {
-        "type": "h2",
-        "text": "Como negociar e usar o parcelamento a favor da turma"
-      },
-      {
-        "type": "p",
-        "text": "Uma das formas mais eficazes de viabilizar uma cobertura completa sem pesar no bolso das famílias é negociar o pagamento de forma parcelada, alinhado ao calendário de arrecadação da comissão (rifas, eventos, contribuições mensais). A Pixi Formaturas trabalha com parcelamento facilitado, sempre dentro de uma proposta personalizada — o ideal é já levar para a negociação o cronograma de arrecadação da turma, para que o pagamento seja organizado de forma compatível."
-      },
-      {
-        "type": "h2",
-        "text": "Passo a passo para conseguir o melhor custo-benefício"
-      },
-      {
-        "type": "p",
-        "text": "Reunindo tudo, este é o caminho recomendado para fechar uma boa contratação:"
-      },
-      {
-        "type": "ol",
-        "items": [
-          "Definir com a comissão o formato do evento (cerimônia, festa, ensaio)",
-          "Levantar o número exato de formandos",
-          "Pesquisar fotógrafos com experiência comprovada em formaturas similares",
-          "Solicitar [orçamento personalizado](/contato/) com pelo menos 2 meses de antecedência",
-          "Comparar o que está incluso em cada proposta, não apenas o valor final",
-          "Negociar o parcelamento de acordo com o cronograma de arrecadação da turma",
-          "Confirmar prazo de entrega e formato (digital/impresso) antes de fechar"
-        ]
-      },
-      {
-        "type": "p",
-        "text": "Para entender o que costuma compor um pacote completo, veja também [pacote de fotógrafo para formatura escolar: o que inclui](/blog/pacote-fotografo-formatura-escolar-o-que-inclui/) e [como funciona o orçamento personalizado de fotógrafo de formatura](/blog/como-funciona-orcamento-personalizado-fotografo-formatura/)."
-      },
-      {
-        "type": "h2",
         "text": "Por que escolher a Pixi Formaturas"
       },
       {
@@ -3874,13 +3223,35 @@ export const INFO_POSTS: BlogPost[] = [
       {
         "type": "p",
         "text": "Trabalhamos com [fotos de turma](/servicos/fotos-de-turma/), [colação de grau](/servicos/colacao-de-grau/) e [álbum digital](/servicos/album-digital/) entregue em até 30 dias, além de parcelamento facilitado para a comissão. [Solicite seu orçamento](/contato/) e conte os detalhes da sua formatura — montamos uma proposta sob medida para o seu formato e orçamento."
+      },
+      {
+        "type": "h2",
+        "text": "Serviços da Pixi Formaturas para a sua turma"
+      },
+      {
+        "type": "p",
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, em São Paulo, ABC e Grande SP. Conheça os serviços:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "[Fotos de Turma](/servicos/fotos-de-turma/): ensaio fotográfico da turma em locações internas ou externas.",
+          "[Photo Day](/servicos/photo-day/): um dia dedicado à turma, com diferentes cenários, looks e poses.",
+          "[Ensaio Personalizado](/servicos/ensaio-personalizado/): conceito e locação definidos junto à comissão.",
+          "[Pré-Eventos](/servicos/pre-eventos/): cobertura de chá de turma, encontros da comissão e celebrações.",
+          "[Colação de Grau](/servicos/colacao-de-grau/): cobertura fotográfica da cerimônia oficial.",
+          "[Colação Festiva](/servicos/colacao-festiva/) e [Jantar e Baile de Gala](/servicos/jantar-baile-de-gala/): registro da festa de formatura.",
+          "[Filmagem de Formatura](/servicos/filmagem-formatura/): complemento da fotografia, com vídeo de melhores momentos.",
+          "[Identificação Personalizada](/servicos/identificacao-personalizada/): reconhecimento facial para cada aluno encontrar suas fotos.",
+          "[Álbum Impresso](/servicos/album-impresso/): álbum físico personalizado por turma."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento. [Solicite seu orçamento](/contato/)."
       }
     ],
     "faq": [
-      {
-        "question": "Fotógrafo mais barato sempre é a melhor opção para a formatura?",
-        "answer": "Não necessariamente. O foco deve ser no custo-benefício: um pacote mais em conta que não inclui itens essenciais para a turma (como foto de toda a turma ou prazo de entrega adequado) pode gerar frustração depois. O ideal é comparar o que está incluso, não apenas o valor."
-      },
       {
         "question": "É possível reduzir o investimento contratando apenas parte da cobertura?",
         "answer": "Sim, é possível focar apenas na cerimônia oficial, por exemplo, e deixar o ensaio externo ou a festa de fora do pacote. O importante é que essa decisão seja tomada conscientemente pela comissão, sabendo o que ficará de fora."
@@ -3898,13 +3269,14 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Passo a passo completo para a comissão contratar o fotógrafo ideal para a colação de grau, do orçamento à entrega das fotos.",
     "category": "Guia da Comissão",
     "date": "2025-10-30",
+    "dateModified": "2026-12-04",
     "excerpt": "Passo a passo completo para a comissão contratar o fotógrafo ideal para a colação de grau.",
     "coverAlt": "Como contratar fotógrafo para colação de grau - Pixi Formaturas",
     "relatedService": "colacao-de-grau",
     "content": [
       {
         "type": "p",
-        "text": "Contratar um fotógrafo para a colação de grau envolve seis etapas principais: definir o formato do evento, levantar informações da turma, pesquisar fornecedores, solicitar e comparar orçamentos, fechar contrato com antecedência e alinhar os detalhes operacionais do dia. Seguir essa ordem evita retrabalho e garante que o orçamento solicitado já reflita a real necessidade da turma."
+        "text": "Contratar a fotografia da colação de grau com a Pixi envolve seis etapas principais: definir o formato do evento, levantar informações da turma, conhecer a equipe e o portfólio, solicitar o orçamento, reservar a data com antecedência e alinhar os detalhes operacionais do dia. Seguir essa ordem garante que o orçamento já reflita a real necessidade da turma."
       },
       {
         "type": "p",
@@ -3939,23 +3311,19 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Passo 3: Pesquisar fotógrafos especializados em formatura"
+        "text": "Passo 3: Conhecer a equipe e o portfólio"
       },
       {
         "type": "p",
-        "text": "Nem todo fotógrafo profissional tem experiência com a dinâmica de uma colação de grau — protocolo de cerimônia, posicionamento discreto durante o ato acadêmico, cobertura simultânea de várias frentes (cerimônia, still, bastidores). Procure por portfólios específicos de formaturas, de preferência similares ao formato da sua turma (faculdade, escola, número de formandos)."
-      },
-      {
-        "type": "p",
-        "text": "Para saber o que perguntar nessa fase, vale o artigo [o que perguntar antes de contratar fotógrafo de formatura](/blog/o-que-perguntar-antes-de-contratar-fotografo-de-formatura/), e também [avaliações de fotógrafos de formatura: como pesquisar](/blog/avaliacoes-de-fotografos-de-formatura-como-pesquisar/)."
+        "text": "A colação de grau tem dinâmica própria — protocolo de cerimônia, posicionamento discreto durante o ato acadêmico, cobertura simultânea de várias frentes (cerimônia, still, bastidores). A Pixi apresenta o [portfólio](/portfolio/) de formaturas, de preferência similares ao formato da turma (faculdade, escola, número de formandos)."
       },
       {
         "type": "h2",
-        "text": "Passo 4: Solicitar e comparar orçamentos"
+        "text": "Passo 4: Solicitar o orçamento"
       },
       {
         "type": "p",
-        "text": "Com as informações da turma em mãos, é hora de [solicitar orçamento personalizado](/contato/) para os fotógrafos selecionados. Ao comparar propostas, vá além do valor final e observe:"
+        "text": "Com as informações da turma em mãos, é hora de [solicitar orçamento personalizado](/contato/). A proposta detalha:"
       },
       {
         "type": "table",
@@ -3966,7 +3334,7 @@ export const INFO_POSTS: BlogPost[] = [
         "rows": [
           [
             "Etapas inclusas",
-            "Cerimônia, festa, ensaio externo — o que está e o que não está no pacote"
+            "Cerimônia, festa, ensaio externo — o que está no pacote"
           ],
           [
             "Número de fotógrafos",
@@ -3978,7 +3346,7 @@ export const INFO_POSTS: BlogPost[] = [
           ],
           [
             "Reconhecimento facial",
-            "Disponível ou não para organização das fotos"
+            "Organização das fotos por aluno"
           ],
           [
             "Condições de pagamento",
@@ -3992,11 +3360,11 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Passo 5: Fechar o contrato com antecedência"
+        "text": "Passo 5: Reservar a data com antecedência"
       },
       {
         "type": "p",
-        "text": "Depois de escolher o fornecedor, o ideal é formalizar o contrato com pelo menos 6 a 8 semanas de antecedência da data do evento, especialmente em períodos de alta demanda. Isso garante a reserva da equipe e dá tempo para alinhar detalhes operacionais — como acesso ao local, horário de chegada e cronograma do dia."
+        "text": "Depois de escolher o fornecedor, o ideal é reservar a data com pelo menos 6 a 8 semanas de antecedência da data do evento, especialmente em períodos de alta demanda. Isso garante a reserva da equipe e dá tempo para alinhar detalhes operacionais — como acesso ao local, horário de chegada e cronograma do dia."
       },
       {
         "type": "h2",
@@ -4004,7 +3372,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Na semana do evento, vale revisar com o fotógrafo:"
+        "text": "Na semana do evento, a equipe revisa com a comissão:"
       },
       {
         "type": "ol",
@@ -4019,7 +3387,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Para uma visão geral de todos os pontos de atenção, recomendamos também o [checklist da comissão de formatura para fotografia](/blog/checklist-da-comissao-de-formatura-para-fotografia/)."
+        "text": "Conheça também os [serviços de fotografia de formatura para a comissão](/blog/checklist-da-comissao-de-formatura-para-fotografia/)."
       },
       {
         "type": "h2",
@@ -4036,8 +3404,8 @@ export const INFO_POSTS: BlogPost[] = [
     ],
     "faq": [
       {
-        "question": "Com quanta antecedência a comissão deve começar a procurar o fotógrafo?",
-        "answer": "O ideal é começar a pesquisa com 3 a 4 meses de antecedência e fechar o contrato com pelo menos 6 a 8 semanas antes do evento, principalmente em períodos de alta demanda como outubro a dezembro."
+        "question": "Com quanta antecedência contratar o fotógrafo?",
+        "answer": "A conversa pode começar com 3 a 4 meses de antecedência, e a data é reservada com pelo menos 6 a 8 semanas antes do evento, principalmente em períodos de alta demanda, como outubro a dezembro."
       },
       {
         "question": "É possível contratar a fotografia separadamente da decoração e do buffet?",
@@ -4056,6 +3424,7 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Entenda o que costuma estar incluso em um pacote de fotógrafo para formatura escolar, da cobertura ao álbum digital.",
     "category": "Orçamento",
     "date": "2025-11-02",
+    "dateModified": "2026-12-04",
     "excerpt": "Entenda o que costuma estar incluso em um pacote de fotógrafo para formatura escolar.",
     "coverAlt": "Pacote de fotógrafo para formatura escolar - Pixi Formaturas",
     "relatedService": "album-digital",
@@ -4144,37 +3513,6 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Como saber se o pacote é adequado para a sua turma"
-      },
-      {
-        "type": "p",
-        "text": "Antes de fechar um pacote, vale conferir se ele responde a estas perguntas:"
-      },
-      {
-        "type": "ol",
-        "items": [
-          "O número de fotógrafos é suficiente para o tamanho da turma e do evento?",
-          "Todas as etapas planejadas (cerimônia, festa, ensaio) estão contempladas?",
-          "A galeria digital inclui reconhecimento facial para facilitar a busca de cada família?",
-          "O prazo de entrega está claro e é compatível com a expectativa da turma?",
-          "Existe a opção de álbum impresso, caso parte da turma queira?",
-          "As condições de pagamento são compatíveis com o cronograma da comissão?"
-        ]
-      },
-      {
-        "type": "p",
-        "text": "Para entender como pedir essas informações de forma organizada, veja [orçamento de fotógrafo escolar: como pedir corretamente](/blog/orcamento-fotografo-escolar-como-pedir/)."
-      },
-      {
-        "type": "h2",
-        "text": "Perguntas que ajudam a comparar diferentes pacotes"
-      },
-      {
-        "type": "p",
-        "text": "Ao receber mais de uma proposta, comparar \"pacote A vs. pacote B\" só faz sentido se ambos cobrirem o mesmo escopo. Por isso, padronize a comparação perguntando a cada fornecedor: quantos fotógrafos estarão presentes, quais etapas estão inclusas, qual o prazo de entrega e qual o formato final (digital, impresso, ambos). Isso evita comparar \"maçãs com laranjas\" e ajuda a comissão a tomar uma decisão mais informada."
-      },
-      {
-        "type": "h2",
         "text": "Por que escolher a Pixi Formaturas"
       },
       {
@@ -4184,6 +3522,32 @@ export const INFO_POSTS: BlogPost[] = [
       {
         "type": "p",
         "text": "Todos os pacotes incluem entrega via [álbum digital](/servicos/album-digital/) em até 30 dias, com galeria online de alta resolução e identificação por reconhecimento facial, além da opção de [álbum impresso](/servicos/album-impresso/) e [identificação personalizada](/servicos/identificacao-personalizada/). [Solicite seu orçamento](/contato/) e monte, junto com a gente, o pacote ideal para a sua formatura."
+      },
+      {
+        "type": "h2",
+        "text": "Serviços da Pixi Formaturas para a sua turma"
+      },
+      {
+        "type": "p",
+        "text": "A Pixi Formaturas atua com fotografia de formatura desde 2015, em São Paulo, ABC e Grande SP. Conheça os serviços:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "[Fotos de Turma](/servicos/fotos-de-turma/): ensaio fotográfico da turma em locações internas ou externas.",
+          "[Photo Day](/servicos/photo-day/): um dia dedicado à turma, com diferentes cenários, looks e poses.",
+          "[Ensaio Personalizado](/servicos/ensaio-personalizado/): conceito e locação definidos junto à comissão.",
+          "[Pré-Eventos](/servicos/pre-eventos/): cobertura de chá de turma, encontros da comissão e celebrações.",
+          "[Colação de Grau](/servicos/colacao-de-grau/): cobertura fotográfica da cerimônia oficial.",
+          "[Colação Festiva](/servicos/colacao-festiva/) e [Jantar e Baile de Gala](/servicos/jantar-baile-de-gala/): registro da festa de formatura.",
+          "[Filmagem de Formatura](/servicos/filmagem-formatura/): complemento da fotografia, com vídeo de melhores momentos.",
+          "[Identificação Personalizada](/servicos/identificacao-personalizada/): reconhecimento facial para cada aluno encontrar suas fotos.",
+          "[Álbum Impresso](/servicos/album-impresso/): álbum físico personalizado por turma."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. O deslocamento não está incluído por padrão: o valor depende da localidade da turma e é definido no orçamento. [Solicite seu orçamento](/contato/)."
       }
     ],
     "faq": [
@@ -4208,17 +3572,18 @@ export const INFO_POSTS: BlogPost[] = [
     "metaDescription": "Saiba quais informações enviar para receber um orçamento de fotógrafo escolar mais preciso, rápido e sem retrabalho.",
     "category": "Orçamento",
     "date": "2025-11-04",
+    "dateModified": "2026-12-04",
     "excerpt": "Saiba quais informações enviar para receber um orçamento de fotógrafo escolar mais preciso e rápido.",
     "coverAlt": "Como pedir orçamento de fotógrafo escolar - Pixi Formaturas",
     "relatedService": "fotos-de-turma",
     "content": [
       {
         "type": "p",
-        "text": "Para pedir um orçamento de fotógrafo escolar de forma correta, a comissão de formatura precisa reunir, antes do contato, sete informações básicas: data e local do evento, número de formandos, formato (cerimônia, festa, ensaio), horário previsto, formato de entrega desejado, se já existe escola/instituição confirmada e qual o cronograma de pagamento da comissão. Quanto mais completas essas informações, mais rápido e preciso será o retorno do fotógrafo."
+        "text": "Para montar o orçamento de fotografia escolar, a Pixi considera sete informações básicas: data e local do evento, número de formandos, formato (cerimônia, festa, ensaio), horário previsto, formato de entrega desejado, se a escola/instituição já está confirmada e o cronograma de pagamento da comissão. Quanto mais completas essas informações, mais rápido e preciso é o retorno."
       },
       {
         "type": "p",
-        "text": "A precisão de um orçamento depende diretamente da qualidade das informações enviadas. Pedidos vagos como \"quanto custa fotografar uma formatura?\" geram propostas genéricas, que muitas vezes não refletem o que a turma realmente precisa — e podem gerar ajustes de última hora, próximo à data do evento, quando já há menos flexibilidade."
+        "text": "A precisão do orçamento depende das informações enviadas. Com os dados da turma, a proposta reflete o que a turma realmente precisa, sem ajustes de última hora."
       },
       {
         "type": "h2",
@@ -4246,7 +3611,7 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Um dos pontos que mais geram retrabalho em orçamentos é a descrição vaga do formato do evento. Em vez de dizer apenas \"é uma formatura\", detalhe: \"cerimônia de [colação de grau](/servicos/colacao-de-grau/) na escola às 19h, seguida de jantar em salão de festas às 21h\", ou \"apenas a entrega de certificados no pátio da escola, sem festa separada\". Essa diferença muda completamente o dimensionamento da equipe e o tipo de cobertura necessária."
+        "text": "A descrição do formato do evento é um dos pontos que mais ajudam a montar o orçamento. Em vez de dizer apenas \"é uma formatura\", detalhe: \"cerimônia de [colação de grau](/servicos/colacao-de-grau/) na escola às 19h, seguida de jantar em salão de festas às 21h\", ou \"apenas a entrega de certificados no pátio da escola, sem festa separada\". Essa diferença muda completamente o dimensionamento da equipe e o tipo de cobertura necessária."
       },
       {
         "type": "p",
@@ -4291,34 +3656,11 @@ export const INFO_POSTS: BlogPost[] = [
       },
       {
         "type": "h2",
-        "text": "Erros comuns ao pedir orçamento (e como evitá-los)"
-      },
-      {
-        "type": "p",
-        "text": "Alguns erros recorrentes atrasam o processo ou geram propostas que não atendem à turma:"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Pedir orçamento sem informar o número de formandos",
-          "Não mencionar se haverá festa separada da cerimônia",
-          "Deixar para pedir orçamento poucas semanas antes do evento",
-          "Comparar propostas com escopos diferentes como se fossem iguais",
-          "Não perguntar sobre o prazo de entrega das fotos",
-          "Esquecer de mencionar interesse em reconhecimento facial para turmas grandes"
-        ]
-      },
-      {
-        "type": "p",
-        "text": "Para uma visão mais ampla dos erros que podem comprometer toda a contratação, veja [erros comuns ao contratar fotógrafo de formatura](/blog/erros-comuns-ao-contratar-fotografo-de-formatura/)."
-      },
-      {
-        "type": "h2",
         "text": "O que esperar como retorno de um orçamento bem solicitado"
       },
       {
         "type": "p",
-        "text": "Quando a comissão envia todas as informações organizadas, o fotógrafo consegue retornar com uma proposta detalhada, incluindo: número de profissionais previstos, etapas cobertas, formato e prazo de entrega, e condições de pagamento adaptadas ao cronograma informado. Esse tipo de proposta personalizada facilita muito a comparação entre fornecedores e a tomada de decisão da comissão."
+        "text": "Quando a comissão envia todas as informações organizadas, o fotógrafo consegue retornar com uma proposta detalhada, incluindo: número de profissionais previstos, etapas cobertas, formato e prazo de entrega, e condições de pagamento adaptadas ao cronograma informado. Esse tipo de proposta personalizada facilita a tomada de decisão da comissão."
       },
       {
         "type": "p",

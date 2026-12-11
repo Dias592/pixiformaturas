@@ -6,7 +6,6 @@ export default function ServicesGrid() {
     <section className="bg-bg py-20">
       <div className="mx-auto max-w-7xl px-6">
         <div className="mb-12 max-w-2xl">
-          <p className="eyebrow mb-2">Nossos Serviços</p>
           <h2 className="font-sans text-3xl font-bold md:text-4xl">
             Quais serviços de fotografia de formatura <span className="gold-italic">a Pixi oferece?</span>
           </h2>

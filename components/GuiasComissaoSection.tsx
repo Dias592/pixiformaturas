@@ -20,15 +20,14 @@ export default function GuiasComissaoSection({ includeEnsinoMedio = false }: Pro
   return (
     <section className="bg-bgCard py-16" aria-labelledby="guias-comissao-titulo">
       <div className="mx-auto max-w-5xl px-6">
-        <p className="eyebrow mb-2">Guias para a comissão</p>
+        <p className="eyebrow mb-2">Para a sua turma</p>
         <h2 id="guias-comissao-titulo" className="mb-4 font-sans text-3xl font-bold">
-          Tudo o que a comissão precisa saber para{' '}
-          <span className="gold-italic">escolher bem</span>
+          Conheça mais sobre a{' '}
+          <span className="gold-italic">formatura</span>
         </h2>
         <p className="mb-10 max-w-3xl text-textMuted">
-          Reunimos em guias objetivos o que comissões e famílias mais perguntam antes de contratar uma empresa
-          de formatura: critérios de escolha, comparativos, cláusulas de contrato e cuidados para evitar
-          problemas. Todos foram escritos a partir da experiência da Pixi em mais de 500 turmas desde 2015.
+          Conteúdos sobre os serviços de formatura e fotografia para a turma. A Pixi atua com
+          formaturas desde 2015.
         </p>
 
         <div className="space-y-8">

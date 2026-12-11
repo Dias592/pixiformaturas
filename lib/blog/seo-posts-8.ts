@@ -8,6 +8,7 @@ export const SEO_POSTS_8: BlogPost[] = [
     "metaDescription": "Quer um ensaio de formatura criativo em SP que fuja do óbvio? Veja ideias de conceito, locações inusitadas e como a Pixi transforma visões em fotos.",
     "category": "Dicas",
     "date": "2026-01-17",
+    "dateModified": "2026-12-04",
     "excerpt": "Ideias de ensaio de formatura criativo em SP: 15 conceitos, locações pouco usadas e como transformar uma ideia em ensaio fotográfico real.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - conceito criativo de ensaio de formatura em locação inusitada",
     "relatedService": "ensaio-personalizado",
@@ -89,7 +90,7 @@ export const SEO_POSTS_8: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Um ensaio de formatura criativo transforma uma ideia em um conjunto de fotos memorável, que conta a história da turma de forma única. A Pixi Formaturas tem experiência em desenvolver esses conceitos em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e crie um ensaio diferente para a sua turma."
+        "text": "Um ensaio de formatura criativo transforma uma ideia em um conjunto de fotos memorável, que conta a história da turma de forma única. A Pixi Formaturas desenvolve esses conceitos em São Paulo. [Solicite seu orçamento pelo WhatsApp](/contato/) e crie um ensaio diferente para a sua turma."
       }
     ],
     "faq": [
@@ -222,6 +223,7 @@ export const SEO_POSTS_8: BlogPost[] = [
     "metaDescription": "Muita gente ainda não sabe o que é um álbum digital de formatura. Veja o que é, como funciona, como acessar e o que torna o da Pixi diferente.",
     "category": "Entrega e Tecnologia",
     "date": "2026-01-19",
+    "dateModified": "2026-12-04",
     "excerpt": "O que é álbum digital de formatura: definição, como funciona, diferença em relação ao álbum impresso e como cada formando acessa suas fotos.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - formando acessando álbum digital de formatura no celular",
     "relatedService": "album-digital",
@@ -297,13 +299,13 @@ export const SEO_POSTS_8: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "O álbum digital de formatura é uma forma prática e organizada de receber e compartilhar as fotos do evento, com acesso individual por reconhecimento facial. A Pixi Formaturas entrega esse material em até 30 dias após o evento. [Solicite seu orçamento pelo WhatsApp](/contato/) e conheça esse formato de entrega."
+        "text": "O álbum digital de formatura é uma forma prática e organizada de receber e compartilhar as fotos do evento, com acesso individual por reconhecimento facial. A Pixi Formaturas entrega esse material em até 30 dias após o evento. O álbum digital faz parte do orçamento personalizado de cobertura e não é contratado separadamente. [Solicite seu orçamento pelo WhatsApp](/contato/) e conheça esse formato de entrega."
       }
     ],
     "faq": [
       {
         "question": "O álbum digital tem prazo de validade?",
-        "answer": "O acesso ao álbum fica disponível por um período definido na proposta, sendo recomendado o download das fotos para guarda permanente."
+        "answer": "O acesso ao álbum fica disponível por 90 dias, sendo recomendado o download das fotos para guarda permanente."
       },
       {
         "question": "Posso baixar todas as fotos?",
@@ -326,6 +328,7 @@ export const SEO_POSTS_8: BlogPost[] = [
     "metaDescription": "Colégios particulares de SP têm altos padrões para a formatura. Veja como a Pixi Formaturas entrega cobertura de qualidade para o 3º ano.",
     "category": "Segmentos",
     "date": "2026-01-20",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotógrafo de formatura do ensino médio particular em SP: o que colégios exigentes esperam e como a Pixi atende esse padrão.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - formandos de colégio particular durante ensaio de formatura",
     "relatedService": "fotos-de-turma",
@@ -406,8 +409,8 @@ export const SEO_POSTS_8: BlogPost[] = [
     ],
     "faq": [
       {
-        "question": "Já atendeu colégios particulares de SP?",
-        "answer": "Sim, a Pixi Formaturas tem experiência atendendo diferentes colégios particulares em São Paulo para a cobertura da formatura do ensino médio."
+        "question": "Atende colégios particulares de SP?",
+        "answer": "Sim, a Pixi Formaturas atende diferentes colégios particulares em São Paulo para a cobertura da formatura do ensino médio."
       },
       {
         "question": "O colégio pode exigir aprovação do fotógrafo?",
@@ -534,6 +537,7 @@ export const SEO_POSTS_8: BlogPost[] = [
     "metaDescription": "Turmas que se formam querem compartilhar as fotos logo. Veja como a Pixi garante entrega digital rápida sem comprometer a qualidade das imagens.",
     "category": "Entrega e Tecnologia",
     "date": "2026-01-22",
+    "dateModified": "2026-12-04",
     "excerpt": "Fotos de formatura com entrega digital rápida em SP: por que essa demanda está crescendo e como a tecnologia ajuda a cumprir prazos.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - notificação de entrega digital rápida de fotos de formatura",
     "relatedService": "album-digital",
@@ -552,7 +556,7 @@ export const SEO_POSTS_8: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Antigamente, era comum esperar meses por fotos de eventos como formaturas. Hoje, com a expectativa de imediatismo trazida pelas redes sociais, esse tempo de espera passou a ser visto como um problema. Turmas querem compartilhar suas memórias enquanto ainda estão em contato com os colegas e vivendo o clima de formatura."
+        "text": "Antigamente, era comum esperar meses por fotos de eventos como formaturas. Hoje, com a expectativa de imediatismo trazida pelas redes sociais, esse tempo de espera passou a pedir uma entrega mais ágil. Turmas querem compartilhar suas memórias enquanto ainda estão em contato com os colegas e vivendo o clima de formatura."
       },
       {
         "type": "p",
@@ -620,10 +624,6 @@ export const SEO_POSTS_8: BlogPost[] = [
       {
         "question": "Posso pedir urgência antes dos 30 dias?",
         "answer": "Solicitações de urgência podem ser conversadas diretamente com a equipe, conforme a disponibilidade do cronograma."
-      },
-      {
-        "question": "O prazo é garantido em contrato?",
-        "answer": "O prazo de 30 dias é informado claramente na proposta de contratação, sendo um padrão da Pixi Formaturas."
       },
       {
         "question": "A qualidade é a mesma com entrega rápida?",
@@ -743,6 +743,7 @@ export const SEO_POSTS_8: BlogPost[] = [
     "metaDescription": "Fazer ensaio de formatura externo em SP com parcelamento em 12x é possível. Veja como funciona, quais são as condições e o que inclui o pacote.",
     "category": "Orçamento",
     "date": "2026-01-24",
+    "dateModified": "2026-12-04",
     "excerpt": "Ensaio de formatura externo em SP parcelado em 12x: como funciona, condições de pagamento e o que está incluso no pacote.",
     "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - ensaio de formatura externo com pagamento parcelado em 12x",
     "relatedService": "ensaio-personalizado",
@@ -773,7 +774,7 @@ export const SEO_POSTS_8: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "As condições de parcelamento — com ou sem juros — variam conforme o número de parcelas escolhido e a forma de pagamento. Essas condições são apresentadas com clareza na proposta, para que a turma possa avaliar a opção mais vantajosa antes de fechar o contrato."
+        "text": "As condições de parcelamento — com ou sem juros — variam conforme o número de parcelas escolhido e a forma de pagamento. Essas condições são apresentadas com clareza na proposta, para que a turma possa avaliar a opção mais vantajosa antes de reservar a data."
       },
       {
         "type": "ul",
@@ -831,116 +832,8 @@ export const SEO_POSTS_8: BlogPost[] = [
         "answer": "Sim, é possível contratar e parcelar o ensaio externo separadamente de outras etapas da formatura."
       },
       {
-        "question": "Como funciona se eu precisar cancelar?",
-        "answer": "As condições de cancelamento são especificadas no contrato apresentado durante a proposta de contratação."
-      },
-      {
         "question": "Posso pagar parte no cartão e parte em pix?",
-        "answer": "Formas de pagamento combinadas podem ser conversadas diretamente com a equipe durante a negociação da proposta."
-      }
-    ]
-  },
-  {
-    "slug": "como-contratar-empresa-fotografia-formatura-sp",
-    "title": "Como Contratar Empresa de Fotografia de Formatura em SP: Passo a Passo para Comissões",
-    "metaTitle": "Como Contratar Empresa de Fotografia de Formatura SP",
-    "metaDescription": "Contratar empresa de fotografia de formatura em SP exige atenção. Siga este passo a passo e evite os erros mais comuns das comissões.",
-    "category": "Guia da Comissão",
-    "date": "2026-01-25",
-    "excerpt": "Como contratar empresa de fotografia de formatura em SP: passo a passo completo para comissões, da pesquisa ao fechamento do contrato.",
-    "coverAlt": "fotógrafo de formatura SP - Pixi Formaturas - comissão de formandos assinando contrato de fotografia de formatura",
-    "relatedService": "fotos-de-turma",
-    "content": [
-      {
-        "type": "p",
-        "text": "Contratar empresa fotografia formatura sp é um processo que envolve várias etapas, desde a pesquisa inicial até a assinatura do contrato. Seguir um passo a passo organizado ajuda a comissão a evitar erros comuns e garantir uma boa experiência com o fornecedor escolhido."
-      },
-      {
-        "type": "p",
-        "text": "Este guia detalha como fechar contrato fotografia formatura de forma segura e organizada."
-      },
-      {
-        "type": "h2",
-        "text": "Passo 1: Pesquisar e comparar empresas"
-      },
-      {
-        "type": "p",
-        "text": "O primeiro passo é pesquisar empresas que atuam com fotografia de formatura na região, observando a experiência específica com esse tipo de evento. Comparar pelo menos duas ou três opções ajuda a entender o que é padrão de mercado e o que pode ser diferencial entre os fornecedores."
-      },
-      {
-        "type": "p",
-        "text": "Esse processo se conecta diretamente às [perguntas que toda comissão deve fazer](/blog/perguntas-antes-contratar-fotografo-formatura/) antes de avançar."
-      },
-      {
-        "type": "h2",
-        "text": "Passo 2: Solicitar portfólio e referências"
-      },
-      {
-        "type": "p",
-        "text": "Com as opções pré-selecionadas, é hora de solicitar portfólios completos de eventos anteriores — não apenas fotos isoladas, mas álbuns inteiros, que mostram a consistência do trabalho do início ao fim do evento. Pedir referências de turmas atendidas anteriormente também ajuda na avaliação."
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Solicitar portfólios completos de eventos anteriores",
-          "Pedir referências de turmas já atendidas",
-          "Avaliar consistência da edição em diferentes eventos",
-          "Verificar experiência específica com o tipo de evento da sua turma"
-        ]
-      },
-      {
-        "type": "h2",
-        "text": "Passo 3: Pedir orçamento detalhado"
-      },
-      {
-        "type": "p",
-        "text": "O orçamento deve detalhar o que está incluso: número de profissionais, etapas cobertas (ensaio, cerimônia, baile), prazo de entrega, formato de entrega ([álbum digital](/blog/o-que-e-album-digital-de-formatura/)) e condições de pagamento, incluindo parcelamento."
-      },
-      {
-        "type": "p",
-        "text": "**[Inicie a contratação pelo WhatsApp agora](/contato/)** e receba um orçamento detalhado para a sua turma."
-      },
-      {
-        "type": "h2",
-        "text": "Passo 4: Analisar o contrato com cuidado"
-      },
-      {
-        "type": "p",
-        "text": "Antes de assinar, a comissão deve revisar o contrato com atenção: o que está incluso, o prazo de entrega, as condições de pagamento e cancelamento, e qualquer cláusula sobre imprevistos no dia do evento. Dúvidas devem ser esclarecidas antes da assinatura, não depois."
-      },
-      {
-        "type": "h2",
-        "text": "Passo 5: Fechar e reservar a data com sinal"
-      },
-      {
-        "type": "p",
-        "text": "Após a análise do contrato, a comissão pode fechar o acordo, geralmente com pagamento de um sinal para reservar a data na agenda da empresa. O restante do valor segue as condições de pagamento combinadas, que podem incluir parcelamento em até 12x."
-      },
-      {
-        "type": "h2",
-        "text": "Conclusão"
-      },
-      {
-        "type": "p",
-        "text": "Contratar uma empresa de fotografia de formatura em São Paulo envolve pesquisa, comparação, análise de portfólio e contrato — um processo que, seguido com cuidado, evita problemas e garante um bom resultado para a turma. [Solicite seu orçamento pelo WhatsApp](/contato/) e inicie esse processo com a Pixi Formaturas."
-      }
-    ],
-    "faq": [
-      {
-        "question": "Qual o prazo mínimo para contratar antes da formatura?",
-        "answer": "Recomenda-se iniciar o processo de contratação com vários meses de antecedência, especialmente em períodos de alta demanda."
-      },
-      {
-        "question": "O contrato deve ser por formando ou pela comissão?",
-        "answer": "Geralmente o contrato é firmado pela comissão organizadora, que depois gerencia a divisão de valores entre os formandos."
-      },
-      {
-        "question": "Posso cancelar após assinar?",
-        "answer": "As condições de cancelamento devem estar especificadas no contrato apresentado durante a proposta."
-      },
-      {
-        "question": "Quais penalidades são comuns no contrato?",
-        "answer": "Penalidades costumam estar relacionadas a cancelamentos próximos à data do evento, e devem estar claramente especificadas no contrato antes da assinatura."
+        "answer": "Formas de pagamento combinadas podem ser conversadas diretamente com a equipe ao montar a proposta."
       }
     ]
   },
